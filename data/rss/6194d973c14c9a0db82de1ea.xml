@@ -4,7 +4,351 @@
         <title>代码之外 Beyond Code</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/6194d973c14c9a0db82de1ea</link>
         <description>程序员聊聊代码之外的事。</description>
-        <lastBuildDate>Tue, 24 Nov 2026 12:38:03 +0800</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 17:15:33 +0800</lastBuildDate>
+        <item>
+            <title>我们把播客做成了大富翁｜《播客大卷王》开发与试玩</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b0dff2e8006ecbdc5ffb985</link>
+            <description>《播客大卷王》试玩：https://rich.beyondcodefm.com/
+可以单机开局、约朋友联机，也可以进房间观战。
+你会玩什么游戏解压？有人种田，有人打《红警》，还有人觉得 Vibe Coding 像钓鱼。聊完这些，我们来玩自己做的《播客大卷王》：往期节目变成了可以买下的地块，三位主播成了游戏角色，踩到 996 还有可能被关进小黑屋。
+勾股聊了怎么借助 AI 写游戏设定、模拟一局下来谁会破产，以及怎样把三位主播的照片和声音做成 3D 角色。节目最后附上三人试玩，从抢地、收过路费一路玩到有人破产。
+本期主播：Randy、GeekPlux、勾股
+内容索引
+00:00 你平时玩什么解压？
+02:02 《影之刃零》和 GTA，游戏太真实也有压力
+03:56 买掌机还要买无人机？聊聊游戏和户外时间
+07:08 送勾股一台 PS5？从玩游戏的罪恶感聊到《艾尔登法环》
+11:43 我们做了个游戏，《播客大卷王》怎么玩？
+12:48 三位主播进游戏，AI 配音像本人吗？
+15:43 把往期节目做成地块和广告牌
+17:17 实时抢地、996 小黑屋和观战模式
+19:29 从一句提示词开始，怎么做设定和数值平衡？
+23:03 从单会话开发聊到 OpenSpec 和 Claude Code
+27:07 从照片到 3D 角色，用 Meshy 和 Blender 做素材
+30:34 自己做的游戏，成了自己的解压小游戏
+31:59 三人联机试玩，谁先破产？
+36:05 《播客大卷王》宣传短片
+本期提到
+《英雄联盟：激斗峡谷》 https://www.douban.com/game/35236561/
+《影之刃零》 https://www.douban.com/game/36419472/
+《欧洲卡车模拟2》（对应节目里聊到的欧洲卡车题材） https://www.douban.com/game/21937773/
+《健身环大冒险》 https://www.douban.com/subject/34824349/
+《艾尔登法环》 https://www.douban.com/game/34261689/
+《黑神话：悟空》 https://www.douban.com/game/35184766/
+《死亡搁浅：导演剪辑版》（收录《死亡搁浅》本篇） https://www.douban.com/game/35493857/
+《命令与征服：红色警戒2》（《红警》系列代表作） https://www.douban.com/game/10789081/
+《帝国时代2：国王时代》（《帝国时代》系列代表作） https://www.douban.com/game/10829281/
+《席德·梅尔的文明 VI》（《文明》系列代表作） https://www.douban.com/game/26791492/
+《大富翁4》（《大富翁》系列代表作） https://www.douban.com/game/10739418/
+《塞尔达传说 旷野之息》（《塞尔达传说》系列代表作） https://www.douban.com/game/26817171/
+代码之外 Beyond Code 是一档由 GeekPlux、Randy 和勾股共同主持的程序员闲聊播客节目。
+节目地址：https://beyondcodefm.com
+视频版在 YouTube 和哔哩哔哩搜索「代码之外」。
+欢迎在 https://forms.office.com/r/RknWt97QPL 来信。下一期听众来信，会拿来信和大家聊。B 站私信也收。
+来信和商务合作也可以写到 beyondcodefm@gmail.com
+欢迎在爱发电赞助我们：https://afdian.com/a/beyondcode</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>这期是播客《代码之外》（Beyond Code）三位主播——勾股、Randy、Gig Plus——围绕他们用AI亲手开发的大富翁类游戏《播客大卷王》展开的对话。游戏把节目历史上每一期节目变成一块地产，三位主播以真人3D建模+语音克隆形象作为可选角色。勾股完整复盘了从"一句prompt做游戏"的动念，到游戏设计、经济系统数值平衡、3D建模与语音克隆、部署上线的全流程，中间穿插三人对主机游戏、解压方式、消费观的真实经历与互相吐槽。节目标尾附三人试玩观战录屏。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>游戏机制：把节目做成编年史</strong>。游戏并非简单复刻Monopoly，而是把每块地产对应成一期过往节目，鼠标点击可弹出节目标题与封面；主题从"买地盖楼"改为"买下节目经营权"，再逐级升级为出书、影视剧、主题乐园。勾股说："这个游戏里面的每一块地，其实就是我们代码之外之前录过的一期节目，感觉像编年史一样的。"</p>
+</li>
+<li>
+<p><strong>实时制改造来自十几年前的《盛大富翁》</strong>。传统大富翁是回合制、一局半小时到一小时，勾股借鉴了盛大网游《盛大富翁》首创的实时制——丢完骰子立刻可再丢，大家同时走，一局压到10—15分钟。配套的终极惩罚是"996小黑屋"和"燃尽（burn out）小黑屋"，被关进去30秒无法操作，对手趁机疯狂买地。</p>
+</li>
+<li>
+<p><strong>两个最关键的"skill"其实是设计与数值，不是写代码</strong>。勾股总结做游戏前真正有价值的两件事：一是<strong>游戏设计skill</strong>（世界观、游戏论述），二是<strong>经济系统/数值策划skill</strong>——地价、升级后的消费阶梯、道具出现频率、点数回报，全部要靠系统模拟跑很多次来平衡，"你肉眼看或者说你脑子里算，基本上你不太可能自己算出一个非常能用的"。他直言："所以实现不重要。"</p>
+</li>
+<li>
+<p><strong>语音克隆的技术内幕</strong>。用ElevenLabs，勾股的高保真套餐只允许建一个高保真voice clone，先给了自己，Randy是"有一个现成的"要过来的。Randy的克隆一开始加了太多情绪标签，"听上去特别不像Randy"，去掉后接近本人；Gig Plus的克隆情绪加得重，"节目效果特别满"但自己听了"有点恐怖"。</p>
+</li>
+<li>
+<p><strong>3D建模全流程</strong>。先用XGP生成大脑袋小身子的玩偶图→丢进Meshy生成3D模型→标注骨骼关键点、套用预制动画（走路、跳、翻跟头、摇头晃脑）→导出GLB→用Codex驱动Blender做清理，头发末梢与脖子交界处经常处理不干净，表情（惊讶、开心）也在Blender里改。勾股自嘲Blender唯一用途就是"打开预览一下"。</p>
+</li>
+<li>
+<p><strong>OpenSpec脚手架与开发方法演变</strong>。早期模型"3加模型全都遇到过"不可理喻的逻辑错误，文档互相覆盖、AI回来分不清哪份最新。勾股用OpenSpec按时间归档每次prompt生成的spec卡质量，节奏是"plan半天、写代码半小时"。后来发现Claude Code自动管理文档已内化了这套思路，新项目就不再用了。</p>
+</li>
+<li>
+<p><strong>Gig Plus的"游戏戒断—复吸"故事</strong>。高中到大学毕业只玩刀塔，换Mac后戒了游戏很多年，"一玩游戏就罪恶"。认识老婆后，老婆先买PS5，他不信自己会上瘾、机器放着没动，老婆"不相信我不上瘾"，又买了《艾尔登法环》。结果100小时玩进去，没有牺牲任何事、没有罪恶感，"动机就是传递快乐"。</p>
+</li>
+<li>
+<p><strong>勾股的"消费对冲"哲学</strong>。买宅家设备必须同时买户外设备对冲，"买第一代Switch的时候，我同时买了一台大疆无人机"；不是对游戏没兴趣，是怕时间全砸进去。现在陪小孩优先选party game，"这样我自己也得到了放松"。Gig Plus吐槽："你本来是花一份钱，确实是一个罪恶的事情，你现在花了两份钱。"</p>
+</li>
+<li>
+<p><strong>GTA VI的"过度真实"体验</strong>。Gig Plus在美国，能认出游戏里的车型和现实中的商店，"有点太真实了，有点受不了"；打路人抢车会激发同情心——"我为什么要做这种坏事？"主角被兄弟、女友推着走，"很拧巴的这个世界观"。他更上瘾的是《影之刃零》，50小时拿全奖杯。</p>
+</li>
+<li>
+<p><strong>开发变成个人解压工具</strong>。游戏做了大半年，方法完全变了，"一开始到最后这个方式方法已经完全变了"。现在他闲下来就打一局自己的游戏，"五分钟十分钟来一局"，替代了以前的红警。</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ol>
+<li>
+<p><strong>"两个声音"的自我拉扯</strong>。勾股说自己"我的身体里有两个声音"，一个声音主张想清楚再买，另一个声音被Gig Plus当场打断："你想太多了，你啥时候过生日，我送你一台PS5好了……你就想太多，你知道吗？"——这是整期最生动的性格侧写。</p>
+</li>
+<li>
+<p><strong>老婆买游戏机的动机成了全场追问的梗</strong>。Randy直接问"你老婆的动机是什么？"，勾股附和"这是好问题"，Gig Plus只能答"动机不就是想看我快乐吗"，随后自己承认这也是他送勾股PS5的动机——"传递快乐"。</p>
+</li>
+<li>
+<p><strong>"单线程"争议的现场解释</strong>。听众评论震惊于勾股还在单线程web coding，他解释：当前最重要的项目是浏览器，"第一它不能在cloud build，第二它在本地也不可能用做第二个work tree，所以我只能单线程工作"。Randy建议用不同session并互相call，勾股承认"这可能是我一个心智负担"。</p>
+</li>
+<li>
+<p><strong>"web coding像钓鱼"</strong> 。Randy说问过群里大家怎么解压，答案就是web coding——"你别管你会外部成什么样，你也别管那个项目你到底要不要用……特别像钓鱼"；Gig Plus补充自己背靠背会议中间只有两分钟，就"拿一个手机prompt一下"。</p>
+</li>
+<li>
+<p><strong>做游戏的"坏点子"来自听众</strong>。Gig Plus说"平时看勾股一本正经的，做游戏的时候就坏点子一套一套"；勾股则说这些点子"都是大家听众来信里面的"，本质是"把大家的痛苦娱乐化"。试玩时Gig Plus开局踩中996小黑屋，被两人围观，"一波996被带走"，成了整场录屏的名场面。</p>
+</li>
+</ol>
+<p>游戏试玩地址：rich.beyondcode.fm</p>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们三个人真人出镜做了配音。你们自己玩游戏的时候，听到自己的声音有什么感觉？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>非常奇怪。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得非常奇怪。这个游戏里面的每一块地，其实就是我们代码之外，之前录过的一期节目，感觉像编年史一样的。做这个游戏一开始到最后这个方式方法已经完全变了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你先吐槽哪个模型最难用，我最想听的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后我把我们三个人的图全部都丢到这个mesh里面，先生成一个3D模型，标注骨骼的关键点。它可以智能的帮你生成一个骨骼动画。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有时候打人我都觉得你激发我的同情心，你知道吧？我不想，我都不想打了，我为什么希望狗狗哪天也入坑一下出击游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我的身体里有两个声音。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一个声音是回报，你想太多了，你想太多了，你啥时候过生日，我送你一台PS5好了，这么复杂，好复杂，真的假的？不要想太多好吗？你你你就想太多，你知道吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>想的太多了，我可比你买的多了，但是你送我一台都印机是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我就想看你我说这么多理论，实际上拿到手柄可能就一切都烟消云散了，好吧。然后直到后来认识了我老婆，然后她给我买了一台PS5。算了，我给你买个最好的游戏，他又又给我买了艾尔登法环。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:15]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你老婆的动机是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，我也想问他动机是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个问题已经不错，有问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是好问题。你们两个平时有什么爱不离手的那种解压的小游戏吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>小游戏倒没有，我现在唯一会玩持续会玩的游戏就是英雄联盟手游，但是这个不算解压的，这个有时候玩着玩着压力也挺大。我平时喜欢玩那种种田类型的游戏，就是模拟经营的。我就牧场物语那种类似的，我就非常喜欢玩这种游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>红警也是一种种田的游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>红警玩不懂差远。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:58]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>说实话我小时候玩帝国时代什么的都玩不懂。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没有，就是有人玩红警的玩法，就是疯狂的挖矿，好像这个plus就是这个风格的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我玩红警就是我是经济流派的，我玩文明也是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，喜欢经济游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>经济游戏我可能掉钱眼里了，反正就喜欢看着这个数字增长的比较猛的时候，就会有一些游戏的快感。我刚看我正在看我手机，我手机里一个游戏都没有。对我我不玩手游解压小游戏，我确实也没有什么解压小游戏。我之前还问过这个问题，问我问过Randy，我好像在一个群里面，然后问了一下。大家都说就web coding呗，web coding就是解压，特别像钓鱼。你别管你会外部成什么样，你也别管那个项目，你到底要不要用，你就别管你，你找一个这样的项目，或者你就让AI想一个A给你你的外部就好了。反正就是我有的时候开会，我有时候背靠背开会，就上一个会跟下一个会中间就隔个两分钟，我这两分钟我啥也干不了。其实然后我就拿一个手机prompt一下，这个稍微解压，这只能说是稍微解压一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我一直在玩的游戏是那个刀塔自走棋，但是今年后半年也没怎么玩了，因为他玩一局实在太久了，玩一局可能要50分钟。然后跟Randy差不多，也是玩着玩着压力就大了，不是压力变小了，就觉得自己好菜，怎么老打不过别人，就是很痛苦。然后最近刚玩完那个影之刃灵，我把所有的奖杯都拿到了主机游戏。我可能这么快的时间还是对我主机游戏花的时间比这种其他策略类的什么花的时间要多多了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>影之刃零好玩，我觉得到后来有点无聊了，但前期还挺好玩的。我看评论好多人说后期好玩，我觉得走到旁镇那儿看到地图我都傻了，打一个铃铛才开那么一点点的迷雾。然后到后来我就而且小怪有点太多了，刷的有点无聊，主角又太强了，boss一点挑战性都没有，到后来都是一把过，一把过就没意思了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，那你你最近在TA都买了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>今天我也买了。我我我稍稍微玩了玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我买了还没玩，买了两天了都没玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我我我有一个最初始的感受，我的感觉就是有点太真实了，有点受不了。因为我本身就在美国，第一就是你看那个街上还有他开的车，我都能看出是哪个车型。然后他进的那些商店，我在线下生活中就很像，你知道吗？这是第一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二是那个游戏的画面，他确实这么多年的技术提升很真。有时候打人我都觉得你激发我的同情心，你知道吧？我不想我都不想打了，我为什么打不下？为什么莫名其妙就莫名其妙的走到路上？然后我看到那个人我啪啪啪打他一顿，然后我就把他车抢了。然后我就觉得跟真那个电影画面的清晰度跟电影一模一样，然后场景又跟我现实差不多，对吧？我就觉得很无语，我为什么要做这种坏事？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，然后那个主角也是让人很吐槽，他本来我感觉是个好人，他都是兄弟让我做这个，女友让我做这个。对，反正就是很拧巴的这个世界观，他可能还没有玩到精髓。再看看吧，没有特别上瘾。影之刃灵我比较上瘾，我一直打这样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我主机游戏玩的很少。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:23]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我是因为后来买了掌机，然后那个掌机可以玩stem OS，所以我才有有有空去玩主机游戏。因为我本来是x box的那xbox我很难去固定自己在那个电视面前去玩一个游戏。有了掌机之后就OK了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我特别希望狗狗哪天也入坑一下主机游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我的身体里有两个声音，一个声音是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这么搞笑OK说到这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我之前其实一直有个消费习惯，我刻意给自己家的买一个在家宅的东西，你就一定要买个户外的东西对冲。因为我不想因为买了太多可以宅在家的东西就不出门了，就放弃户外运动什么之类的。我印象很深。我当时买nintendo switch第一代的时候，我同时买了一台大疆无人机。意思就是说我要在家玩游戏的同时。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我要感觉不是很能很好的对冲这个无人机的使用频率跟掌机的使用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是你买你买了无人机之后，你就有动力出去拍那些什么全景照片，去一些风景美的地方去去玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你看你本来是花一份钱，确实是一个罪恶的事情。你现在花了两份钱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你知道如果我不花这个钱，我就更宅在家里了。你懂我意思吗？这样子我是对这种掌机或者有有主机游戏这些东西一直其实抗拒在这里。我不是对游戏没有兴趣，我是不希望自己就把时间全部砸在这个地方。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>包括我你这个需求好像GTA就能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>GTA刚好可以买那欧洲卡车司机那种游戏，你知道吗？帮你出去看看世界的美好河山。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不是重点是你要你要运动，你要出门，你要运动，不是这个意思。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:11]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你可以边玩跑步机。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，你的健康。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>边跑步机边玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以你角色在走路时候。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你的跑步机都在走你。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>玩那个健身环大冒险。没有sis哎也。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，其实switch其实它运动量也不小，但总之我就总觉得自己不能宅在家里了。我我我可能有很复杂他的考虑和理由了，可能是我的偏见。对我是因为这个一直很克制，同时我已经买了switch，因为switch里面就是party game比较多，因为我现在其实很多时间都在陪小孩，如果我陪小孩花了一份时间，然后我自己玩我自己的主机游戏又花一份时间，我就觉得时间有点浪费。所以我现在优先会选择那些party game，就是可以跟小孩一起玩的，这样我自己也得到了放松，也是一个考虑。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我再次强烈推荐宇宙大冒险在PS5上面的索尼自制。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我知道对我现在就差一台PS了。这个游戏我已经看到了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我没有你这个痛苦，我都是天天想往外跑。然后游戏能让我在家里这样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为你不觉得这样吗？这个就说到一个更更大的话题，其实你每天每个人或者休闲娱乐需求是固定的。比如说我买了TV plus我可以看剧对吧？然后我买了游戏，我可以打游戏，或者我又买了一些别的。但这个时间你买的越多，它只是稀释掉你每一份消费当中得到的回报。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你想太多，你啥时候过生日，我送你一台PS55好了。这么复杂，好复杂，真的假的？不要想太多。好，你你你就想太多，你知道吗？想的太多了，想太多了，你就玩就好了。对我我给你买一台，然后我可比你买就多了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是你送我一台东西是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我就想看你我说这么多理论，实际上拿到手柄可能就一切都烟消云散了，好吧？不是真的我现在有这么多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我现在甚至都没有想到游戏主机。我现在每个星期打开apple TV plus看剧的时间越来越少了，我都觉得那个钱花的越来越不值了。我取消。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我要在你看我们podcast一个月没录，我都直接取消好吗？果断我我我我行动。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我仔细想一想。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我特别能理解勾股的可能有点不一样。但是我我我小时候也编程比较早，所以对我来说其实编程的乐趣就已经顶过了我看别人玩游戏的那种乐趣。但虽然我本身也很很想有一台游戏机，但所以我一直到出来工作之后，我才有钱买自己的游戏机的时候，我就特别想想感受一下那些人的乐趣是什么。但一方面我又觉得买了一台主机，把我的那个写代码的时间给稀释掉了，我就很有罪恶感。但是我另一方面也很想自己亲身体验一下，这个让自己沉浸在什么都不想，然后就沉浸在游戏里面的那种感觉，我觉得也还挺好的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那那我是不是也不得不讲一下我的故事，就是我其实大学高中的时候，我只玩一款游戏，就是刀塔。高中一直玩到大学毕业，有了第一台mac然后mac是没办法玩电玩玩游戏的，然后我从此就戒了。我真的就很多年没玩游戏，而且是手游主机还有电脑什么都不玩。而且我一直都觉得很罪恶，就是一玩游戏就罪恶。然后直到后来认识了我老婆，然后她给我买了一台PS5，所以这就是我送狗狗PS5的动机，你知道吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为我当时觉得我不可能是什么。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我不可能上瘾。不是我意思，我的意思是说我的意思是刚才我就是我传递快乐。对我就觉得我不可能上瘾，因为我觉得它是一个罪恶的事情。我就觉得我打开游戏，你想坐在那儿玩50个小时，我玩影之刃零玩了50个小时，我花这50个小时在web coding，或者说当时没有web coding的时候，我就觉得花在我建设自己想做的项目上面多好啊。为什么要浪费在玩游戏？当时我觉得游戏是一种浪费，然后我买完回来确实我也没动，关键的我老婆说算了，我给你买个最好的游戏，她又又给我买了艾尔登法环，他就不相信我不上瘾是吧？然后你老婆的动机。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，我也想问一下动机是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个问题记不住问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是好问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>动机不就是想看我快乐吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这有什么问题是吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不是把你关在家里一定快乐。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不是，我也没有因为这个就关在家里，我还是一个非常喜欢在外面的人，对吧？我还是一个outdoor guy。就是你有了这个游戏主机之后，激动都说英语了。但是就是有你有了这个游戏跟艾尔登法环之后，我第一次玩玩这种大型的，而且当时是最新的游戏。然后我体验到这个画面，而且这个世界观还有这个打斗的模式，我深深地被吸引了。然后整个游戏当时我大概花了100个小时，但是我没有因此就上瘾，我也没有牺牲掉我任何的事情，我也没有说有罪恶感什么的，我非常enjoy那个100个小时，然后到现在回味起来都觉得非常好。然后偶尔时不时还登录进去看一下我那个号，然后再玩玩个几十分钟。这绝对是一个非常好的体验，非常好的旅程。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后到后来，比如说我玩的游戏也不多，黑神话悟空，还有一些大型的游戏，比如说死亡搁浅，就是我如果一个游戏玩了半个小时我都没玩进去，我也就算了。但是我玩进去，我就觉得确实挺好玩，但是也没有耽误其他事儿。所以不用想太多好吗？直接买，然后试一下，你就试一下一个游戏大不了就不玩，没什么。对，想太多了，边际效应递减。我之前也是这样的，没必要好，动机就是传递快乐。不要想太多，希望听众们也不要想太多，买买一个主机然后玩吧。欢迎大家收听代码之外，今天我们来聊一款我们自己制作的游戏，当然主要是勾股了。然后听勾股来讲它制作游戏的心路历程，还有怎么用AI然后还有这个游戏是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>先跟大家说一下这个游戏的名字，博客大卷王。首先它是一个类似大富翁的游戏。如果大家玩过小时候玩过大富翁的话，或者再早有一个英文的那个游戏叫monopoly。比如说在新加坡，在美国，我估计这个monopoly出现的频率比大富翁多多了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>虽然我熟悉大富翁这个名字，但是我从来没有玩过大富翁。上一把是我第一次玩大富翁，然后被Randy跟狗狗虐的很惨。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>规则很简单了，就是每个人发一点钱，其实很多钱，然后你就买地盖楼，然后别人来到你这里就要消费，大概就是是这样子。当然有一些什么机会与命运，随机事件，谁活到最后把其他人都搞破产了，大概这个游戏就结束了。我们也不是简单复刻这个monopoly y，所以我们加了一些属于我们频道特色的东西。是哪些特色的东西？当然首先就是我们三个人真人出镜。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>真人玩偶，真人形象。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>去除我们的，所以你在游戏的时候可以选择真实的角色，就像选择我q plus，Randy。并且我们做了配，我们其实也是用了一个AI的模型来对voice clone声音克隆。好，出发，越来越值钱了，越来越值钱了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>好，又升一级。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，就要这个感觉带入我们很奇怪，主要是玩弄我们，就用我们的形象玩弄我们。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我有一个问题，你们自己玩游戏的时候，听到自己的声音有什么感觉？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得还好，非常奇怪，我觉得非常奇怪。Randy的声音可能比较好听，我自己觉得我自己声音好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:54]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是一惊一乍的，不应该，你都录了这么久节目了，应该不会有这个感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他在游戏里面他不是又怎么样，就那种准备开始了，准备好了，可以开始了。对，准备开始了。然后要表达那种兴奋的感觉。虽然我有时候也那样，但是听到一个机械模仿我的这个声音是然后又用那样的语气就有点恐怖。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>OK我来解释一下，为什么你们两个人的感觉不一，你们两个用的模型不一样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:24]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这样d plus那个什么模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我用的都是eleven slaps，但是那个级别不一样。对，因为我当时用的那个套餐，特别高保真的那种带语气的那种真人模型，这是最高档的。然后还有什么我有点忘记什么快速克隆，那个就档次低一点，但是它就是花的token少。我当时那个plan它只允许建一个高保真的voice clone，所以我就建了我自己的。然后我发现Randy有一个现成的，我就把Randy那个voice clone要过来。但是我做给plus的时候，我发现我想一下我是先clone的谁啊。总之我就发两个clone出来的效果不一样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为eleven里边它是可以加那个语气声调的。比如说同样一句话准备开始了，你可以加说情绪激动的准备开始，来是悲伤的准备开始还是什么？就是你可以加那个表情的那个符号，加了之后它克隆出来的效果就会更更生动形象一些。但是我发现Randy恐龙出来的那个那个情绪化加的太重，听上去特别不像Randy。所以我就把Randy的那个表情符号去掉了很多，基本上就是平的。所以你会发现Randy的声音基本上就是他平时说话的声音。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>开始了let&#x27;s go好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>又升一级。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没有特别抑扬顿挫的那个语调，但是这个plus那个就特别夸张。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以是真的我们的感受不同。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是对对，是因为我这边不一样，反正我自己试下来了gig plus那个加了语气之后，确实也有点不像gig plus，但是节目效果特别满。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我就一直觉得我好奇怪，特别吓人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Randy那个声音加上之后，虽然节目效果有了，但是听着特别不像软。回头节目完了之后，我可以把那份发给你们听一下。开。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>let&#x27;s go. 第一赢了干嘛？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我的位置一般人听不出来，听不出来是Randy了，那个意义就没有了。与其这样，我还不如就留着那个平的。第二个游戏特点就是当然我们自己的节目，当然我们要植入我们自己的内容。硬广大家玩那个游戏的时候就发现这个游戏里面的每一块地，其实就是我们代码之外之前录过的一期节目。就是玩的时候你可以鼠标点1块地，你就可以看到弹出一个卡片。然后就是我我们的一期节目的这个标题，还有它的封面之类的信息。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那个广告牌还挺好看的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，还有路边那个广告牌。对对对，走过路过还可以看到一些广告牌。然后那些都是我们从真的这个节目里边抽出来的信息标题截图之类。如果大家玩这个游戏的时候，刚好看到一些之前的集数，可能没听过，刚好对这个标题感兴趣，也可以顺便点进去看一看。这是我原本的想法了，而且这个游戏的主题就是因为大富翁的原本的主题是买地盖楼。我们把这个主题换成说买下了这个主题的经营权，然后你可以出书，出相关的影视剧集，或者盖成一个主题乐园，这样子一级一级升上去。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第三个游戏特色就是我们的各种道具。机会与命运这种随机事件全部都是我们平时大家工作生活中可能遇到的场景，或者说跟我们节目有关的场景。像那个软件建议的，就是说你拿到了一张什么上的门票什么之类的，我把这些东西也加进去了。这里面最形象的是两个终极惩罚。我记得给个plus遇到过一次。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我已经忘记了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>有点上次关到小黑屋里30秒。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对它这个游戏主要是异步的，就是如果我被关到小黑屋里30秒，我是。没有办法操作，然后他们两个人就疯狂的买地，然后买地到后来我就没地了。对，没地就没钱了，就当不了地主。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，这个我刚才忘记提了，就是这个游戏跟传统的大富翁一个最大的区别就是不是我自己的创意。大概十几年前，玩过一款游戏叫盛大富翁。就是当年盛大游戏还如日中天的时候，他做了一款网游大富翁的网游。那个网游我印象非常深，他他就是首创的把回合制的，就大家轮流掷骰子，这个游戏变成实时的。就是你丢完骰子走完，你就可以立刻再丢第二次骰子，大家同时一起走一下，把游戏的节奏就提高了一个档次。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>传统上它是一个回合制，而且大家玩一局基本上需要半个小时。1个小时的游戏，他可能十分钟15分钟就可以结束一局，跟我们现在这种快节奏的生活，工作节奏可能也匹配。因为你真做一个游戏，你要玩半个小时，1个小时才可以结束一局，我估计很多人是玩不下去的。所以我就采纳了这个策略，就引出了刚才的那个终极惩罚。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>关到小黑屋里边，一个小黑屋是996的小黑屋，另外一个小黑屋是这个burn out是吧？燃尽了就燃了。这个也是我们现在现代职场大家经常遇到的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>平时看勾股一本正经的就做游戏的时候就坏点子一套一套，就是这个人梗特别多。然后我就发现做游戏对程序员来说确实比较有意思，就把自己的这些小小梗、小心思都能用进。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你不觉得这些其实都是大家听众来信里面的缺点。对，这些点子都是大家贡献的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实把大家的痛苦娱乐化希望。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当然最后你既可以单机也可以联机跟别人一起玩。而且我们还提供了一个观战模式，如果你比较害羞，你只是想看别人怎么玩，就我们提供观战模式，就是我我只是看看不说话也可以。我在想比如说我们有听友群，我们可以在听友群里面找一些固定的时间。比如说周六晚上。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>说不定没人玩，不要预期太高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得大概率是没有人玩。总之反正这个功能我们提供了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可能喜欢玩大富翁的人会尝试一下。之前我玩我不是那么激动，但是我老婆玩她好像玩的挺乐在其中的。买我们的节目，然后看着节目升值。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实我现在做这个游戏其实做了蛮久了，感觉像编年史一样的过程。随着AI发展，我做这个游戏一开始到最后这个方式方法已经完全变了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>怎么动念头来着？你是先看到别人说什么，一句prompt就能做出一个游戏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后就开始对我看到别人说一句prom就可以，我推荐很多。所以我就在想在想我们要不要自己也做一个？可能今年上半年了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>聊完AI的那期，就有有先聊了一下AI龙虾。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那就更久了。对，好像是也不是全职做这个，所以我就有空做一点，有空做一点，我之前可以说是就懂一点皮毛了。关于游戏制作或者游戏研发这一块，去过一些游戏公司做交，我大概知道这里面是有很多学问的，但我没有亲自做过。我最早是用ChatGPT就是codex做的，我就问各种开放式的问题，我说一般游戏公司做游戏一般会从哪里开始做什么？然后他就给我很多方法，然后我还问他有哪些，他就在网上找了一堆skills给我。到头来我得到两个非常重要的结论。第一个就是你需要一个游戏设计的skill，这个不是技术层面的，就是游戏设计本身你需要一个skill.</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后这个游戏的玩法还是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>都没有到玩法。比如说整个游戏制作一开始你需要有一个世界观，需要有一个游戏的论述。这从这些东西开始就有skills帮你一步一步做下去。比如说这个大富翁，我就说我想做一个类似大富翁的游戏。他就问你说那你这个世界观是什么？比如说你是你的这个世界观，就是三个博客主要不断的衍生自己的这个周周周边的这个节目的价值，这就是你的世界观，大概就这个意思。所以你需要有一个游戏设定，然后由这个游戏设定再展开落到实处，这是我认为对这个游戏最关键的一个skill。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第二个是游戏设计阶段，差不多我逐渐要落实的时候，我发现另外一个非常有价值或者非常关键的skill是这个叫什么经济系统经济模型。你知道大富翁来讲，我们上次玩的那次，比如说大概十分钟发给你的钱刚好够买地。但是你又不能放肆的去花，到最后要稍微省着点花，或者稍微要动一点头脑。而且刚好有人要在游戏结束之前破产掉。这些东西其实不是偶然发生，它是需要你通过精确的计算算出来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后这套东西的数值策划是吧？对对对，有一个数值策划。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说那个地一块地多少钱，然后升级之后它那个消费的阶梯是怎么样子的，随机出现的那些道具出现的频次应该是怎样？然后你买道具花的那个点数是多少是合适的，然后你获得点数的机会有多高，这些东西全部是要相互平衡的。其实你我我发现如果没有那个skill，你肉眼看或者说你脑子里算很难，基本上你不太可能自己算出一个非常能能用的。所以你需要这样一个所谓的经济系统来帮你算。而且其实他这个游戏在做出来发布之前，他自己摔run很多次，定不同的AI策略。然后他模拟比如说四个人八个人，他其实就是在算这个数字扣掉之后还剩多少，到最后游戏结束的方式是不是你预期中的。它全部。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对它这个没有开源现成的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它是开源的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大富翁应该有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说我现在这个版本的大富翁，你想往里面再加一个道具，你都要重新算，这个方法是有的，方法是。但是你说具体大富翁，比如说十几个地图，然后它不同版本它可能加了一些卡片，加了一些道具。那个东西固化下来的数值我估计网上应该有。但是最关键的是它背后算出这些数值的那个系统，那个系统是一个skills。这两个是我在我看来在做游戏之前，实际对你真正摸到这个游戏的开发过程之前，这个是我觉得里面最有趣的两个环节。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以实现不重要。记得你那时候实现经历了好长时间。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>实现也是经历了几代模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我就说经历几代模型，你像我们上次聊的，我现在都单线程了。我看听我们还评论说这个是对你还有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>评论了没有？我看了评论，大家都很震惊。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我看对，大家都在惊讶于我，我解释一下好了，我现在在web coding最重要的一个项目是浏览器。因为浏览器它很重，第一它不能在cloud build。第二它在本地也不可能用做第二个work tree。所以我只能单线程工作。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>即使没有两个work tree，你也可以用不同的session。因为session的问题主要就是因为它的context，它会compact。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你要他们在同一个branch里面工作吗？他们之间同时行不会打架的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不会不要同时进行。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你就你的意思是说我做完一个feature，把这个session关掉，再开一个新的session是吗？对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且session之间是可以沟通的，你知道吗？就是你都可以安排这个session，完了直接call那个session。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但我本人觉得他们之间可能会有conflict，总之这可能是我一个心智负担，所以我就一直没有开。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>没事，你说你的游戏吧，你先吐槽哪个模型最难用，我再问一下我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这又要提到那家公司了，我实在是不想提。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不得不又是我们上一期好像吐槽有点多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这样了，因为早期的模型不管是哪一家，我都被他们搞得失去理智了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是失去理智再幸是吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不可理喻的犯这种不可理喻的错误，3加模型全都遇到过。所以我最早其实这个游戏的进度非常慢，然后我当时就用了一个叫open spec的，算是一个脚手架。你prom的每一个东西，它都生成一Spike，或者说生成一份文档，而且那个文档是按照时间归档的。然后你做完一个Spike，它archive之后，你再做下一个或者多个同时进行。总之它是通过文档来卡住每一次prom的质量，而且确保所有东西都是on track，就是有有记录的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后我再用open spec之前，我现在都已经想不到我是怎么过来的了。那段时间特别混乱。而且我这个游戏的前期其实我没有写很多代码，全部都是文档，就是游戏设计、创意这些东西，包括中间有往反复就碰撞很多。然后我就发现其实游戏代码都还没写的怎么样，就文档已经堆一堆，而且文档本身都已经乱了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实最早的模型有逻辑错误。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者是连管理文档都管理不好，然后这个文档里面写了那个文档没更新。然后过了一段时间，我让这个AI回来一看，他也不知道哪边是最新的，特别乱。最早的时候。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后逐渐的现在不用那个open spec了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我是逐渐发现cloud code会自动帮我管理文档，之后我就新项目我就逐渐的open spec我就不加了。因为我在color code里边试着加了一些新做的项目。然后我一开始发散的过程中，我其实没打算开始写代码，但是我发现他文档已经帮我写的很好了，而且在我看来几乎就是他按照open spec的那个思路在写的。虽然这个格式不完全一样，我就发现我似乎不太需要open spec了，clo cole的默认就已经帮我整理的很好了。然后从那一刻开始，新创建的项目我就不再用open spec了，大概是这样子。但总之我用open spec迭代了很长时间。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且如果大家用过open spec的听友们可能知道那个open stack其实你要遵守很多规，而且真的是要一步一步来。你说你要做这个，然后他华写了一场一长六那个文档，你要挨个读。读完之后说我确认没有问题，或者哪里他设计的有问题，你要搞，这里要改，就整个plan的过程大概可能半天就过去了，然后他写代码大概写个半个小时，我这个做完了，你说你然后你下一份spec再搞半天。我在当时大概我印象中是这样的节奏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，坦白说我觉得win Sparke还是蛮有用的，只是今天被cloud de或者其他新的模型内化了。它其实就是按照相同的策略来做。所以总体上我觉得这个方向跟思路是对的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是你的代码跟逻辑是这些模型写的吗？关键是素材，因为游戏我看一部分不是对素材。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就聊到我们现在每个人的这个三弟模型，还有它背后的语音生成。刚才语音其实已经聊过了，就是用eleven labs 3D模型其实也是经历了一个过程。我也是先问开放问题说如果我今天想3D建模该怎样？然后这个AI的模型就给我给了我一些思路。总之我最后选了一个思路是说有一个三方的服务叫massy。你把二维的图图传上去，它可以帮你生成一个三维的模型出来的。我先是用XGP生图，比如说把我们三个人的照片传上去，我让它生成三个一模一样的小玩偶的那种图，就是头很大，然后身子特别小。然后我把把我们三个人的图全部都丢到这个measure里面，先生成一个3D模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后生成3D模型之后，它一开始是个静态的。然后这个message还提供一个功能，就是你标注骨骼的关键点。比如说胳膊躯干在哪里，腿在哪里，它可以智能的帮你生成一个骨骼动画。而且它里面有预设的，比如说走路是什么样子，跳是什么样子，翻跟头是什么样子，站那儿不动，但是身子晃来晃去的，摇头晃脑的，就是这些预制的状态。也有升值的动画之后你可以导出一个3D的模型的文件，这个模型的文件再可以被游戏读到，但是中间可以做一些优化，比如说它导出的图可能十几兆特别大，你可以把它做的小一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你导出的那些模型是什么格式的？OBJ还是什GLBGLB我记得。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我当时选的是GLB，但是你刚才提的那一个格式其实都可以。整个优化的过程是我用code dex驱动一个3D模型处理的一个native的软件，很大。Blender对，blender它提供两种模式，一种模式是head list，就是你直接用codex调它的API，另外一种就computer use这两个部分其实codex坦白说处理的都蛮好的，所以我烧了很多token在这个地方。就是跑那个blender，把那个模型从message上down load下来，然后用这个blender去改成我游戏需要的样子，或者中间有一些他AI识别的不太准的，或者不太干净的地方。比如说我们玩游戏的时候，每个角色都有不同的表情，比如惊讶的表情，开心的表情，那个东西就是blender后来改的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你做这个游戏模型最后还用了blender，那你有自己学会blender吗？没有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我自己用blender看生成的模型学了一点点？</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为他是做那个甜甜圈？没学习第一步就是甜甜圈。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没错，我甚至傻瓜到我都不会用。然后说你告诉我step by step，我你做好这个东西，我怎么预览长什么样，快捷键都告诉我，然后我用那个快捷键把它打开，我大概知道它做成现在这个样子可以用或者不可以用。比如说我经常遇到他就是我们三个人的模型的那个头发。因为每个人的发型不一样，那个头发的末梢它都是不是一张纸或者不是一个纹理贴在头上的吗？经常跟你模型的躯干或者脖子什么地方交界的地方会处理的不干净。我就要用blender打开预览一下，这是我打开blender唯一的用途。然后当然过程中还有一些别的三弟建模的过程。比如说画那个地。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>图画那个地很久时间画地图。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>包括那个地图里面每个房子长什么样子，包括边上就是那些你要做一些点缀，包括刚才Randy提到的广告牌什么的，那些都是一点点画出来的。甚至如果大家有心思有心的话，你会留意到整个那个游戏里边，空中还有一些鸟群飞来飞去的，就像塞尔达里边那个那那那那些蝙蝠一样飞来飞去的那些东西都是一点点就是3 web出来的。我现在这个游戏已经变成我个人的解压小游戏了。对，因为我自己web这个游戏我也要不断的测，所以我已经玩过可能不下100次了。然后我闲着没事就来一局，反正也很快。五分钟时刚好你做完一件事情要换个脑筋，然后五分钟十分钟来一局，之前这个游戏是红警。打一局红警，然后换个脑筋回来继续干活。现在变成不提。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我跟勾股也打了两局红警，然后被勾股弦虐了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>整个这个过程还是学到蛮多的东西的，包括游戏要部署的时候，比如说最后生成那个宣传视频，整个这个游戏怎么在后端部署，这些东西我之前也碰的不多，坦白说。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以最后就希望大家如果有有兴趣的话，可以来玩一下我们这个游戏。对我应该希望大家多玩，然后勾股的账单就会爆掉，我很期待。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>来吧，这就是账单爆了也是一种体验。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>OK那这期就这样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>好，拜拜，好哭，拜拜。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>感谢收听收看本期节目。节目的最后附带了我们三位主播试玩这款游戏播客大卷王的观战录屏。如果您对这款游戏跃跃欲试的话，那么欢迎打开网址rich点beyond code FM点com试玩。Rich点beyond code FM点com。那我们下期影片再会。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>麦克风就位，本台正式开卷。好戏开始了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:21]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>咱们就开始了。Let&#x27;s go.</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>来了，开局了，我还没走，我也要走了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>他这个广告牌。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个归我了。可以，我一直掷骰子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一直买就行是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，这个十七的大富翁是回合制的，一人走一步。现在你就是想走几步，你不用管别人。这样游戏节奏比较。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:51]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>终于我一个人一直都不走了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最多是30秒还是60秒，反正有个最低时间。然后他们自己的脖子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对放弃了一起，这播放量比较低的一起。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>靠这还你还放弃还挑。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个节目投资了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个节目决策接了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我先闭个关。暂停了30秒，谁给我说你。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>自己踩了个什么什么事件，估计是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>996小黑龙又。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>恭喜恭喜，随机时间稳稳拿996了，兄弟。我就信命了，这个节目等你出来你都买接了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是要一直买地的吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>走到一个地方要买的吗？对，你买地别人来这里你才有出路，是这个游戏规则。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第一次玩大夫，你第一次玩大夫。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我操。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没事，你就交学费。市场升温。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:55]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>优质节目开发了，价又涨了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>优质节目的身价又涨了。Inflation就是通货膨胀了，就物价在涨。所以你就你现在买了一块地很便宜，以后就是越来越贵，越来越值钱了。多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:14]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是啊，狂。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>买好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>又升。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>一级。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我也买到一个，这个归我了，抢到的应该还有。现在整个我一直在。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是我一直在亏钱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是为什么一直走到别人的地上？</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，过路费。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>现在屏幕上还有最后一块土地了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:37]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我已经是地产大亨了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我靠软比这个待会儿物价涨上去之后不得了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得可以在旁边搞一个资产的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>总排行榜，是吗？对我现在只有左上角有这个市场净资产。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>优质节目的身价又涨了，肉身纹理好有钱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:00]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，我又要赚大发地太多了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我前天来的节目怎么回事？</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>顶配节目是的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我是不是不用走？其实是比较好的策略。Plus快破产了，我快破产了，我就我给你们送钱了，散财童子怎么办？</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>给plus的地太少了，就是因为那波996吗？对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一波996所有的希望。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这说明什么？这说明工作的埋头工作不行。节目正式登场配节目正式登场。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>来路障，兄弟们谁怎么。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还有这一出？我正式登场，我破产了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>破产了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>快点正式登场，怎么回事？</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:54]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>又升温了，我操。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一波996被带走.</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一波996被带走。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个就是一开始谁赚的手快，谁买的地多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一开始手要快，最后手要慢，这就拍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我靠。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我破产了，赢了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我破产破产了，我破产了。Randy牛掰。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>截个图吧，果然是地上无数的形象。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>可以能玩能玩可以能玩能玩，代码之外特别出品小游戏，扑克大卷王可以开始了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>麦克风就位，本台正式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:37]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>主播真人3D建模配音有点灵感。今天录点什么呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这星球还挺热闹。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>开始了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>let&#x27;s go. 来了，开局稳稳。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>拿下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>体验道具机会与命运带给你的刺激。顶配节目正式登场。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>逛逛商店加点节目效果。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我先闭个关。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>支持单机联机和观战模式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>收播感谢各位卷王，现在就来rich点beyond code FM点com开一局。</p>]]></content:encoded>
+            <pubDate>Mon, 30 Nov 2026 23:04:15 GMT</pubDate>
+            <guid>6b0dff2e8006ecbdc5ffb985</guid>
+        </item>
         <item>
             <title>越折腾越从容, 每三年把人生调浓一次 ｜Tuwang x GeekPlux 第三弹</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b050da744e24a385c02947d</link>
@@ -9510,78 +9854,6 @@ PaddingLeft 是主播 Randy 创立的创意工作者周边品牌。你可以在�
 <p class="transcript-line"><span class="time"><strong>[00:15:18]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>以上就是本期节目的全部内容，欢迎给我们点赞、转发和评论。想订阅我们的节目请在小宇宙、苹果播客、哔哩哔哩和youtube搜索代码之外，也欢迎您在爱发电或上述任意平台给我们打赏。想提供任何素材或话题，欢迎通过show note中的听众来信链接给我们提问，我们下期节目不见不散。</p>]]></content:encoded>
             <pubDate>Wed, 11 Jun 2025 07:09:42 GMT</pubDate>
             <guid>684929d21c45a63232a0e60e</guid>
-        </item>
-        <item>
-            <title>番外：三位主播是如何找到第一份工作的</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/682bf331457b22ce0d901122</link>
-            <description>录播客中间闲聊大家分别是怎么找到第一份工作的。
-----
-VueConf 2025 要举办啦！
-给大家推荐接下来要在深圳举办的 VueConf 技术大会，众多播客嘉宾也会参与的线下活动，web worker 播客作为活动的社区伙伴鼎力推荐。你想和 Vue.js 作者尤雨溪面对面交流吗？ 一年一度的 VueConf 来啦，7 月 12 日，VueConf 2025， 不容错过！访问 vueconf.cn 了解更多会议信息、参与购票。
-VueConf 和 Web Worker 播客奇妙的缘分！
-----
-00:00 Intro
-00:15 GeekPlux 收到的第一通电话，对方听着像骗子
-02:04 Randy 第一份工作在爱范儿和另一家创业公司纠结
-05:34 勾股当年非腾讯不去
-08:25 “我当时特别想进微软”，结果一塌糊涂
-10:23 v2ex 上找到上海的创业公司
----
-代码之外 Beyond Code 是一档由 GeekPlux 和 Randy 共同主持的程序员闲聊播客节目。节目地址：bento.me 我们的节目同时会发布视频版，在 YouTube 和 Bilibili 搜索「代码之外」都能找到我们。
-欢迎在 forms.office.com 向我们来信，我们会在下一期节目分享你的来信或解答你的疑惑。
-也欢迎在爱发电 afdian.net 赞助我们。也欢迎赞助商联系我们商业合作。
----
-金牌赞助商 / Golden Sponsor
-感谢 Relingo 赞助本期节目。Relingo 是一款借助 AI 来帮助你轻松扩大词汇量的工具。它提供了很多功能，比如网页查词、高亮显示、沉浸式翻译、PDF 文档翻译、以及 YouTube、Netflix 等多个视频网站的实时字幕翻译。让你在不影响阅读及观看体验的同时就能巩固和扩大英语词汇量。在 Relingo 官网输入优惠码 BEYONDCODE 下单可以享受 7 折优惠！
-* Relingo 官网链接：relingo.net
-* 7 折优惠码：BEYONDCODE
-金牌赞助商 / Golden Sponsor
-PaddingLeft 是主播 Randy 创立的创意工作者周边品牌。你可以在这里买到程序员贴纸和项链。我们每售出一张开源项目贴纸，会为该项目捐赠 1 元人民币。
-* 官方淘宝店：pdlft.taobao.com
-赞助商 / Sponsor
-* Notepal 一键同步微信读书笔记到 Notion, Readwise, Logseq, 思源笔记等笔记软件
-* EpubKit 把网页、博客、文档一键生成 ePub 电子书
----</description>
-            <content:encoded><![CDATA[<p class="transcript-line"><span class="time"><strong>[00:00:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得我们不然每个人都分享一下自己的第一份工作都是怎么找到的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以可以。我先分享一个趣事，就是我因为我的学校不是特别好的那种，所以当时大家找工作一般都是那种人才市场，他们会在学校举办一些活动，然后来招聘。然后大家在一个会场里面有很多每个桌子，然后你去递简历，然后对方去需要招人的人，他们会发自己公司的简介，这样双方交换一下信息。但是我去看了一圈，都觉得那些公司实在是自己都有点看不上，那我就算了，结果因为我当天发了很多简历出去，结果我当天接到很多电话，就是问我找工作，其中有一通过电话。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是那个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>呃就不用说名字了，反正是国内的一个非常大的外包公司。然后给我打电话，他说你现在这个情况，来我们这边实习，每个月交2000块钱的学费。然后实习半年之后，我们就可以正式给你发工资了，然后每个月的工资是8000块钱，所以也就是说我先要交2000，交六个月，然后才能领工资。怎么听着像，就觉得听着像诈骗，像诈骗。对，但是你知道那个公司非常大，非常有名，但是是一家外包公司。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>等一下你当你确定他的身份了吗？确定这个身份。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不是掉了，因为后来有同学真的去了OK好了。我当时我蛮震惊的，他们竟然怎么怎么能想通这个事儿？就是先给钱工作，我反正我是没想通了。对，反正我当时我就觉得是诈骗，然后就挂了。然后后来竟然有同学他们真的去了，还问我为什么不去，是觉得这个公司很有名之类的。然后我当时就说算了，我不去。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我分享一下我的我我我的第一份工作。其实那时候是我准备出来找工作的时候，我在想，因为当时没有什么社会经验，然后又觉得自己的技术好像也没有很厉害，也不是科班出身，然后我当时还有退学，对，是吗？对，那时候还没退，但是正在准备退，所以先要找个工作。当时我就想，我当时很喜欢爱范儿，就是那个李爱范儿的OK。因为我很喜欢数码产品，我很想做一个数码产品的编辑，我是有这个其中的一个求职的这个方向的，然后我就给iphone 2发了offer。不是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一样求职也是下offer.</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我就给爱范儿发了个简历。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后你们两个一个是一个是发offer，一个是发钱，你们两个太离谱。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是我给我给爱发人发了简历。然后同时我刚好在一个群里面有一个朋友，当时还不是朋友，有一个人他在群里面说，他在广州正在创业，想要找一个前端，问有没有人想要来。然后我就跟他聊上了，然后这两个是已经并行的。后来就在去爱方人面试，因为后来他叫我去面试了。去埃菲尔面试前两天，那个要招人的那个群友就约我出来聊天，然后就在那天聊天，聊完之后他就说，你要不就过来工作。就当那一天我们聊的挺好的，然后我当时在纠结，我跟他说，我说其实我有点想去埃菲尔，我想先试一试去面试埃菲尔。然后当时的那个朋友就是我那时候的老板，他就他就说他就说了跟乔布斯差不多说的话。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他说你们卖糖水是吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你是去当编辑还是去卖糖水？</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:26]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>因为他们是做APP，他其实他们的APP的那个用户量还挺大的。而且当年的背景是16年15年，那个时候是移动互联网非常红火的那个阶段。他就说你想你想你想去做，当在埃菲尔当编辑，还是来改变世界互联，来赶上移动互联网的这一波热潮，我就被说的有点心动了，然后当天我就去哪里了，那就是我的第一份工作是一个创业公司。后来埃菲尔我就没有，当时我也不懂处理这些事情，方人叫我去面试，结果我没去，我也没有回信跟他们说。后来陈一冰我不知道陈一冰，陈一冰是埃菲尔的之前的CTO，我不知道沈一冰会不会听我们节目，那是谁？一多年之后，不是应该几个月之后，他问我为什么没有来面试，他他对我的这个就是因为这个事情对我的印象不是特别好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你说你去改变世界了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，这就是第一份工作，其实还挺好的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我当时找工作的时候，我是有点自命清高的。这个说起来挺不好意思的，就是我当时就觉得自己一定要找个什么样大公司，找个什么也也不能说这样。但我我我一开始找的时候，找工作的时候，我没觉得自己一定要找什么特别好的工作。但是像我们那个学校，就是那些大厂都会来开招聘会，都都可以都要开宣讲会，然后你就听他们宣讲完之后，你觉得不行，别的地方不去了，我就要去这儿，就那种感觉。所以我当时我记得当时我那会儿早了，那会儿我是07年的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>07年的时候你知道学校像我们学校最大型的招或者最热闹的招聘会，不一定是最大型的，一定是腾讯的招聘会。宣讲会就是我这我这么跟你说，别的不说，不说他们什么公司企业文化介绍，什么职位介绍，什么发多少钱，都不说。他们只要开宣讲会，把那两个巨型的QQ的公仔往台上一摆，然后这个会场就一定填满了。你懂我意思吗？就当时是QQ的时代对吧？那那腾讯来校园开招聘会，那基本上就是粉丝见面会，这全部都是腾讯每天QQ的用户去见面去了。然后腾讯当时在校园里边，我觉得他的号召力丝毫不输当时的什么微软、IBM那些，其实都是包括google。那一年应该是李开复刚创建google中国的那一年，就那些大厂来开宣讲会，然后腾讯的阵仗都不输的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，然后当时我就不知道怎么就产生了一个念头，就是我要进腾讯，我一定要进腾讯。本来自己没觉得自己是根葱，但是就一定要进腾讯，然后想了各种办法，就是进不去。然后最后一个对，失败了无数次。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我还以为是最后成功了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没有没有，完全没有。对，而且我真的是就想尽了一切办法，有空咱们可以单聊OKOK，想尽了一切办法，各种能用的用用的各种招我都用了，最后都没去成对，最后反而是一个很偶然的机会，就是我我甚至我对我透露一个细节，我甚至就是拎着箱子去北京去敲门腾讯的那个门去面最后都没练过。最后我非常心灰意冷，寒假要过年回家了。我心想来好不容易来北京一趟，虽然腾讯没变过。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我不然就变个其他公司。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，随便找个公司试一试。然后我就又拎着我那个行李箱去了遨游，后来你们就知道就知道后来的故事了，去了遨游，然后当天offer就发了，你想这个对比有多鲜明，我就费劲吃力，想尽能力就去。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有的时候是心态的问题，真的就是你对他爱答不理的时候，你的发挥就特别好。你但凡想要得到一个东西的时候，你在他面前就会害怕。是这样，没办法，我当时特别想进微软。我我去我去面试的时候，一道题都没做出来，真的是。其实我整个衣服都湿了，但是表现的还是很镇定，就是特别伤心。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那时候我这个很有画面感，很镇定，衣服湿透。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>整个后面全撕掉。但是我好吧，我到了一共40分钟的那个在白板上，不是白板，就白纸上写写的。Ok OK我其实第一道题的时候我思路还是很清晰的，但是我真的没在白板白纸上写过代码，然后写下去的时候就发现真的是太太难了。因为好像留的空间不大，中间还差几好像代码，然后就写的乱七八糟OK。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我这个人又是一开始不顺的话，整个就跟我高考一样。反正每次都是一开始不顺的时候，接下来就垮掉了。整个然后对后面第二第三几乎都是连思路都没有然后我整个后半段都是在想我为什么要来？我今天为什么要来？太丢人了。就是一直一直在纠结这个问题，所以就根本都听不到面试官说什么了。感觉我想起来当表现巨。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>差无比，想起来当时我拿微软offer之后，一直在纠结去不去微软。然后给plug天天跟我在telegram说，妈的一定要去他的我的dream company。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>真的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>现在终于都对上了是吧？终于对上了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>反正就实在太多了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正说回来就我自己感觉我自己找工作的经历挺偶然性挺大的，就是太太大了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对对我我还其实刚才只是分享了一个前奏。我找工作其实跟Randy有点像，也是其实我参加了两次校长，我是刚我是本科毕业了之后，工作了一段时间又去读研，读完研又参加了一次校招。两次参加校招的心态跟感觉就完全不一样了，然而时代也不一样了，OK第一次就是那个万众创业的时代，然后当时找工作就是在v two EX。V two EX上有看到有一个帖子，什么明星创业团队全部来自某高校，反正特别有名的高校。然后说请快速拨打我们的电话，说是吧，我就真的拨打了吗？拨打过去他们就说他们要找安卓程序员。我当时还是一个安卓程序员，然后我本来期待他们面试我各种代码的问题，结果就问我说能不能加班？</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后辛苦。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们的工资很低，但是我们包吃包包住不包吃，但是我们包住。我们办公地点位于上海最繁华的地段，然后啊我们拥有每天能见投资人的机会，还有改变世界，颠覆这个社区是什么什么样的这种梦想。然后我当时也是被说动了，就觉得这个招聘的人特别会说。结果去的时候发现就是创始人，然后团队也非常小，大概就是五六个人，其中还有很多兼职的人，那反正就很小了。然后去了之后确实是在上海最贵的地方。这间接导致的问题就是他发给我的那个2000块钱的工资不够是吧？连饭钱都根本不够，你知道吗？要出门随便吃个面都20。那时候13年14年.</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>OK很贵很贵很贵很贵。</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以对，但是整整个我非常感激这份工作。第一份工作真的是完全定义了我。所以我之前跟Randy某一期，好像我们我们三个录的一期还是怎么样，就说第一份工作是把你初始化的一个过程。对我就是被这份工作初始化，后来感觉在哪工作都是这个样子。</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:34]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>以上就是本期节目的全部内容，欢迎给我们点赞、转发和评论。想订阅我们的节目请在小宇宙、苹果播客、哔哩哔哩和youtube搜索代码之外，也欢迎您在爱发电或上述任意平台给我们打赏。想提供任何素材或话题，欢迎通过show note中的听众来信链接给我们提问，我们下期节目不见不散。</p>]]></content:encoded>
-            <pubDate>Tue, 20 May 2025 09:30:00 GMT</pubDate>
-            <guid>682bf331457b22ce0d901122</guid>
         </item>
     </channel>
 </rss>

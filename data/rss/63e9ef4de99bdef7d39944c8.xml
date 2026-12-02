@@ -4,7 +4,130 @@
         <title>AI炼金术</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/63e9ef4de99bdef7d39944c8</link>
         <description>关注 AI 带来的本质变化和商业机会</description>
-        <lastBuildDate>Sat, 21 Nov 2026 09:08:58 +0800</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:03:20 +0800</lastBuildDate>
+        <item>
+            <title>AI Agent 工程实战：瓶颈不在模型，而在人适应的速度</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b101c218b841ef58e514e2c</link>
+            <description>至少在目前，我感觉瓶颈并不在模型的能力，而在于人适应的速度。
+这期是 Alfred 主持的三人对谈，嘉宾是陈天（录制时任 Tubi 工程高级副总裁）和徐文浩（ZooWork 联合创始人兼 CTO）。一位管着中型公司的整个研发，一位在做创业公司，从三个角度聊 AI Agent 落到工程里的实际做法：工程团队怎么做自己的 RSI，Agent 上线后安全怎么管，以及 AI 时代的团队该招什么样的人。
+本期亮点
+工程 RSI 的三层。 陈天把工程团队的自我迭代拆成 memory、skill 和 tools 三层。公司内部的知识要&quot;做成有血缘的&quot;，从设计文档开始，计划、踩过的坑都像一棵树一样往下长，下一个 agent 沿着这条路走时能很快找到要的东西。skill 里凡是能用程序解决的部分，都应该拿出来做成工具。agent 在用工具时发现不够用，也会顺手把工具改了。
+用 Agent 改进 Agent。 徐文浩认为，今天大家说的 RSI，本质上是用 AI 来研发 AI，很像 Jeff Dean 那家公司的名字 Discover Loop：能不能在研发过程中找到一个 loop，自动去优化你的产品或者 agent。举的例子是工具接多了以后做渐进式披露，弱一点的模型常常不看工具描述就猜参数，要猜好几次才成功。这个问题不是团队自己想出办法的，而是交给研发 agent 去想：第一次调用失败时，直接在报错信息里给出正确参数。&quot;一旦你 define 出了一个好的 loop&quot;，研发效率就又提升一点，然后再去找下一个 loop。
+给 Agent 足够的信任，同时把它关在笼子里。 陈天认为漏洞&quot;已经是处在一个防不胜防的状态&quot;，一家公司没被攻击，可能只是还不值得被当成目标。陈天的团队一方面在 Mac 上做了一个叫 sbexec 的工具，用系统原生沙盒限制工具能访问的目录和网络，用来防供应链攻击；另一方面给 agent 的部署角色用最小权限，上线先走小样本灰度，并且随时能回滚，让 agent 出错时的爆炸半径最小。
+你可能已经被 hack 了，只是还不知道。 徐文浩对创业公司的建议是找一个 red team，用现在现成的工具先 hack 自己一遍。中小公司最常被盗的是各家模型的 API token，被盗后烧钱非常快。两步验证和密钥定期轮换，以前嫌麻烦，现在不得不做。反倒是 agent 误删文件这类事故越来越少，模型有时候还防护过度。
+FDE 的难点在理解业务，不在交付。 徐文浩团队在美国给餐馆做外卖平台的 agent 代运营，包括申诉、退款、优化菜单。徐文浩的看法是交付反而容易，难的是真正理解客户的行业怎么运转、瓶颈在哪里。陈天带的内部工具团队也在做类似的事：工程师直接坐到业务团队旁边，一边沟通一边让 agent 动手，半小时就能交付一版，不用再经过产品、设计一层层转述。
+AI 时代招什么人。 执行成本变低以后，人和人之间的沟通成本反而变高。徐文浩的做法是尽量找不太需要管的人，自己则一直亲手做，才能判断一个新东西是噪音还是真正有用的信号。陈天的判断是，只做上传下达的中层，以及只把 ticket 丢给 agent 的工程师，以后都会被淘汰。每个人要么往 builder 靠、要么往 seller 靠，再给大家一个明确的 loss function，让贡献可以量化、可以放大。
+时间轴
+* 00:00 开场与工程 RSI 的三层闭环
+* 06:26 用 Agent 改进 Agent：harness 与反馈
+* 12:39 Agent 上线的权限、隔离与回滚
+* 18:15 小团队如何保护密钥与控制成本
+* 22:00 外卖 Case：懂客户业务才做得好 FDE
+* 27:06 从外部交付到企业内部 FDE
+* 32:02 AI 时代招什么人：自驱与技术判断
+* 35:22 Builder、Seller 与可验证的贡献
+本期嘉宾
+* 陈天：Tubi 工程高级副总裁（录制时）
+* 徐文浩：ZooWork 联合创始人兼 CTO
+* 对谈主持：Alfred
+主持人：徐文浩、Mars
+商务合作：公众号 「AI炼金术 」菜单栏中【商务】获取联系方式</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>本期由主持人（发言人3）与许文浩、陈天围绕“AI Agent 工程实战”展开。许文浩是 zo work 创始人，产品定位为面向所有模型的托管式 H 平台，类似 cro dd manager agents 但不绑定 cloud 模型生态；陈天是 to be 的 SVP，负责从客户端、服务器到 infra SRE、internal tools 的研发体系（除 mind learning 外），并短暂带过模型团队。对话核心议题包括：RSI/ISI 在工程研发中的落地、Agent 如何优化自身 harness、Agent 安全、FDE 与 SMB 市场、AI 时代技术领导者的管理困境与组织人才判断。</p>
+<h2>关键要点</h2>
+<ul>
+<li><strong>RSI 工程化被拆成三层：memory、skill、tool/agent 契约。</strong> 陈天称公司内部要共享“比较泛的 memory”，把知识做成有血缘的树/森林：从 IC 的系统设计、开发计划一路延伸，postmortem 挂在树上，后续 agent 可 recall 后继续做。Skill 中“如果发现里面有程序可以解决的，应该把它从 skill 里面拿出来，然后把它做成 tooth”；工具如 mono rapper 的 guard rails/rapper control，agent 会调用并迭代工具。核心是给 agent 足够好的 constraint，让代码和环境滚动迭代。</li>
+<li><strong>许文浩把 RSI 定义为“用 AI 来研发 AI”。</strong> 他认为过去 new lab/伊利亚讲的是模型自身进化，而今天做 post training、改进 A、训练小模型、把开源视频模型做到特定领域 SOTA，开发过程基本 AI 驱动。他相信“SR pic 的 40 倍左右的研发效率提升”（原文如此），称自己团队虽未达到，但认为可达；做法类似 GFDN 的公司名 discover look——在研发中找到一个 look，自动优化产品或 agent。</li>
+<li><strong>zo work 的实战案例是“用 agent 改自己的 harness”。</strong> 工具接入多后采用“渐进式披露”，不把 tool 全扔给 agent，而用“to search”或“to describe”帮它找工具/描述工具。弱模型常不看描述就猜参数，可能失败三四五次；他们把问题扔给 agent 优化，得到方案是“在他调用第一次失败的时候，在错误信息里就告诉他正确的参数是什么。那他可能只要猜一次就解决了。”</li>
+<li><strong>核心判断：瓶颈不在模型，而在人适应速度。</strong> 许文浩称，一旦 define 出一个好的 look，研发效率提升一点，再找下一个 look，工程研发速度会越来越快；“至少目前我感觉瓶颈并不在模型的能力，而在于人适应的速度。”大量工程/算法问题已委托给 agent 找方案，人更多做决策与审批。</li>
+<li><strong>陈天谈 Agent 安全：漏洞防不胜防。</strong> 开源/闭源软件都有潜在历史问题；他提到“过去一周里面，这边的这个安全问题，PHP 的先后两拨的安全问题，还有 engines 本身的安全问题”，secure 团队预知后第一时间 patch。公司没被攻击“只是可能你还不是 target，或者说你作为一个 target 的价值还不够大”。Agent 调用工具权限过大是风险；supply chain attack 在 node NVI、python 体系常见，他们在 mac 下做 SSBEXEC，用 mac 原生 3 box 限制工具行为，不能访问不该访问的 folder 或执行不该执行的网络操作。</li>
+<li><strong>部署给 agent 的红线：最小权限、灰度、可回滚。</strong> 陈天称不能让 agent 做破坏性 DDL、不能直接把 traffic 打到 100%，必须小样本灰度并随时 roll back；“你要给 agent 足够的信任，同时又把他关在一个牢笼里面，让他一旦做了错误的选择的话，那么这个爆炸半径是最小的。”他提到有人 agent 执行了 IMIF，把所有的文件都删了。</li>
+<li><strong>许文浩的安全判断更尖锐：多数公司可能已被 hack 但不知道。</strong> 他说“你已经被 hack 了，但是你还不知道而已”，建议 startup 和中型公司找 red team 先 hack 自己。今天用 agent hack 成本太低，身边很多公司遇到 hack；最常见是各种 model API token/secrets 被盗用，烧钱非常快。必须开 authentic cator、做 two factor，APIK 定时 rotation；大部分中型公司没有全职 security 团队。反向看，safety/权限/RF 问题反而越来越少，agent 多跑在沙河、业务上云，destroy 权限在 dev 手里；模型有时“过度安全”，OpenAI 模型是典型，正经事也反复确认或阻拦。</li>
+<li><strong>FDE 在许文浩看来不是 specific role，而是“理解业务 loop 的人”。</strong> 他们美国有产品给餐馆做 Uber 和 DoorDash 代运营，用 agent 做 appeal、refund、优化菜单；也做 fashion、金融类 agent 客户。核心是理解客户行业与业务闭环，让 agent 端到端完成，就能做成面向 SMB 的标准化产品；这时 FDE 更像传统 product manager，不需要配 RND 团队，给 management platform、开一个 cloud code、装 platform SDK、描述需求即可上线。交付瓶颈不大，理解行业瓶颈大。主持人提到“plantier 传言是一小时接近 2000 到 3000 刀跟国航合作”，但也指出 SMB 项目五脏俱全、可能是辛苦钱，关键是能否抽象出 common parts 复用和 scaling。</li>
+<li><strong>陈天从内部 tooling 角度理解 FDE：干掉研发到业务一线的中间环节。</strong> to be 是对外 consumer side company，对内 internal tools 团队为业务部门做 agent tooling，工程师某种程度就是 FDE。给 to be 内部 def agent deficient 对接各 def team 时，工程师与 other engineer team 坐在一起了解痛点、建 work flow；给 HR、brose 做 agent tooling，原来是产品经理收集需求，现在工程师直接过去，“可能你这边说着这头就把 A 真的下一步的工作就安排好了，然后可能过半个小时之后这个东西就 deliver 了”，几个来回完成，不走产品—设计—工程师长链路。</li>
+<li><strong>许文浩谈管理：执行成本变低、沟通交易成本变高，管理成分极低但选人成本变高。</strong> 他直言“我自己现在也非常迷茫”，觉得在带团队中“好像没起什么作用”；唯一能做的是 lead by example，自己具体做很多东西。今天必须亲手做，否则不理解 AI 到哪一步；去年 11 月 OPPO4.5 模型出来后 agent 能力到一定程度，不 heavy hands-on 很难做技术决策。“最后的结论就是试了你就知道，你能有一个判断它是 noise 还是一个真正有效的 signal。”</li>
+<li><strong>陈天谈组织人才：中间层和“ticket 转 PR”型工程师会被消灭。</strong> 只做上传下达的中层、把 ticket 扔给 agent 做完再提交 PR 的工程师，两类以后会被消灭；新公司从第一天就该问“为什么需要这个角色？为什么这个角色不能用 agent 来实现”。他引用彼得·德鲁克的三类人 builder、seller、measure，认为 measure 类（finance analysis、operation 等做 control/information）最易被淘汰；不能往 builder 靠就往 seller 靠。组织可用 machine learning 的 loss function 思路：给明确 loss function，大家围绕优化，贡献易界定，不需过多管理。还提到 Paul Graham 在《黑客与画家》中解释互联网公司员工收入更高，因为工作易量化、易 scale，“ten time a hundred time”拉开距离。</li>
+</ul>
+<h2>独家细节</h2>
+<ul>
+<li><strong>许文浩的个人路径在对话中自然带出：</strong> 最早做广告算法与广告数据，公司被 360 收购；在拼多多只有二三十个员工时加入；后来自己创业做过 chat port 和海外电商；ChatGPT 出来后一直 focus 看这轮 AI 机会，做现在的公司。</li>
+<li><strong>陈天的职责边界与带团队背景：</strong> 他称自己负责“基本上从这个客户端到服务器到 info SRE internal tools”，涵盖研发方方面面，“除了 mind learning，不归我管，但我短暂的也带过一段时间的模式人的团队”。</li>
+<li><strong>许文浩的管理自白带有明显情绪：</strong> “我自己现在也非常迷茫”“你好像觉得你在团队带团队过程中，你自己好像也没有起什么作用”，以及“你唯一能起的作用就是更多像 lead by example”。这类表达不是公开报道常见的创始人叙事。</li>
+<li><strong>陈天披露内部安全工具与部署红线：</strong> 在 mac 下做 SSBEXEC，用 mac 原生 3 box 限制 agent 工具行为；部署给 agent 的 roll 要 list privilege，不能做破坏性 DDL，不能直接把 traffic 打到 100%，必须小样本灰度、随时 roll back。他还用“有人 agent 执行了 IMIF，把所有的文件都删了”作为防患未然的例子。</li>
+<li><strong>对话中的争议性/即兴判断：</strong> 许文浩说“你已经被 hack 了，但是你还不知道而已”，并称模型在安全性上有时“过度安全”，OpenAI 模型“非常典型”“很多正经事他都不让你干”；陈天则说没被攻击“只是可能你还不是 target，或者说你作为一个 target 的价值还不够大”；主持人还提到 plantier 一小时 2000 到 3000 刀跟国航合作的 rumor。</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，大家好，我叫许文浩。然后我现在在做一个start，我们的核心产品叫zo work，其实是一个面向所有模型的托管式的H的平台。如果一定要对比的话，它其实比较像cro dd manager agents，但是它不绑定在cloud的模型生态里面。然后我自己过去的背景其实也是一直是做研发，最早是做广告算广告算法跟广告数据，后来我们公司被360收购了。然后我比较早期的时候，可能只有在二三十个员工的时候加入了，拼多多。当时，后来自己创业，也做过chat port跟海外的电商。那其实过去几年，也就是ChatGPT出来之后，其实一直focus在做，看这轮AI有什么机会在创业，做现在这个公司。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家好，我叫陈天，我现在是to be的SVP负责基本上从这个客户端到服务器到info SRE internal tools，基本上就涵盖整个研发的方方面面。除了mind learning，不归我管，但我短暂的也带过一段时间的模式人的团队，对，大概这么个样还行。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们就从这个RSI去聊起。我想听一下两位无论是对这个RSI或者是实际当中一个业务对阿尔赛的一个交叉的一个理解。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那我来讲一下，就是像从工程团队来讲，就平时我们做这个软件系统，那是怎么样去像通过类似的方式去做自我迭代，我觉得主要就是三层，一个就是memory，对吧？就是你在工程领域里面，当你的agent去去构建一个新的feature，还是解决一个bug的这个过程中，他们不同的agent之间应该是共享有一个整个公司内部的这个memory，就是我说的memory是比较泛的memory，不是说是具体的某个agent的可以record memory，是整个公司内部相当于一个知识库，你可以这样理解。我们现在一个思路是说把这些东西，把这些所有的知识做成是有血缘的，比如说你从一个IC开始，然后做这个系统设计开发计划。然后在这个过程中可能你的这个文档是一路就是从一个根开始，一路像一棵树一样延伸过去。可能你做到某个地方，你发现这个模型训练的方向有问题，然后你可能做一个postmodern挂在这棵树上。然后这样以后的这个agent下一次再再来去沿着之前的这个道路走的时候，他就可以很清晰的看到这个血缘的关系，然后可以很快的去recall他想要的这个内容，然后继续往下做。所以我觉得在这个层次上面，如果你把这棵树做好的话，当然不是一棵树了。一个森林体系做好的话，那其实是非常有价值的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们现在在朝这个方向去努力，这里面就需要你要做很多特定的工具，因为市场上目前还没有这类的东西。第二个我觉得是skill，还有就是像agent点这样的契约。那在agent在工作的时候，他需要能够自我迭代这些skill，就让他一路跟着你的这个代码，跟着你的这个agent的能力往前走。但是大家在做skill的时候可能会有一个误区，就是什么东西都往skill或者往agent案例里面去去拿。我们的一个经验里面如果说是skill是属于那种，如果你发现里面有程序可以解决的，应该把它从skill里面拿出来，然后把它做成tooth。所以也就是引申出来第三层就是你的工具，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>像我们比如说有一个mono rapper，那我们有专门处理这个mono rapper的各种guard rails的一个rapper control这样一个工具。然后这个工具是agent每次都会去调用。然后同时agent发现这个工具可能不能满足当下的某些场景的时候，他也会去迭代这个工具，所以是这样去滚滚动的。因为你只有给给这个agent有足够好的constraint，让它能够把它的能力限制在一个层次里面。那你你的这个代码和你的这整一套的环境才能不断的迭代。而你的skill说OK agent可以去做这些事情，然后他在开发的过程中，他可能顺手就把skill update了，把tools update了。然后把这个memory顺着你的这个血缘关系一路往下去弄。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这样的话其实就从工程的角度来讲，就形成了一个所谓的ISI，就可以让你的agent在不断的在处理任务的时候，就变得感觉越来越具有智能性。这其实跟我们人去去一个工程师培养的这个过程是一样的。就是你工程师也不断的在磨练自己的各种各样的技能知识。对，这是我的一个一点点的认知。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>谢谢天哥。而且我觉得在现在的这个大模型，无论是pre train或者post train，真的是非常engineering heavy的一件事情。这个还真不是说古代古典的一个数学家或者是30我去憋一个大招，一个formula，然后把这个事情给解决掉，还不是那样是非常的engineering heavy。所以就像天哥刚才其实你说的那些思路。我觉得我在自己现在的这个公司，或者是我听到其他的那些的创业者，他们能做的。比如说是AI创业或者其他的，他们很多情况下都是在你刚才说的当中的某某一块儿。比如说我就集中在这个当中去去做了一些优化等等。所以我是觉得是非常肮脏的一个阿尔塞OK那我们再把话筒给文浩哥，你去聊聊这个问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就因为我我我我也不在new lab对吧？所以其实我理解过去大家讲SI就是new lab，或者说像伊利亚他们说的这个ISI更像是说模型本身能不能进化。但是其实今天我们大部分时候在说SI本质上是说我们能不能用AI来研发AI。虽然我比如我们做一些model的post training也好，或者做一些A的改进也好，本质上今天其实大家都是在用AI研发AI不管你是在做agent还是在比如说做像train一个比如说jeep这样的小模型，还是说我们想把一些open source的视频模型能够在特定领域做到sota其实在这个开发过程中，今天基本上都是AI驱动的了。然后我相信我其实是相信SR pic的40倍左右的研发效率提升的。因为我们虽然没有那么多倍的效率提升，但是我觉得那个是可以达到的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为本战绩在我们看来或者我们的研发的过程中，我我们的我认为我们也在做一个类似ISI的事情。但是这个事情其实很像GFDN的那个公司的名字叫discover look，对吧？就是你能不能在你的研发过程中找到一个look，帮你自动去优化你的产品或者agent。比较典型的是说，比如因为我们做一个媒体平台，所以我们自己做了自己的harness。但是你的agent harness或者你的agent这个loop或者run time怎么执行的，好不好呢？或者说你写的第一版，当然是你按照自己的理解写出来的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是后续的所有的改进跟迭代，其实是高度依赖AI帮你去自动迭代的。我可以举一个例子，比方说就像刚才天哥说的，A型的会有很多tooth，然后我们接到这个H的当中，当toth一旦接多了，那我们其实会让他去做这个，我们叫做渐进式披露，对吧？就是我不会把tooth全部扔到这个agent里面去。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那我们会有一个工具叫做to search或者to describe，然后来帮助艾特。知道说我能找到哪些工具可以完成工作，或者我可以描述这个工具怎么能够完成工作。如果我们去看，但是我们在写我们的已经用我们的这个过程中，会发现很多弱一点的模型。经常会猜错，就是他会说我找到了这个to，我也不去看这个to的描述是什么，我就猜参数去调用。他可能要拆三次、四次、五次才会失败。这个问题其实我们并不是靠自己研发去解决的，是我们扔给agent说你自己去想一想这个事情怎么优化，吧。那A先生说那你能不能在他调用第一次失败的时候，在错误信息里就告诉他正确的参数是什么。那他可能只要猜一次就解决了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当我们去定义说我们希望这个agent能有尽量高的catch out rate。当我们希望agent的这个调用尽量的工具调用不要出错。你会发现你把这些工作扔给一个研发的A技能的任务，他其实自己能完成这个工作。所以我自己的感受是在日常的不管是工程还是算法的研发工作中，其实大量的问题是已经是我们委托给agent说让他自己想办法去找到一个好的方案人可能只是去做决策跟审批。所以其实今天我们是在用agent去优化agent，用agent去改自己的harness。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当然所以我会感觉到，其实这个加速是在进一步发展的过程中。一旦你define出了一个好的look，你的研发的效率又提升了一点，然后你就去找下一个look。然后在这个过程中你会发现整个工程研发速度其实在越来越快的。至少在目前我感觉瓶颈并不在模型的能力，而在于人适应的速度。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:55]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我自己从我自己的一个side project中，我也能感觉出来。感谢文浩哥对这个问题的一个分享。我觉得比如说在new的大家可能会去研究我如何去。写GPU kernel，用kernel的一个加速，然后我再去加速自己如何去做这个模型的discovery。在一个工程上的，我现在的一个这公司去做的这些agent nation也基本就会是这样的一个情况。然后这个产品给了用户的一个反馈，我们希望本身这件事情也是agent的。通过一个反馈自动就去找到哪个环节当中我可以这个improvement，就这样去做了一个RSI。所以其实我们把这件事情就变得一个更加广泛的一个RSI。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>很早之前上个时代是上个时代就是大模型之前的一个时代。我们肯定是有很多的人把这些dot给连接起来。我们已经是有了一些look了。只不过现在是有了一个agent之后，我们减少了很多很多的摩擦。而且他们让他们在那个生产环境当中本身的奇思妙想或者是一些排列组合，就想到了比我们更优化的一些小的方案，然后就加快了我们整个的一个business。我觉得一个商业循环的一个loft一个快速的去转起来。我们聊完这个阿尔赛那，我觉得是这样的那无论是看做start up或者是在一个中型厂里面，大家做一个engineering，即使处于现在的一个AI的时代，大家在用这个cloud code。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后其实自己公司的内部也是在通过一个RSI的理念，再去加快自己的一个商业化的落地和网吧的一个推广。那我们再去聊一个非常现实的一个topic，这个topic也是上一期我想聊的，就是agent的一个安全我知道meta之前收了一个公司，是做一个agent的安全的。那个还是一个burkey的教授跟UIUC的教授一起去合作去去创立的。然后现在这段时间我觉得好像听到了不少在美国的公司是被hack到了。然后可能也有是中国出海的公司是被check到。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后关于agent的安全或者在大模型时代的这个安全，两位是怎么看的？当然我说一个rumor，我也不确定这个rumor是不是我反引号的rumor。因为现在这个时代打脸实在是太快了。最近大家都在觉得好像椭圆这个椭圆曲线的算法，或者这个12 12 56等等的，在在这个大模型的时候，可能也不会是一个不是一个安全的。如果大家先不管这种，这种最头部的lab他们已经get了，或者找到一个solution，是关于这些最底层的一个算法逻辑的一个问题。我们general speaking现在对这个业界来讲，这个A站的安全大家会有一个是一个什么样的现状？大家会有一个什么样的一个解决方案呢？还是从天德开始OK好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>安全这一块儿。一方面就是agent变得越来越强之后，这种原来的screen boy可以拿着agent加上这种叫REA这样的工具，就可以很快的去hack它的任何想hack的目标。所以我觉得这点目前是防不胜防。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为所有的开源软件，所有的闭源软件，只要你在互联网上肯定都有很多潜在的历史问题，然后有各种各样的风险是吧？那大家应该知道见到了过去一周里面，这边的这个安全问题，PHP的先后两拨的安全问题，还有engines本身的安全问题这些。当我们的secure团队预先知道这个潜在的问题之后，我们都是第一时间要把相关的软件去去patch。否则的话你就不知道攻击者会怎么样去利用这个漏洞，是吧？所以我觉得漏洞这块是已经是处在一个防不胜防的状态。对于一个公司来讲，你没有被攻击到，只是可能你还不是你你你不是一个target，或者说你作为一个target.</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>价值还不够大对对你像连碧安都被好了吗？然后从A镇的安全来讲，就我们刚才讲的那部分安全是我们可能平时要有很多security practice去做。但是我们自己在用agent的时候，其实有有两个方向上面的这个问题。一方面agent的它在调用各种各样工具的时候，你怎么样保证它调用工具本身的安全性，就是agent的permission？我们可能有时候会给agent权限过大，导致它执行一些不安全的操作。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>另外一方面就是A真的在调调用的这些软件，它是不是有潜在的安全问题。比如说之前曾经一度很喧嚣的这个supply in attack，就像尤其是node NVI这个体系下面包包括python体系下面有有好多supply chain的attack。那我们的应对就是我们做了一个在mac下面做了一个叫SSBEXEC这样的工具。用mac原生的这个3 box，然后把这些工具的行为限制在特定的范畴之内，就是你不能超脱这个3 box之外。比如说访问不该访问的folder，然后执行不该执行的这个网络操作。因为这些都是你在NPM install，或者是其他的一些和supply有supply chain有关系的这个东西你要会会遇到的。然后另外一点就是就这块儿你可以通过一些工具去控制。另外一个就是给agent的这个权限，那你就只能通过人为的一些手段去控制。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>比如说你让agent去去部署你的系统，那么你可能需要有一些准则是你给他的部署的这个roll要是list privilege，对吧？你不能让他去做有破坏性的这种DDL相关的事情。你可能不能让他去做这种能直接把traffic达到百分之百的这个事情，他一定是必须要经过一个很小样本的灰度，然后随时能roll back这样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>总之就是你要给agent足够的信任，同时又把他关在一个牢笼里面，让他一旦做了错误的选择的话，那么这个爆炸半径是最小的。就像之前有人agent执行了IMIF，把所有的这个文件都删了。那这种事情就是你要你需要防患于未然。对，尤其是以后A真的用肯定用的越来越多。你可能不光让A真的写代码，让age参与部署，让agent参与dialogs，去去处理线上的问题。所有这些东西都都关乎你给他究竟应该给他一个什么样的权限。权限太小的话他做不了很多事情，权限太大的话他可能又会把事情搞砸。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:14]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我觉得聊agent这肯定是你们公司exactly的，在在你们公司里最核心的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>觉得天哥后面半段聊的那个，我觉得其实对大部分的这些都还不太关键。其实今天大部分的面临的是其实是第一个问题，就是你今天天哥刚才说你的目标还不够大对吧？对我觉得一个是可能你的目标还不够大，第二个可能是你已经被hack了，但是你还不知道而已。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>可能是有可能有可能其实我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>觉得对于大部分start，如果你的产品稍微有一点点流量，我的建议都是你自己找个red team。不管是你内部还是你找一个re tim，那现在的这些工具先hack一下自己。我估计你大概率你会发现，你其实你的产品或者你的服务是挺容易被hacked的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者是很这个是我觉得对于沙塔或者中型公司，其实都面临一个问题。就是说大家为了迭代速度快，包括今天很多都是agent写的这个code，就是有很多是做的决策会相对来讲比较粗糙。然后我觉得在上一个时代，其实这个问题不太严重，是在于说我只去hack那些真正有价值的目标，对吧？你如果是个startup，或者你的公司体量没有那么大，你其实没有就是别人不会来挑你hack。但是今天hack的成本实在太用agent来heft，成本实在太低了。所以其实我已经听说过身边，我周围有很多都都遇到了各种各样的hack。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最常见今天的start up的中小公司有价值被hacked的是你的各种model的这些API token或者secrets，对吧？就是hacking了你之后去盗用你的token去去用你的模型的额度。这个其实烧起钱来非常快。我我我我觉得这个其实大家第二个是大家可能在一些机制上必须得做一些防范了。就是原来可能都不在意，比如说你的这些所有你都要开这个authentic cator对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是做这个two factor two factor的验证，所有的你这种APIK都得做定时的rotation，以前可能都觉得非常麻烦对吧？就是现在可能都是不得不做，大部分的中型公司都不一定有全职的security团队去处理这些问题。所以我觉得这个可能是今天大家面临的最最我我最焦头烂额的一个问题。你不得不花精力去处理这些问题，反而是第二点就是说safety这是第二点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个权限的问题，RF这个问题，我我我反而是觉得其实发生的越来越少。而且今天的agent的确都是跑在沙河里，而且大家越来越多的产品，包括我们的A的产品，其实都是让你把业务跑到云端。所以你本不太会导致你的这个真的产生非常大的损失。而且通常来讲，真的线上的数据库的权限，大家原来就比较慎重，不太会把分析读写的权限跟去destroy这个权。Destroy权限往往都在dev手里，对吧？Deep也通常是比较有经验的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我自己观察下来，反而是今天的模型在这些安全性上有时候会比较过度。就是你让他干一些低权限的事儿，他其实也会反复来找你确认或者阻拦。这个其实以那个。OpenAI的这个模型是一个非常典型的例子，就是我们经常觉得它已经反复过度了。很多正经事儿他都不让你干。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:00]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对吧？OK我们就是聊完这个agent的安全，我们再聊一下这agent一些落地，就是FDE。FDE这件事情我也是早就想找文浩哥去聊一下，而且也算是说你们公司也是正中靶心的一个非常主要的一些事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:17]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那你对这个美国agent这种FDE的现在的一个market的理解会是一个什么样的呢？我先说一下我之前听到的一些不同的声音。我知道这种plantier传言是一小时接近2000到3000刀跟国航合作。I don&#x27;t know现在是怎么样，所以就是非常的赚钱去做这种前端的这种部署。但是有许多人也会觉得给美国的SMB这些中小企业去做，就属于好像事儿一点也不少。就属于我们也得忙前忙后的把很多的东西，这个事儿虽然小，但是又属于五脏俱全，很多方面我们都要考虑到。所以最后就变成了我们赚了一个辛苦钱，并且这个钱去看一下到底能不能抽取出来，抽象出来。它是一个common parts，就因为这个就是复用，scaling最重要的是不是有很多的common park这个层能在我们这个info这边能能沉淀下来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我不太确定这件事情，我们根据你这么长时间来这边做，这个是你对现在美国的SMMB这个市场的一个理解去做FDE，这是一个怎样的一个情况呢？是属于真的是其实大家没有发现的一个地方，还是属于或者是你你在在耕耘这个市场当中，你找到了怎么样的一个方法论呢？能能support这个start up非常快速的再往前走。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们的体感就是因为我们不像planty那样做做什么战争部的生意，对吧？对，我们其实是看到我们自己的体感，我觉得是两类。第一个是我觉得说我们不把FDE当成是一个非常specific的role，我理解FDE就在我们这里，我们对很多的同事，我们没有叫他FD，但是他其实今天干的是一个FD的事儿。比如说我们在美国现在有一个产品正在推，就是做给餐馆做uber和door dash的这个代运营。用agent给他做代运营。比如说帮你能把这种appeal各种refund，帮你去优化菜单等等这一系列的工作。然后我们也做过一些fashion类的或者金融类的一些agent的一些客户。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我自己的观察是说，其实我们把FD我觉得是因为整个industry需要一个新名词而已。本质上是今天是FDE干的事儿，是最重要的是能理解客户到底的业务是什么样子的，是有一个什么样的loop，能让agent的端到端去完成。然后只要能做到这一点，那可能我能做成一个面向SMB的标准化产品。我们也认为它其实是个FDE，但是这个时候它其实更像传统的一个product manager。只是说今天这个product manager你都不需要给他一个RND的团队了。你只需要给他一个，比如说我们自己的management platform，他自己开一个cloud code，装上我们platform SDK，他去描述他的需求。那么一个agent产品就给这个业务上线的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当然后续可能会有一些engine去看说我能不能对这个代码做一些clean up或者做一些优化。但是实际上你可以认为说我只要理解这个业务，然后我能够定义出客户的业务中的闭环，我就能快速把这个产品推上线，可以开始使用了。当然需要engineer team。很多时候就是为了比如说我们前面说的security，或者效率，或者后续的迭代效率。所以我自己觉得今天FDE最重要的是它是不是真的理解客户这个行业，或者客户的业务，或者这个industry。并且他并不排斥使用AAI的这个能力。因为今天我觉得agent的能力已经非常强了。你只要能够理解客户的意义，客户的业务，你把事情描述清楚，然后你的团队本身有个比较好的agent info。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个事情其实是没有太多的瓶颈的。从交付的角度其实没有太多的瓶颈，但是从理解的角度其实瓶颈也非常大。就比如说当我们的团队需要理解一个外美国的外卖业务是怎么样的对吧？他他其实我觉得这个事情其实既容易又困难。既容易是大家都觉得外卖这个业务一听就理解，困难是因为说是不是真的能够闭环去解决。我们去理解一个fashion的业务是怎么样的那很多时候你需要的是一个真正理解行业这件事情是怎么运转的，以及瓶颈在哪里的那个人。反而交付我觉得是容易的一个事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那天哥你从你的这个角度来看，你觉得无论是像这个FDE，或者你理解成了你们公司在跟其他这些公司去交互的时候，你不觉得你会把你公司一一大块的业务交给其他外包的这样的公司来去做吗？或者怎么跟他去去交互。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，FDE这件事情我没有，因为tube是一个consumer side的company，吧？我们对外其实是没有这方面的太多的交互。但是对内的话其实像我带的这个internal two的团队，我们要为其他的业务部门做这些agent的toling。潜在的我们的工程师，也就是某种程度上的这个FDE。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我认为FDE这个词儿其实更多的是说，原来从研发到业务的一线，中间可能有很多环节？现在FDE把这个中间环节，就因为技术的进步，把这些中间环节都给干掉了。工程师直接到最前沿，就像文浩刚才讲的说，他就必须必然要对业务有非常深刻的理解和认识，才能把这件事情做好。就比如说像我们我们internal two会交付我们to be自己内部的def agent deficient，他对接的就是各个def team。那怎么样把这个东西推好呢？那就需要我们的工我们这个team的工程师跟其他的engineer team的团队坐在一起，然后了解他们的痛点，了解我们怎么样建立一些work flow，然后帮助他们去更好的使用这个工具。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>另一方面，比如说我们给HR给brose那边做一些agent的tooling，也是类似的场景。就是原来是产品经理去收集这些需求，去了解痛点，现在变成了工程师直接过去，然后跟他们直接在在一个环境下面。可能你这边说着这头就把A真的下一步的工作就安排好了，然后可能过半个小时之后这个东西就deliver了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后他们看是不是符合过去就可以非常快速的交互。然后把最终用户那边的对于agent的需求，对这个agent如何跟他们的业务更好的结合的这些点就能够很快的几个来回就弄完，而不是走非常传统的产品。然后再走走设计，再走一路一条线。可能到工程师的时候，这个东西已经变了好几道了。而且这就是我对FDE的一个非常粗浅的一个认知。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以你看这件事情我们总结一下，根据实际当中我们在做start up或者是一个公司内部在往外做大模型拉着蓝轨的model需要context。作为一个工程师来讲，其实我们也在疯狂的在去吃contact。作为一个物理的人和一个大模型，为了把这件事情去衔接起来，能往前推，两方面都在疯狂的吃context。以前是没有这些大模型的技术了解一点点的一个斗，但是我们很小的一个contact，但现在给大家赋能的是所有人都需要往前冲，那就我们的context window就开的很大。所以在这个时候请按照五岳剑派的各种分法。你还会有这个applied scientist，还有一个data engineering，然后再so engineering，反正我们自己就给自己安排了很多很多的这种title。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:54]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是到现在这个状态，我觉得从那很早的neural lab他们开始去去写的时候，这些人其实就无论是对算法的info然后对数据以及product其实都是有规有非常好的一些就很全栈了。他技术技能上就是各种skill技能树都点满了。然后以前可能大家一个skill一点也就就可以换碗饭吃，就做一个小中产。但是现在你的技能数就不得不因为你下面的agent它自己扩展的这些skill就很多，所以就逼着这一波人其实你就得了解的很多。然后好处是你我们把一部分给托管，我们就默认OK这个OKI跟anthropic它有基础的一些原智能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当我们把这个问题切的还可以的时候，它其实就可以帮我把这个问题给解决。然后逼着我们这些猎人或者是builder，就不得是不得不向外部，向环境当中去拿到更多的这种enviro的和反馈。就像是RL一样，我们首先要把这个外界的环境吃的足够多OK。我们再从这个再往下再去聊一下，你觉得对一个技术领导者，你们的最大的一个挑战是什么？或者一个take away的心得是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实你说说怎么带团队这件事情，我自己现在也非常迷茫。就是非常迷茫是说我觉得好像没没有什么太好的办法没有什么太好的办法。我的是说在传统意义上，其实管理本身还挺重要的。就是在PAI的时代是因为。我觉得就是传统公司的，因为执行成本很高，你做任何一件事情你执行成本很高。所以本身你要花很多事情讨论来做一个决策，说具体的设计或者某一个事儿怎么做。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>今天其实面临一个执行性成本很低，然后人与人之间的沟通的交易成本变得很高。所以实际上我们今天在一个star的实践里，其实是管理的成分变得极低。你甚至可以认为不太管团队了，但是对人的选择的成本变高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是你尽量去找那些不太需要你管的人，他其实跟技术水平高低，甚至有时候都没有那么有关系。最好是你不去晒，需要管他给他分配任务，他也能自己找到一个事儿来做什么。因为他只要有这个意识，他本身成长的也会很快，做的也会很快，这个是第一个乞丐。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但的确你也很迷茫，就是你也不知道这样做对不对。因为你好像觉得你在团队带团队过程中，你自己好像也没有起什么作用。你唯一能起的作用就是更多像lead by example，就是你自己也具体做了非常多的东西，然后是各种你觉得的information，然后看团队是不是也这么做了。我觉得大概也就这个是我自己现在的这个体感。但是也比较迷茫是在于说原来你觉得起了很多作用，然后现在你觉得你好像煤气什么再从从团队管理的角度来讲，好像没起什么作用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第二个我觉得说今天你第二个不得不做的选择，就是说你不得不自己亲手动手做很多事情。是因为不做的话，其实你不理解今天AI到底发生了什么。因为我去年因为我觉得特别是去年11月份OPPO4.5这个模型出来，然后AG能力到了一定程度之后，如果你不非常heavy handsome做很多事情，你其实很难理解说今天agent能做到哪一步了，对吧？就像天哥说他做了很多application，我相信他如果今天只是pure的去做一个，因为一个VP肯定是非常忙的，那你肯定很难去做出一个好的一个技术决策。那你只能说你别人所有的noise你都得试一下。最后的结论就是试了你就知道，你能有一个判断它是noise还是一个真正有效的signal。所以这个是我目前实际采用的方法，就是不太管团队就尽量挑一些不太用管的人在团队里，然后自己尽量的多去站在行业前沿，知道发生了什么，以及尝试觉得自己去判断这个东西到底有效还是无效。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:23]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>天哥你对这个问题怎么看呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我我觉得我觉得文浩说的非常好，首先你要找那些有自驱的，然后不需要你管的人，对吧？然后再就是阿菲你刚才也讲到的那种就是中层它如果只是一个上传下达起这样一个作用。甚至有些工程师他可能他在有了agent之后，它的价值更多的是把他他给他的ticket，给他的这个需求他扔给agent，然后agent帮他做完，然后他他再把这个PR提交了，对吧？那我认为这两类人都是以后会被消灭的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>以后对于agent就是AIAI时代agent的时代来讲，你要想一件事情就是你在这个组织里面能提供什么样的价值。我认为很多新公司可能在从构建这个公司的第一天起就会去想，我为什么需要这个角色？为什么这个角色不能用agent来来实现，对吧？我记得我忘了是谁，可能是彼得德鲁克说的。就是这个公司里面有三类人，一个是builder，一个是seller，一个是measure。就是measure这类的人，其实我认为在今天的这个agent的时代是最会被淘汰的。就比如说你做这种finance的analysis什么的，你做各种各样的Operation，就是他的这个职位的目的更多的是做做一些control，或者做一些information。那这样的这个角色一直能做得很好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>如果说在企业内部到未来几年，如果说一个人他不能往builder一个方向去靠，那么他一定要往seller方向去靠。Builder就是我来做产品吧？我能deliver价值。然后cyl ER就是我能把这个d build liver的价值，我把它卖出去，把它真正兑现成这个钱。这个卖出去有可能是通过social media做marketing，它也是一种卖，对吧？可能是这种通过sales去交易，它也是一种卖。所以我认为就是以后可能公司内部泛泛的说的话，这两类人是价值最大的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而在中间你说有哪些环节需要去管理，管理的价值有多大？如果说这些人他们能有足够好的驱动力，以及有足够好的目标，就像我们就我经常会用machine learning来来来套用，就是machine learning的一些方法来套用这个就是loss function，对吧。如果说你给所有人一个非常明确的loss function，他们的工作就是去围绕着这个loss是loss functions去优化，然后优化这个结果。那首先它的这个业绩本身跟，最终这个公司的结果是非常直接的卖，就是你很容易界定一个人他的贡献有多大，他在没在在干干工作对吧？然后另一方面就是他自己有了一个非常明确的可以每天去优化的这个目标之后，他可能不需要被过多的去管理，反而是他的活不应该被束缚。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就像现在很多很多这种纯的AI公司，他们的研究员，就是我我相信没有人说今天给你说你要做这件事，明天你要做那件事。他们更多的是说OK这个大方向，我们我们要实现ISI或者说我们要实现AGI。你朝着这个方向一步步去优化，一步步去努力。那你你你努力你得到的这个成果是很很容易被量化的。一旦是容易被量化的话，那那你的这个工作的价值就可以提现。所以我认为以后就是我们怎么样在公司里面能够找到，作为一个员工来讲，你的工作价值究竟是什么？把你怎么样能把这个价值放大。我记得黑客与画家里面那个谁，paul graham也提到过，说为什么互联网公司的这个员工，他的这个收入会更高一些。就因为他他的这个工作本身是一个是可容易被量化。第二个是容易被skill，就是你可以非常容易的去ten time a hundred time去去跟别的人拉开距离。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>回到一个就是我我自己的话，我是会花很多时间去在做产品和做做这个代码方向。就像说的就是这些新的东西你如果不去跟进，你如果不把自己set成一个example的话，那你底下的这些团队他们也可能就会觉得这个东西不值得去尽量。久而久之，整个团队就是一个并不去关注趋势的发展，未来的发展的这样一个状态。然后自己做这些事情，一个最大的好处是你你很轻容易去辨别你底下的人，究竟哪些人是只是做上传下达？哪些人是真正提供更有价值的，这个就是add value的这这些人OK。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们今天的聊天就到这儿。好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>谢谢两位的时间。好，谢谢。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:54]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>谢谢涛哥，谢谢天哥。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>okay, good bye.</p>]]></content:encoded>
+            <pubDate>Wed, 02 Dec 2026 13:30:50 GMT</pubDate>
+            <guid>6b101c218b841ef58e514e2c</guid>
+        </item>
         <item>
             <title>AI 来了，这些公司快死了……吗？</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b0048d06f7bbb70cd588ecf</link>
@@ -8874,314 +8997,6 @@ BGM：
 <p class="transcript-line"><span class="time"><strong>[00:54:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>丢丢。</p>]]></content:encoded>
             <pubDate>Wed, 27 May 2026 13:49:36 GMT</pubDate>
             <guid>6a170ca392551efcff171aa5</guid>
-        </item>
-        <item>
-            <title>王建硕：Markdown，是新时代的编程语言</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/6a145491fe904f387314d866</link>
-            <description>王建硕一上来就跟我说：「徐文浩上一期讲怎么治理&#x27;屎山代码&#x27;——我不是特别同意。」
-他的反驳是：屎山代码就是不可维护的代码，根本不需要去维护。「代码不存在错误，只存在跟你的 intention 不一致——所谓 bug，要么是 bug 本身，要么是 feature 写得不对。」治理屎山代码的所有方法、所有 skill、所有最佳实践——王建硕都认同——但他认为这一刀切错了层：你不该去改 source code 这一层，你应该改它上面的自然语言。
-这一刀划下去之后，他跟我聊了 1 小时&quot;AI 时代真正的程序员长什么样&quot;。
-中间最神经病的一段，是他拿手机给我看他做的 APP——
-最重要的功能叫「用户反馈」。用户随便写一句&quot;字体大一点&quot;或&quot;增加一个 XX 功能&quot;，5 分钟后 APP 就按用户的反馈更新了。AI 接到 GitHub Issue 自动拉代码、自动写、自动 build、自动推 TestFlight。
-我以为这已经够离谱了。过几天他又跟我说：
-「我现在不需要用户反馈了。它自己想想要更新什么，它就自己更新自己。」
-他给那个 APP 接了一个 PM Agent。AI 自己判断「下一版应该做什么」，然后自己把功能补上去。王建硕从开发者，变成了那个翻手机看自己 APP 又变成什么样的好奇用户——「我都好奇今天它又变成了什么样」。
-这一期是给所有产品经理、程序员、创业者的。如果你今天还在跟 AI&quot;聊天&quot;——这一期请认真听完。
-【嘉宾】
-王建硕｜互联网老兵，百姓网创始人。最近一两个月他又重新「上岗当程序员」——只不过这一次他写的不是 C、也不是 Python，是一堆.md文件，让大模型按 schedule 跑。他自己一个人，跑了 4 个 Agent 团队（PM / 工程 / 市场 / 客服），其中 PM Agent 会自己决定下一版要做什么，不再需要他亲自指挥。他的 APP 五分钟更新一个版本，每天审完核就上线。
-【本期亮点】
-「徐文浩讲&#x27;治理屎山代码&#x27;，我不太同意」——开场就是一记隔空交锋
-王建硕一开口就跟前一期嘉宾徐文浩抬杠。徐文浩前期主张：要用 skill、用最佳实践、用各种治理工具，让 AI 写的代码可维护。王建硕的反驳是——屎山代码就是不可维护的代码，根本不需要去维护。他的意思大致是：屎山只要不被人看到，它就不是屎山。他承认徐文浩讲的治理方法都对，但他认为这一刀根本切错了层：你不应该在 source code 这一层做治理，应该在它上面的自然语言层。
-「代码不存在错误，只存在跟你的 intention 不一致」
-王建硕重新定义了什么是 bug：所谓错误，要么是 bug 本身，要么是你的 feature 写得不对——本质上都是你的意图（intention）没说清。他举例：在 C 语言里你说print color，没指定颜色，编译器给你 print 出白色——这是 bug 吗？不是。这是你没说要蓝色。所有现在大家骂&quot;AI 写的代码不对&quot;，其实绝大多数都是自己 intention 给得不清晰，跟 AI 无关。这就是他为什么不同意&quot;治理 source code&quot;——治理治错了对象。
-「用户写反馈，5 分钟后 APP 就按你要求改完」
-这是这期最神经病的一段。王建硕的 APP 里有一个功能叫&quot;用户反馈&quot;。用户随便写一句——&quot;希望字体大一点&quot;、&quot;增加搜索功能&quot;——5 分钟之后，APP 就按这条反馈生成了一个新版本。技术链路其实很朴素：用户反馈直接落到 GitHub Issue，触发一个 hook，Claude Code 自动拉代码、写代码、跑测试、合主分支，自动 build，自动推 TestFlight。「从你提交问题到你的手机上面可以测试它，大概五分钟左右 APP 更新一个版本。」
-「我现在不需要用户反馈了——它自己想要更新什么，自己就更新了」
-更狠的是后面这一层。王建硕给那个 APP 接了一个 PM Agent——没人提反馈的时候，AI 自己判断&quot;下一版应该做什么&quot;，然后自己把功能补上去。「我每天大概每隔一两个小时，那边 TestFlight 就会咚咚地说一个新版本发布了。我就很好奇今天它又变成了什么样。」他从开发者变成了那个翻手机看自己 APP 又变成什么样的好奇用户。
-「我手写了几万行自然语言，才让这套系统跑起来」
-那这件事是不是甩手掌柜？不是。王建硕反复强调：「我所说的自然语言是真的手写，不是大语言模型生成。光你自己一个字一个字敲的自然语言，可能你都至少要敲个几百行。」他的工作目录按 Model / View / Control 分层，子文件夹里几万行.md。他手写自然语言的颗粒度，就是他对这个项目的控制颗粒度。&quot;你的不满意，是对它的缺省值不满意——但它的缺省值不是你的内容。&quot;
-「聊天不叫程序，聊天叫 debug」
-王建硕抛出一个让我反复回味的判断：程序，是你写好的、确定的、可以被定期或被 trigger 执行的、给你出结果的东西。聊天的反面就是写程序。「聊天是一种非常快速的 debug 方法，但它不是你写程序的方法。」他估算现在 90% 的人用 AI 还停留在&quot;打开 Python 命令行学语言&quot;那一层——不积累、不沉淀，第二天再来还是一样。
-「自然语言是新的&#x27;汇编&#x27;，Python 正在变成新的&#x27;屎山&#x27;」
-王建硕画了一张产业演进图：机器码、汇编、C、Python、自然语言——每往上一层，下一层都变成&quot;屎山&quot;——人不可读、不可维护，但不影响人类继续生活。LLM 是新的编译器，自然语言是新的&quot;汇编&quot;。这一张图反过来也是他不同意徐文浩&quot;治理屎山代码&quot;的理论基础——你治的不是地基，治的是上面那一层；地基让它沉下去就好。
-「程序员就是上一代的抬轿子的人」
-全集最有共鸣的隐喻。&quot;我们以为抬轿子是真的力气；忽然变成车了，我们以为我们对车也是有控制的——但其实你早离开了。&quot;程序员现在被困在&quot;教父&quot;的位置——他们的代码能力可以被 AI 完全替代，但因为情感蒙蔽，他们学开车的意愿反而远远低于一个普通人。&quot;离新技术越近的产业工人，是越惨的。&quot;
-「你每天烧多少 Token，是 AI 时代的 GDP」
-王建硕的硬指标只有一个：Token 使用量乘以单价。不管你 PPT 多 make sense、不管你说你 AI 认知多牛——A 组织和 B 组织看一眼 Token 量就分胜负。他自己一天烧大约两千美金。&quot;省 Token 这件事，就像身体上的一个脓疮——你不把它清掉，你看不到真正里面到底是什么问题。&quot; 他最近做的海报上写：使用 Token 拥抱浪费。
-【时间戳】
-01:40 王建硕跟徐文浩抬杠：屎山代码不需要治理
-02:24 屎山代码的真实定义：不可被人维护的代码
-03:18 屎山只要不被人看到，它就不是屎山
-06:00 重新定义&quot;屎山&quot;：人不可维护的代码
-06:51 代码不存在错误，只存在跟 intention 不一致
-07:06 王建硕承认徐文浩方法都对，但切错层了
-12:12 聊天不是写程序，是 debug
-14:43 真正的&quot;程序员&quot;长什么样：工作目录、文件夹工程
-21:47 抬轿子的、教父和驾驶员
-33:08 王建硕的新身份——一个人 4 个 Agent 团队
-37:18 用户写反馈，5 分钟后 APP 自动改完（核心段落）
-38:17 「我现在不需要用户反馈了——它自己想要更新什么自己更新」
-38:30 整套流程拆解（反馈、GitHub Issue、Claude Code、TestFlight）
-39:38 PM Agent：让 AI 替代用户反馈做决策
-45:30 「APP Store 我已经不下载了」+ 即抛即用型软件
-50:25 21 世纪所有人都需要会用计算机——10 年后所有人都会用 AI
-1:02:01 唯一硬指标：你每天烧多少 Token
-1:04:20 拥抱浪费：使用 Token 拥抱浪费
-欢迎订阅「AI 炼金术」的播客，以及同名公众号、视频号
-「AI 炼金术」是一档由徐文浩和任鑫——两位多年老友、AI 领域的资深从业者——打造的播客。这里是探讨 AI 和创业的理想聚集地，我们会邀请一线创业者、产品产品和科研学者，深入探讨 AI 如何重塑行业、变革生活，以及如何从 0 到 1 打造 AI 原生产品。
-我们的讨论会涵盖多个话题：从 AI 如何改变世界的未来，到如何找到 AI 创业的 PMF；从如何利用 AI 降本增效，到怎样将 AI 技术融入日常生活……如果你对 AI、产品、创业感兴趣，这里有满满的干货和一线实战经验，欢迎关注并推荐给你的朋友，共同探索未来的无限可能！
-商务合作：公众号 「AI炼金术 」菜单栏中【商务】获取联系方式
-节目主理人：
-徐文浩：某AI创业公司联合创始人，正在面向全球市场开发AI应用。连续创业者，参与过多家创业公司，拼多多早期员工。广告科技公司MediaV的算法和数据负责人，后被360收购。离开后加入成立不到1个月的拼多多。后创办了基于AI的海外客服聊天机器人公司 BotHub.AI 和 海外社交电商平台 Bukito 都宣告失败。2023年再次下场创业。
-任鑫：美元基金合伙人，主要在投资和孵化面向全球市场的 AI 应用。之前是连续创业者，曾经打造“今夜酒店特价”用移动互联网应用特价销售酒店尾房；被京东并购后内部创业“京东到家”开展本地即时零售业务；2015 年再次创业 Get 探索对话式人工智能助理成为先烈；2021 年出售公司，2023 年重新回到 AI 世界。
-播客剪辑：
-十六颗糖
-BGM：
-片头：Shortwire - Reconfig
-片尾：Sam Wills,Honey Mooncie - Traingazing</description>
-            <content:encoded><![CDATA[<div class="episode-summary">
-<h3>内容摘要</h3>
-<h3>主题概述</h3>
-<p>这期节目是王建硕（资深技术博主、连续创业者）与主持人的一次即兴对谈。核心议题是：在AI大语言模型时代，编程范式正在发生根本性转变。王建硕提出了一个颠覆性观点——<strong>Markdown（或自然语言）才是新时代的编程语言</strong>，传统的手写代码（如Python、C语言）正在沦为“汇编语言”级别的“屎山代码”，人类应该像当年离开汇编语言一样，彻底离开这一层，转而“驾驶”AI，用自然语言编写可重复执行的“程序”。</p>
-<h3>关键要点</h3>
-<ol>
-<li>
-<p><strong>核心观点：大语言模型是“新的编译器”，自然语言是“新的源代码”</strong><br />
-    王建硕认为，我们当前所处的阶段，大语言模型（LLM）相当于一个“编译器”，它把人类的自然语言（如“打印蓝色的你好”）编译成Python代码，Python再编译成机器码。因此，<strong>如果AI生成的代码不符合预期，应当修改“源代码”（即自然语言指令），而不是直接修改编译结果（Python代码）</strong>。“你如果觉得这个地方不是你所要的，不要去抱怨这个大语言模型，是因为你给他的instruction不清晰。”</p>
-</li>
-<li>
-<p><strong>真实故事：从“教父”到“驾驶员”的比喻</strong><br />
-    王建硕用一个生动的比喻解释了技术变迁：过去人类是“抬轿子”的，以为所有努力都是为了前进；现在有了“车”（AI），前进的动力远超人力。但人必须学会“驾驶”（控制AI），而不仅仅是抱怨车不好用。“现在忽然变成车了，我们觉得车往前走的动力已经比人强很多了，我们天然就把控制这个部分认为也都是这个车该做的。但是实际上已经分离了……当你只会抬轿子，还没有学会开车的时候，这个车是不好用的。”</p>
-</li>
-<li>
-<p><strong>独家判断：程序员是AI时代最危险的职业</strong><br />
-    王建硕直言，程序员因为对旧技术（手写代码）投入了大量情感和技能，反而成了最不愿意学习“驾驶”AI新技能的人群。“我们现在很多的程序员，他的代码能力完全被AI取代。但是他的驾驶能力，他又因为各种各样的情感蒙蔽了自己的眼睛，使得他们学习这个驾驶能力的意愿是远远低于普通人的。”他认为，离新技术越近的产业工人，在变革中往往越惨。</p>
-</li>
-<li>
-<p><strong>实践建议：少跟AI聊天，多写“程序”</strong><br />
-    区分“聊天”和“写程序”是王建硕的核心建议。他认为大多数人使用AI的方式停留在“交互式聊天”，这就像在Python交互环境里输命令，无法积累和复用。他呼吁：“对于普通人来讲，你应该少跟AI聊天，多写程序。对于程序员来讲，你应该少写代码，多写程序。”这里的“程序”指：<strong>写在<code>.md</code>或<code>.txt</code>文件里，可以被定期、自动执行的自然语言指令集合</strong>。</p>
-</li>
-<li>
-<p><strong>独家数据/方法：用“文件夹”和“token消耗量”管理AI项目</strong><br />
-    王建硕分享了自己实际工作流：他像管理编程项目一样管理AI项目，在文件夹里存放<code>角度.md</code>、<code>VI.md</code>、<code>voice.md</code>等多个自然语言文件，形成一个“工程”，然后由LLM作为编译器统一执行。他提出一个衡量AI使用深度的硬指标——<strong>token使用量</strong>。“不管一个人跟我讲他的AI的认知有多牛……我只问一个问题，你每一天的token使用量是多少？”他认为，要敢于“浪费”token，才能突破原有思维定式，看到真正的可能性。</p>
-</li>
-<li>
-<p><strong>真实故事：一个会“自己更新自己”的APP</strong><br />
-    王建硕介绍了他做的一个实验性APP。该APP有用户反馈功能，用户提的需求会通过GitHub Hook触发Cloud代码，自动生成新代码、测试、打包，并在5分钟内通过TestFlight更新到用户手机上。他甚至取消了用户反馈，因为AI会“自己想想接下来要更新什么东西，他就会自己更新自己”。这个实验让他窥见未来：当开发资源变得无限时，产品形态和项目管理流程将被彻底颠覆。</p>
-</li>
-<li>
-<p><strong>争议性判断：大多数人已进入“带薪失业”状态</strong><br />
-    王建硕提出，“我们这一代人，大多数人现在就已经进入了叫做带薪失业状态。就是我们还在拿着工资，但是我们的工作其实没有了，只不过说别人还让你坐着而已。”他认为，AI不是来提升效率，而是要把人类挤出当前这一层。但人类会因此上升到更高层解决问题，类似于打字员被电脑替代后，转向了CAD设计等工作。</p>
-</li>
-<li>
-<p><strong>个人经历：20年前的错误预测与当下的路径判断</strong><br />
-    王建硕回忆了近20年对计算机普及的预测。他承认自己最大的预测错误是：<strong>没有估计到AI冲击的路径会如此“凄惨”</strong>，工程师和程序员的失业潮来得如此迅猛，旧工作消失与新工作形成之间存在1-2年的痛苦时间差。“对于被影响的这批人来说的话，非常痛苦，非常严重。”</p>
-</li>
-</ol>
-<h3>独家细节</h3>
-<ol>
-<li>
-<p><strong>对“屎山代码”的即兴重新定义</strong><br />
-    王建硕没有采用传统的“屎山=低效、混乱”的定义，而是从编译器演进的角度给出了一个极简且带点黑色幽默的新定义：“只要不被人看到，它就不是屎山。”他认为，就像没人去手动维护汇编语言一样，未来的AI生成的代码，只要人不需要去手动修改它，无论内部多“屎”，都不是问题。</p>
-</li>
-<li>
-<p><strong>情绪化的真实表达：程序员妈妈的“洗衣机理论”</strong><br />
-    当主持人问到程序员为何固执时，王建硕脱口而出：“就跟我妈妈一直说这个洗衣机洗的没有手洗的干净一样。”他认为程序员坚持手写代码，就像老一辈认为手洗衣服更干净，是一种基于旧经验的情感依恋，会让他们在AI时代陷入最大风险。</p>
-</li>
-<li>
-<p><strong>细节故事：财务同事自己写小游戏</strong><br />
-    在谈到未来软件开发形态时，王建硕随口提到：“我们公司里面的那十几年的财务的同学都自己写了一个小游戏，玩的可开心了。”这个细节生动地暗示了他所设想的“AI辅助编程”已经让非技术人员也能参与到软件开发中，极大地降低了编程门槛。</p>
-</li>
-<li>
-<p><strong>即兴的“带薪失业”与“AI的阿姨”场景</strong><br />
-    主持人自嘲“感觉我现在就是帮AI打杂的”，王建硕立刻接话：“我们就是AI的阿姨。”这个即兴比喻准确地描述了当下一种现象：人类常常需要为AI的“不方便”而做一些手工辅助工作（如注册域名、支付），但他预测这只是暂时的，这类机会（创业点）会迅速被技术磨平。</p>
-</li>
-<li>
-<p><strong>“不甘心”是对缺省值不满意</strong><br />
-    当主持人抱怨AI生成的代码“老不满意”时，王建硕一针见血地指出：“你的不满意是对它的缺省值不满意。但是它的缺省值不是你的内容。” 这一句点破了很多人对AI的“虚幻期待”——误以为AI应该知道用户没说出来的所有细节，实际上用户需要做的是更精确的“控制”（input），而非抱怨“编译器”不够聪明。</p>
-</li>
-</ol>
-</div>
-<hr/>
-<p class="transcript-line"><span class="time"><strong>[00:00:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一旦编译器诞生，汇编语言就进行了。其实我的屎山代码，人类就完全离开了汇编程序。因为只要是一个正常的工程师都会去解析语言，而不会也会编。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以说对于普通人来讲，你应该少跟AI聊天，多写程序。对于程序员来讲，你应该少写代码，多写程序。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>多写点MD或者点TST的文件，而不要跟大元模型聊天。其实我们这一代人，大多数人现在就已经进入了叫做带薪失业状态。就是我们还在拿着工资，但是我们的工作其实没有了，只不过说别人还让你坐着而已。但是我们会出现很多新的工作，但这个工作一定不在我们现在的这个层次。这一轮它不是来提高我们工作效率，主要是把一些事情彻底把人类挤出这一层。但是他只要挤出了这一层，人类一定会到上一层去解决这个问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>欢迎来到新一期AI炼金术。今天是我们刚刚开完一个会，然后王建硕同学说不如我们录个扑克，然后我们现在就开始录了起来。好的，你是失踪人口，有一段时间你每天更新博客，更新那个文章什么的，无数人追更，然后很久不见了，然后最近两天突然又勤奋起来了，请问发生了什么事情？</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>前面一段时间一直还是比较安静，先休息一下。但是最近又在开始疯狂的在搞AI的这些部分，还是挺受触动的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以有好多想法，来来来把想法一个一个的说一遍，我就可以在旁边歇会儿。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第一个咱们就可以聊聊始山代码那个事儿。前一段你不是说跟徐文浩的那个博客吗？在讲始山代码，我觉得我还不是特别同意。好的原因是说始山代码的意思是不可维护的代码。对，不可能维护的代码。但是我会认为这个时代已经变了。我又一个命题说我们的汇编语言，就是这个机器语言到底是不是实战代码。我们都知道任何人C语言也好，python也好，什么也好，到最终都是要会变成那个汇编语言的对，汇编语言它里面那个function非常少要的就是move，最基础的那个东西就是哪怕一行C语言代码都要翻译编译成恨不得现在你现在library可能都要几万行的汇编语言语言，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>汇编语言是不可维护的，不可人维护，或者说它不可直接编辑的方式来维护汇编语言或者机器语言。至少大家所有人都承认，除非现在讲写那个最核心的科，哪怕最核心科，我觉得都不见得了，就是没有人能直接去改汇编语言了。可以，但是不会有人去做了。即便你要改的话，大家的做法不是去直接改汇编语言，是改它上层的C语言。比如一A等于B加1，你要想把B加2，你不会在下面的那个地方那个registry，那个地方汇编语言里面去改，你肯定要把它改成B2就可以了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>突然有一个遥远的回忆，在大学的时候。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好像在大学里面就是这么干的。他其实在编语言原理，就是说你我不能说汇编语言不能改，只不过有比改汇编语言高效且准确的多的方式，就是改源代码。对C的源代码。对，通过改C的源代码的方式改汇编语言。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>如果要是说你的习惯还停留在说我就是一个汇编语言工程师的话，那么编译器所产生的汇编语言绝对是史善第一，你看都看不懂，根本不可能看懂。第二你根本无法维护是。第三根本无法修改。第四，你修改完了以后，它一定是bug满世界都乱飞了，不可能让你在那几万行汇编语言里面你改的。这个不影响别的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是如果要是说你把它上一层说我改新语言，C语言可能这几万行的汇编语言上面，C语言可能就是七八行。只不过它引入了大量的library什么的，就这么几行。然后你把它稍微改一改，汇编就改了。所以从这个角度来说，我可以断定说是这一层只要有了编译器，编译器不存在的情况下面，我认为汇编语言没有实战，就是所有人都是直接写手写汇编的时候，我认为汇编语言的还是基本可控的。虽然大家只写几十行几百行，基本上可控，因为都是人写的，那就是人可以理解里面加满了注释。对，那时候工程师也有这个能力了。一旦编译器诞生，汇编语言就进行了75的13代码，人类就完全离开了这个汇编层。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为只要是一个正常的工程师都会去写C语言，而不会写汇编。现在的问题就在于说，我们已经习惯了写python写C对吧？对，写这种自然语言。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后现在又出现一个新的编译器，叫做LM大语言模型，是新的编译器。你看这个大语言模型，你如果在这个层次来说的话，它是一个精准的编译器。看他把你的自然语言可能就是三句话三行字编译成一堆。比如说拍摄语言，然后拍摄语言再经过编译器再编译成汇编语言或者机器码，然后再由CPU去执行。那这的时候，你为什么说你只在拍照层改呢？你往下一层改不就更好了吗？你直接改汇编。大家改python唯一原因你已经习惯了过去的10年20年都是改pyto，那这个时候你不习惯于改自然语言。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我的看法是说，如果要是你觉得它生成的python不合适，有两个做法。第一个，首先你是可以改它的上一层，就是所谓的源代码。然后如果改源代码也改不了，等这个编译器继续优化。因为你看这个哪怕是python，我们不是还有好几种编译器，有native的，还有什么python什么的，反正有好几种编译器。每个编译器的效率和编译出来的这个代码可能从大小也好，这个速度来千差万别。好的编译器会编出很好的代码来，那这个肯定是有来做的。我们应该花时间去解决编译器的问题，而不是每一次编译你都要去改这个代码。第二次编译你还要改这个代码，这个是一个不可能完成的一个任务。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先第一个蜀山我们定义一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是人不可维护的代码。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>要使善人不可维护。但是现在其实这一层我理解了，就比如说它是毛线球，但是它它已经纠缠太多层了，人已经看不懂了，这个不需要维护。但是史上还有另外一个意思，就是它里面可能有很多错误，特别低效。就有点像可能像汇编或者以某些语言在刚刚开始发展的时候，其实它还不完善，对吧？他还我写错了很多东西，或者有一些东西他花了100倍的时间才搞完。那这个时候的话，我理解毛线球你不需要去解，因为看不懂这不是个问题，你也不需要看懂。但是那个错误的话，现在如果人类有方法去解决，要不要去解决？我刚刚听到你的意思就是就算你能解决，反正那个编译器会不断升级，对吧？你可以等他去解决这个问题，或者说你自己来解决这个问题，应该在系统级别，就是你不要自己去解决。你在系统级别，比如说有一个户口，让他碰到什么事情，他自己应该去查什么什么的，有一个系统化的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>方式是这样的，我们现在的就是代码不存在错误，只存在跟你的intention不一致。我们把它定义为错误。所谓的错误来说，要么是bug也好，要么feature写的不对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>或者说他这个他没有最佳实践的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不是用最佳实践什么的，就是和你的这个意图不一致。对意图不一致的时候，就是包括文浩所说的他治理首先他治理史上代码的方法我都是认可的，只不过我认为这个东西不是这个问题，他就应该要加进去。举个例子，在C语言里面，你说print color就print一个，比如说一个字符串，然后你不指定颜色。C语言假设就terminal，它print出来的一定就是terminal原始的那个。就比如说黑底白字，那这个时候你没有指定颜色，然后它编译器编译出来机器码，然后这个颜色是白色，而你脑子里面是一个蓝颜色的字儿。对，是bug吗？不是bug，但是是你要的吗？不是。对，这个时候你就学会了说，我在C语言里面我会需要print这个，先set color是蓝色，然后再print这个，它大于它就蓝色了，对不对？Bug fix了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但我现在觉得很多人觉得13不对的原因是说我print白色，不是print一个字符串。然后我脑子里面想要蓝色，然后他打印出来白色，你就认为它编译器编错了，然后你在它编译出来的python里面去改，而没有去改你的自然语言的那一条。然后以为说这个问题解决了，你看毕竟他这个大语言模型还是不靠谱，所以我还需要人工的去改。它最终的生产的层面是，但这个的工作流和这个脑子里面想法是落后的，就是还没有抓到他的实质。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你如果觉得这个地方不是你所要的，不要去抱怨这个大语言模型，是因为你给他的instruction不清晰。那这个时候你就应该在前面自然语言原来说比如打印，你好，现在你要把它改成打印蓝色的。你好，然后你再看它编译出来的python就对了，这是一个最主要的。我希望大家如果要是觉得他所谓的有bug，一定是在自然语言层改，而不要尝试在python层改了。在python中改能不能解决这个问题？可以解决，但是第一它是低效的，第二是没有前途的，然后这是一种。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一种是说你在prompt里面写了说请打印蓝色的。你好，对，结果它编译出来的代码非常明确的写写到是那个代码是打印出来一个红色的。你好，这个我认为是bug。但这个bug的话又有两个解法，一个是说我把每次它生成的红色全给它改回蓝色，我们可能现在也有出现这种情况。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一种情那就等大语言模型把这个通过他的能力的不断的提升，以及一些现有的有点王浩所说的那些所有的治理的那些工具，那些skill什么的，把它尽量的贴合自然语言。但是不管哪种解法，你去直接改source code都是不对的。所以刚才我们在说了，已经把source code这一层给干掉了。所以得出来一个结论说，不管怎么样，即使治理的方法也都不是在SOS这个层面再去更改了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，那都是上面这一层。所以对上面这一层我是完全理解和同意的。你需要给他各种各样的最佳时间，要求他干这个干那个干那个，那不就变回到了像西语言一样的那个上面有library，有下面有有各种各样的编译器。里面要有pre的这个编译，里面有红有有预处理，有后处理，有什么的，哪怕一个编。编译其实也从最早期的编译后面变成了一系列的工作流。大语言只不过刚刚开始而已，而且大语言做这个工作流的进化速度会比自然语言要快太多了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以你的意思就是还是想管理一个公厕，但是公厕里面不允许有人类用的扫把和簸箕，就是你不能手工的去扫屎，你这边里面会有我们传统定义上的屎山，但是你应该有的是机制性的方法，设计整套系统的方法。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我倒认为我对史山没有齿山只要不被人看到，它就不是屎山。我需要把所有人看到代码的人，这个接口变得越少越好，尽量让你让所有的使用者不要去看到它。至于说这个史山内部就是你们说有没有优化空间，当然有，因为直到现在那个编译成汇编语言的编译器依然有优化空间。最近很多人在拿大语言模型重新写编译器。就是说同样的编译出来，虽然人不可读，但是它的效率和什么很多的指标是有区别的，可以不断优化的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但这部分来说，我不想用一个贬义词叫史山来描述这一部分代码。它仅仅是人不可读、不可理解、不可维护、不可更改的代码。只不过这一类的代码就是随着科技的不断的往前发展，很快连自然语言都会变成这一层，我们可能再再上一层，就等于说用其他的一些方法，可能就是从数据直接进来，然后由它编译成自然语言，自然语言再编译成python paton，再编译成机器码，然后再怎么样。这样的一条线下来，对我们人类就是因为生产效率的提升，我们就离开一层再离开一层再离开一层。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>现在各个公司现在也在用大量的，其实都是AI在写代码。但是现实当中还是会遇到很多的问题。比如说上了几版之后，它就会有一堆莫名其妙的bug，你已经改不了了什么的。这种具体的真实的这种场景的问题，你现在建议是怎么办呢？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是另外一个话题，就是我最近在用heavy的在使用那个cloud code的这个过程中间的一个体会。实际上这个可能程序员能看得懂，听得懂。当我们刚学会编程序的时候，我们是在编译器里面直接输程序的。我记得我早期的就是basic语言打开，或者说python的那个打开，然后有个箭头的时候，你就得直接输，拍成printin什么，然后他就啪一下就执行了。你像我们现在在用豆包ChatGPT或者the cloud.</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是对话框boss对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它首先打开运行环境，对，然后你在里面跟他互动的interactive的，你给他说一行命令，对，然后他给你出一堆结果再出一行。这是在学习一门语言的时候才会使用的方式。大家千万不要以为这是未来使用AI的方式。就是跟AI聊天是我所知道的使用AI的最基本层次，是我估计现在90%的人都会这一层主要跟豆包聊过天对，跟ChatGPT聊过天，但是会在一个交互环境里面写个basic语言和写个python语言，然后能跑一个force u盘跑一跑，你说你就是个程序员了，这个差太远了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后就进入了第二层。比如说一个C数据员，你最好要写一个什么什么点C的一个文件。这个文件不是交互模式，而是说你要把你的所有的想法，比如说哪怕你就让他print出来一个圣诞树，一个for循环，两个for循环，嵌套一个点儿、三个点儿、五个点，然后大家print出来，你把这个东西完整的用20行代码写在一个点击文件里面，然后交给编译器去把它编译和执行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那相对应于我们现在干的事情，the cloud code就是打开那个进到一个terminal里面。Terminal里面已经有一个文件或者说几个文件了，我们有的时候把它封装在点skill，就是你的skill里面有的甚至不封装，就是一个点MB文件。但是我已经不是零星的一个想法的交互的跟他完成，而是有一个步骤。比如我要把视频从西班牙语改成中文字幕也改掉，那我怎么样去把这个视频拿过来，拿出来MP3，然后怎么把它给变成文字，然后再怎么配音，再怎么翻译，再怎么编字幕，然后再怎么最后合成这一步像不像我们那个解析文件，二十行五十行一气呵成的写完。到这一步我认为才可以声称说自己是一个程序员了，会写点析文件了。但一个点析文件，两个点析文件，我觉得这都是小学生水平的程序员。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>真正的程序员是什么样子？你的folder里面至少会有，比如说你这个python或者什么，至少有好多。你的这个工作目录里面至少有好多个文件夹。一个是叫model，一个叫view，一个叫叫controller。然后每一个里面有一个叫古老这个in的。对对对，这些就是它会有很多很多的folder，每个folder里面都有相应的很多的点击文件或者点排除文件，然后最后形成一个project。这个project所有的文字加在一起可能是要几万行，然后把它再编译出来。这个时候你才可以说我是一个至少是一个入门级的qualify的程序员了，而不是仅仅是一个程序的学习者了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那相比来说，我们现在要做的什么事情呢？就是文浩所说的这个始善治理，或者说大家常说的叫harness，就是嘉裕。嘉裕这词我一直觉得叫驾驶可能更好一些，因为AI它更像车，不像马。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>包括你的有很多的原始的这些材料什么的，它会是一个folder。然后由这个大语言模型，它执行的不是一句话，不是一个文件，而是一个工程。我举一个非常简单的例子，就假设说我要做一个我的一个产你的小红书的，每天早上让他给我出一个marketing的东西。正常来说的话，我的产品是什么什么，你给我出一个市场的推广他的帖子，交互式他出来一个东西你觉得不合适，那不合适不是肯定的。任何一个程序员只给他三行，然后让他写出来一个project的一个APP放在上面，然后还满足你的需求。这不可能从代码量就不够。那么真正我觉得要实现的就至少比如举个例子，有一个叫做角度点MD就是或许有一个叫做角度生成点MD它如何去生成你每天的市场？主要的要讲的就是切入这个推广的角度是对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后由它再产生一个角度点D可能有40个、50个，然后你每天挑一个对D你会另外有一个叫做VI点MD就是讲它的整个的视觉的东西，到底你们是红颜色还是蓝颜色，你的logo是什么样子，然后你怎么样可能会有一个叫做voice BMD，就是说来规定说你是以什么的口吻，到底是有哪些可以说的词儿，不可以说的词儿等等等等，就这些。然后这边会有一个platform的一个folder，就是平台的一个folder。里面对小红书我是什么样的尺寸，什么样的东西，facebook应该什么样的。这边还会有一个叫做什么generation的这个folder里面在对图像怎么生成定义什么什么的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正我举一个例子，就是说将来你用AI的时候，就会需要像程序员一样，打开的是一个几万行，甚至慢慢变成十几万行的一个自然语言的一个工程。这个里面的每一项都在控制着这个巨大的工程的某个方面。然后这个东西全都生成以后，拿自然语言去编译成。无论是这个程序就是代码也好，或者说产生的这个市场的这些marketing的这些资料，就是照片图片也好，视频也好，还是文字也好，这些都是编译的结果。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我现在看到的很多时候大家对AI的诟病，我就用一个非常简单的一个衡量指标。你给AI输入的所有的就以自然为语言的多少字，准确的是多少个token为衡量标准，就代表了你对你的这个项目的一个复杂程度和控制能力。就像非常简单的就是那个同样的环境的情况下面，如果要是一个项目，原来的这个python的程序员不是三百行的一个项目和一个三万行的项目，假设他都是qualify的，就是不是乱写的人来说，我认为三万行的项目它的复杂度会超过300行的项目，就是我要看自然园有多少行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我遇到的很多的人就是在AI这个领域，大家都会比较习惯于第一阶段。第二阶段就是交互式的一句话的来来回回，或者说几句话写在一个文件里面。当然这种工程能力，当然这是很多人在谈，包括文浩所谈的这个公厕治理能力，其实都是用不同的语言在描述同一个事情。是而这个玩意儿是真正的现在所有人都要学的。是有趣的是程序员在学这件事情上面天生并不占优势。但是从他的逻辑能力是有的，就是大家不需要成为一个程序员才能做这个项目。或者换句话说，对于在C语言的工程师，他熟练掌握汇编，并不直接的就能把它变成一个好的C语言。程序员就是一个普通的人，可以完全跨越汇编语言的学习，直接进入C语言。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>更像不像是项目经理或者架构师这种思维方式会更像一点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>老实说我觉得有点还是像程序员的思维。其实python就是某种自然语言。对，只不过是更加严格的自然语言，然后现在变得更加不严格。大家很容易把C就是大语言模型，它会填无数的缺省值，而python它填的缺省值有限。所以我们就误以为说这个就会产生非常多的confusion，就是非常多的迷惑。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大家会舆论说我的AI没法用，因为我写了一句话，比如说有很多人就是帮我生成一个海报，什么海报什么都不管，反正帮我生成一个海报。对，啪它生成了一个海报，然后你会觉得这不是我要的对，AI不够聪明。鬼知道你要啥。对，鬼知道你要啥。所以你如果真的要想生成一个你要的海报，你要知道你所输入的这个东西不是这一句话，甚至不是一个文件，甚至需要几十个文件在经历非常多的学习，大概可能在AI的帮助下，但是也要花个几10个小时甚至上百个小时，有点像做爰APP1样的。把这个东西做好了以后，他才能精确的生成。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就那天我让cloud，我就说我们生成一个十个人去泰国旅游的宣传片。举个例子，它就生成了一个宣传片，然后很显然这十个人的脸都不是我们这十个人的脸。如果这要真的是的话，这不是奇迹，这是心理问题。对他怎么知道？那你需要把这十个人的这个头像，然后几个不同的角度，就所谓的character reference sheet，就是做人物的定义的那些东西。他们的声音什么东西全都放到一个folder里面，把它组织好，并且他们之间互相有调用关系等等。这些全做好了以后，他就可以稳定的给他一个什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>麦西说这十个人去泰国，尤其泰国十个人去日本，他就去日本，而且都是这十个人的脸，然后身高也是对的，什么东西都是对的，这个需要大量的控制，控制又是需要学习的那现在的问题就是大家还没有学会控制的时候，就会产生各种各样的抱怨。说AI不玩，我认为AI不背这个锅，因为你没有控制他的委屈是吧？我觉得也蛮委屈的。原来我们都是抬轿子的，都是教父，我们负责这个架子往前走。我们以为我们的所有的努力都是为了往前走，但是其实我们对轿子也是有控制的。就是我们觉得这个事儿是小事儿，真正的力气是大事。对，是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后现在忽然变成车了，然后我们觉得车往前走的动力这个部分已经比人强很多了。对，我们天然就把控制这个部分认为也都是这个车该做的。是，但是实际上是已经分离了，就是车很大的power，但是你必须学会去开车，当你只会抬轿子，还没有学会开车的时候，这个车是不好用的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>且不说他要把你带到什么地方去，他不撞死人都很难，对吧？所以你需要去学驾驶，但有趣的地方是教父的工作被驾驶员取代了。但是驾驶员的工作对于教父来说并不天然的就可以适配明白驾驶教父也需要学习，和其他正常人一样的需要学习驾驶技术。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们现在很多的程序员，他的代码能力完全被I取代。但是他的驾驶能力，他又因为各种各样的情感蒙蔽了自己的眼睛，使得他们学习这个驾驶能力的意愿是远远低于普通人的。所以就导致了这是程序员现在最大的一个风险。也就是说很有可能当周围很多一代新的没有学过程序的人，已经把驾驶学的很好的时候。反而我们现在的程序员封闭在这个抬轿人这里面，然后被整个时代抛弃。这个是我们已经看过太多次了，没问题，就是离新技术越近的产业工人是越惨的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你刚说的那层层的那个，我在想好像有几层的控制，一层其实你刚刚讲那个boys什么的，有点像是上下文，我给他足够多的，比如说我的公司的VI什么的，我的那些同事的脸，这一层是上下文。还有一层其实是我的意图，对吧？他要跟我的意图对齐。比如说我真的是其实我不是要真的要去故宫，我其实想要的是参观北京最有名的留下印象的景点。那我能不能把这事讲清楚？还有一层其实是我对于方法的控制。比如说我就觉得最佳实践应该是坐地铁，不应该打车，北京这个时间不会堵车。你不知道这事儿，你这个大模型不知道，我告诉你这个最更加实践是什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这边就有两个问题，一个就是前两层意图和上下文，这两层需不需要人类有那么好的规划能力，还是说我们可以相信大元模型，说你问我？你指挥我把哪些东西提供给你，或者你能找到的长大，是不是人类的控制能力就没有那么重要。而第三层的话是不是大部分人的控制能力，比如说我有的时候也只会大语音模型帮我干个啥，结果后来发现他想出来的方法比我的好，就是我尝试控制。但是实际上比如说我让他每天给我一份简报，然后我会删掉里面一部分，然后让他去对比我删掉了哪些，来更加的匹配我的口味。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>开始的时候我是做了一个original的version和我的那个review version，然后让他对比，他做着做着就跟我讲说，其实我有get。你不用搞这么麻烦，我这个对于路径的控制好像也干扰了他。那这样子的话，但是我这个抬杠完全往极端了想，那context的intention是不是？其实他问我会更靠谱一点，我也不需要我自己去凭空想那个路径的那个控制的话，是不是我对于自己的想法想的太高了，也应该他出，然后我也放弃掉。那这边就我控制上也没啥可以干的了，那就算了吧，就这样吧。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我的看法来说就是所有人都在摸索的这个过程中间，首先把这几个层给搞清楚。就比如你说了上下文contact这件事情，其实这里面也是分结构的编译。我认为contact是刚才我说的那个项目文件夹的经过一些简单的拼接之后达成了一个文件，然后交给大语言模型程序员。大家比较理解说C语言我或者拍摄语言我虽然放在了十个文件夹里面的100个文件，他在编译之前的第一件事情就是把他们不是互相有include和import之间的关系。它的编译器编译原理的话，它其实把所有的东西，把这些都文本处理完了以后，给编译器的是一个只有一个文件从头到尾。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你这个让我理解了block那家公司，他们最近出的那个，他们第一层叫artifact，然后等于说artifact要组成contact。对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他们是这样，因为你看C语言，就是那个井号include。对，就是把一个文件into进来hyle你要先import进来。这些东西都是文本层面的。你可以从概念上面理解说，我这里面我虽然只写了那么三个文件，然后总共加在一起五百行。这首先三个文件并成一个文件，然后是五百行，并且它做import。只要这import以后，再把那里面的1万个行再并进来，然后拉长。如果你还有input，再把那什么几千行拉进来，反正最后形成一个巨长的10万行的拍手，然后开始编译，对吧？这是基础编译原理。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那现在不是也一样吗？那只不过这个时候刚才你说的部分有三个来源。第一个来源是你自己写的，那个项目文件夹里面自己写的，但这里面我们会经常的会引入import skill，当然不用import这种词了，当然就是它会自动的会调用一些的这个技能进来。但技能是别人写的源代码，等于说把那个技能的源代码和我这个技能的源代码实际上不是拼接，但是你可以概念上理解成就拼接成一个巨长的一个东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后第三个，是有一些叫做所谓系统内置功能。对资源也有，python也有，就是它都不import library，就自动就会有的。其实就大语言这一层，这些所有东西全组成在一起，然后交给大语言去执行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以从这个角度来说，你刚才说到底是哪一层，是自己写，还是交给大语言模型，还是找一个折中，找一个别人已经做好的这个skill，我觉得都可以。就像我们的任何一个程序员来说，你到底一个东西你是自己手工写一遍，还是用一个现成的第三方的library，或者说就直接用系统内置的这都是一个很正常的选择。自然的有各种各样的trade off，最后你可以把它选出来。但是这块来说就是这个文件夹里面到底怎么组织如此之复杂的你的控制。这个东西我认为我们还刚刚开始，到底大家怎么组织，需要很久很久才能组织出来。就像C语言从刚开始面向过程，然后大家后来发现说有一个叫OOP面向对象的编程，它同样都是新语言，只不过用那种方式去组织。然后组织完了以后，甚至会慢慢的形成叫MVC什么有一个model放在这里，一个view放在这里。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有一个很粗放的的记忆在攻击。我想起来了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那下来从代码的这个角度，这些其实都不是语言规定的。只不过大家就是约定俗成说，因为人的脑子都是一团浆糊。他如何有一些最佳实践，把它们隔离成三个不同的层。然后下面还有数据层什么分层什么，这些都是叫做大语言模型，就是在工程领域的分层。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那现在我们就刚才我说marketing那边，反正我现在的做法就是把它给分成平台层。所谓的平台层就是在在我的这个目录里面有一个叫平台的一个文件夹，然后有一个叫做大脑的文件夹，就里面有一个关于这个公司的文件夹，每个文件夹里面放哪些东西，把它组织起来，这些纯属是叫做convention。但是学会这些东西，包括这些东西形成一些套路，并且可以当教科书一样的传承给其他的人，这就叫所谓的我现在现想一个词，别的就叫软件工程。那这个东西反正就是叫驾驭工程。可能将来是一门专门的学科，是让大家去学习。所以回到这里的话，我就告诉还是强烈呼吁这个程序员赶紧花时间学这个。这个在未来的10年里面的话，去可以耗尽你的所有时间。不要在代码层再浪费一分钟的时间了，代码层不属于人类，对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>驾驭工程方面我也有一个困惑的地方，我先不讲代码外部coding，教育工程这些往回推的话，其实比如说大家对于什么知识管理也会什么什么分目录。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>PRPPRRP.</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>什么A什么各种管理系统。我以前也会给自己什么建立双链，就文档，tag。然后我每次都会很有道理的搭一套东西，然后用个两个星期它就崩了。我以为我没有那么J然后的话我现在用cloud code，其实也是我经常会说我这件事情就用这个文件夹，然后我下面分了哪几个，然后用着用着就全烂了。这东西它真的会有用吗？还是说其实你就要付出很大的努力去管理它，还是说这个管理的工作本身就应该干脆交给他算了。像小龙虾它就会自己搞一坨乱七八糟的，你也不知道他到底在干嘛，但是他就分了很多文件即可。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但这个领域来说的话，我觉得现在大家都在摸索，然后很多我们认为很work的东西，可能再过一个月就发现根本没有可实施性，然后就会被自然的在历史是里面被淘汰。现在就是百花齐放的这个时候。所以说到底哪种方式是交给他来做，还是自己来做。我现在第一个我没有对他用来做及时管理，我实际做法就是在我的目录里面，我会有一个就实际上我就叫客户的目录。然后下面开了很多个文件夹，就是当我每做一个项目的时候，我就开一个文件夹。这个项目不仅仅是编程项目，比如编程项目我有一些APP，有些小程序的一些项目，有一些网站的项目，这些都放在上面。但是我觉得很有意思的就是除此以外，关于公司所有人的JD，所有的公司怎么管理，也是专门那个folder。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后关于比如说有很多文档处理什么的，每一个文件夹我只是说这举例就是说每个文件夹不仅仅是什么写代码的文件夹，更多的里面扔的都是这个DOC文件，就word文件和excel文件，还有PPT文件，其中大量的东西。就举个例子，我们公司这个历史上面所有财务的的相关的百个G的数据，就扔到一个文件夹里面OK，在里面启动cot code，然后在里面进行工作。然后在我们这里面会有一个小的子文件夹，就刚才我们说的有点像源代码一样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以说我把对于它的里面很多的这个部分，就跟写当时C语言的感觉很像的。只不过是拿自然语言写在不同的文件里面，按照一定的文件夹把它组织起来，然后这个东西通过大元模型就可以编译成最终的结果的。它甚至跳过了刚才我们所说的代码那一层，它是直接出结果的，但是它每次是可以执行的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们经常很多人都会做的事情就是假设文件夹放好了以后，其中你在设一个schedule，说每一天都把这个文件夹里面的所有的，它肯定有一个文件的入口。一般就是MD就是那个skill那个什么点MD的那个入口。从这个入口开始，把整个文件夹里的所有的源代码每天或者每个小时执行一遍，然后最后产生的结果把它放到你另外一个位置。从这个角度来说的话，我是自然语言和原来的C的源代码或者python的源代码简直就是一模一样。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以到现在为止的话，最近这一两周，我非常明确的知道，我现在变成又是一个程序员上岗了。我的工作习惯跟程序员一样，就是写源代码，让大语言编译。然后这一个schedule定期执行，然后给我采出结果。这事儿跟我在过去的20年做的事情一模一样，没有实质性的变化。唯一的区别是千万别再去碰代码。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我会觉得大家现在有个误区是说说自然语言，都把它理解为简单的自然语言，这是理解是错的。第一个从量上面就是错的。我们所说的自然语言是真的手写，不是大语言模型生成。光。你如果自己一个字儿一个字敲的自然语言，可能你都至少要敲个几百行。对，虽然这几百行它可以帮你在扩展成几千行几万行的自然语言，这没问题。但是你自己牵手一个字儿一个字儿敲的自然语言的数量，几乎我可以等同于你对这个项目的控制的颗粒度。就像原来的那个代码一样，你的代码的行数模糊的模糊的代表了你这个项目的复杂程度。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得你对于程序员的建议就是尽量少在代码层工作，要往上走。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不是少在代码层，我要先叫那个很好的朋友过来，他说他现在80%的代码都是很惊讶是什么？我也很惊讶什么你还碰20%的代码你在干什么？</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实对于普通人来讲的话，就是大家也可以尽量减少你发起一个跟豆包或者ChatGPT发起对话的这么一个过程。应该你越来越多的事情是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>在编一个可以反复。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>执行的一个东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个就叫编码，就是程序，就是可被执行的程序。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对你应该是尽量的多给自己造很多程序，打开这个程序里面一行代码你都没见到。对，这个叫程序。比如说每天帮你读几个东西什么，这个叫程序。他应该每天定时执行，或者说他被某些事情trigger来执行，然后他给你结果。而不应该每次你是打开一个窗口，然后从零开始跟他聊起来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我现在忽然理解到就是程序员对这个AI的反感了。就是说程序员认为我应该写一个东西，然后由一个编译器去执行它，这叫写程序。对，把交互式的我说一句，他给我一堆，然后再说一句这个不叫那个程序。这个我当然同意，我也认为这不叫程序。一定是你写好的东西，然后由交给一个机器去把它执行出来，这东西叫程序。而我不纠结你写的这个东西到底是汇编，它是程序，C也是程序，自然语言也是程序。只要是它是确定的，让一个自然语言去把它执行出来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以觉得对于普通人来讲，你应该少跟AI聊天，多写程序。对于程序员来讲，你应该少写代码，多写程序。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正就是你们大家多写程序，多写点MD或者点PST的文件OK，而不要跟大元模型聊天，聊天当然也没错了。Pyto你就直接先python直接回车，然后他给你一个互动的一个东西，然后你就写一行，他就立刻给你执行，再写一行再执行。对，但这个的话你无法积累。就是你大概写完了以后，你第二天你哪怕再简单的二十行，你再敲一个二十行，你这个题意上面跟不上。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以你聊天完了也应该跟他讲说沉淀一个skill。然后你再把输入重新给那个scale看一下，它出来的结果还是不是你要的。是这样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是说聊天是一种非常快速的debug的方法，但是它不是你写程序的方法。对，我们和大语言是debug，他是个debug的好方法，对吧？你就交互式的。对对对，跟他说一句，然后他给你出了结果，然后你再给他新别的。但是你给他说了十句话以后，到最后一定你要把这十句话让他给你总结成一段文字，并且把它存下来以后，就直接就可以在这基础上面继续改继续执行了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正最近我才理解到，可能这里是一个最大的误解。大家以为说用AI写成程序，就是交互式的写程序交互式的写程序，拍摄这种交互式就没也没法写程序。对我没见过一个程序员交互式的在python的，反正就是一个passing的环境里面去写出什么真正有价值的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是有道理。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我跟大家介绍一下，我做到一半的东西，他来帮我搞的话，我老不满意。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个我也觉得不对。原因是说你的不满意是对它的缺省值不满意。对，但是它的缺省值不是你的内容。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我看到坚硕有特别牛逼的好玩的产品，然后他那天拿出一个手机跟我讲说我做了好多APP。然后的话我里面最重要的功能叫用户反馈。然后我就在想用户反馈是个什么鬼，然后就给我看用户反馈就是你可以在上面写。说比如说你希望说字体大一点，或者希望这个APP增加一个什么功能，然后你就可以写在用户反馈里面。但是比较搞笑的事情是你的那个APP过几个小时就会更新，就按照你的那个要求，待会又把自己重写了，按照你的要求会重写一个给你，这是第一层。我已经觉得非常神经病了，就是非常离谱。用户反馈完了之后，过几个小时你手机上APP就更新了，捂五分钟就更新了，好吧？然后过几天他又很开心的跟我讲说我这个更牛逼了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我现在不需要用户反馈了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他会自己想想说我接下来要更新什么东西，他就会自己更新自己，就越来越神奇。来介绍一下，我觉得这个就非常好玩，我很少见到这么多搞笑的好玩的东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个事情本身是比较容易做的，实际上做法就是我有一个感觉自己情绪的叫开的关系。APP store就可以自己下载的。他的用户反馈之后，我是直接让他提交到这个github的那个音响，就是大概都可以提交功能。再做一个hook，是说有cloud跑在github的这个云的设施下面。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Class code把代码拉过来，然后再把这个一休给拉过来，然后开始写代码，最后把它功能全给完成，然后再完成测试完成，然后再把代码再给并回这个主分支。然后这边只要发现有主分支的就出来以后，那边再编译打包，然后再上传到apple的APP store，然后再test flight的分发，每十个版本在自动的提交一次到APP store正式审核。等两三天的正式上线，发到test flight那个上面。基本上就是从你提交这个问题到你的手机上面可以去测试它。大概就五分钟左右到APP store更新一个版本，大概就是等他审核完以后，大概一般来说一两天就出来了，就是这么一个流程。</p>
-<p class="transcript-line"><span class="time"><strong>[00:39:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个流程我其实实际上面当然它会有很多的问题。就是现在我正在建的一件事情是我正在建我的PM公司团队，用户是可以随便提的那PM组织是要做一个审核，就是把一些很不靠谱的，然后不一致的给去除。即使有一个功能，也不是用户说什么就是什么，他如何和现在的东西重用，再想一些办法。这个我们还没做，现在正在建这个部分，建好了以后，它就更像真实的可以用的产品了，只不过现在大家提的都是奇奇怪怪的需求。然后我每天大概最近是每隔一两个小时，我那边test flight就会东东说一个新版本发布了。我就很好奇说今天讲了个什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我的产品下一版是什么样？</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>每天我都不知道这产品是什么样子。当然这个就是说对于产品是什么样子，我是完全大撒把，这个也不是AI的正常正确使用方法。当然就是我们说建立的PM团队，建立的质控团队，建立了数据的跟踪团队，这个闭环全打通，甚至这个收入的团队。然后在这个目标的统筹下开始工作，这才是真正的叫做生产环境可用的。但是我就说仅仅是刚才你说的这个反馈这部分，其实已经让我们去一窥这个未来的样子。就是说当智力变成无限的情况下，我们怎么去思考这个世界？</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>原来我们的流程是就是PM是一个非常重要的一个团队。我记得在我在还做互联网产品的时候，以周为单位。不是还有PM跟工程每周要排期。首先PM那边有100个需求，然后他们需要排排打架最后选出来什么三个五个的需求，几个PM团队在抢这个工程师资源，然后这里面哪些可以做什么的？但这些的前提都基于开发资源是昂贵的且稀缺的对，在这个前提下面我们产生了一切的流程。再想象一下，如果要是开发资源是无限的情况下，我们这流程就不对了。现在的做法更多的是说，比如像我们现在APP，就是用户如果有100个需求，他就会先做出100个版本来，然后包含这100个需求。</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们很多的人可能到最后，比如PM就不是基于说这idea，而是说基于已经做好的这个产品，我用一用感觉一下是不是合理。就比如说跟像刚才我说那个程序，我只保留的一个能力就是你们随便瞎改。但是就是我有一个仪表盘，就是说哪些功能我把每个功能后面都有一个revert按钮还原。说这个功能改了以后实在是一个灾难，我觉得不喜欢的我就把它干掉。它相应的所有的代码就会从下个版本面就消失了。然后因为有github，它所有的代码的改动都是可track可可revert。它会一下使我们对开发的看法变得完全不一样。然后市场团队也是刚刚建好，每天在发小红书和facebook twitter什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所有的你刚刚说的什么团队就是一些agent你配的是吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所谓的团队你可以认为就是一个子文件夹里面的一堆的代码，并且加上一个定期执行OK，就叫就在我脑子里面就是一个团队了。所以用成员可以理解的东西，代码叫文字。代码编译好了以后，在service上跑的叫instance，就是实力，实力就是团队，代码是代码。所以我们现在那个也是一样的，你的prompt这个文件夹就是你的代码跑着这个agent这些实例我们就把叫agent。</p>
-<p class="transcript-line"><span class="time"><strong>[00:43:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以会有现在有个市场团队，在每天摄像团队是每天早上六点钟干活，然后我的工程团队是每4个小时醒一次干个活，并且有有需求的时候随时响应，然后再加PM团队，我是准备在需求和开发之间再加一层PM团队，或许未来还要加一个客服团队。当然我这个都是一个人在这边做的一个小项目，小打小闹的。但是如果要是把每一项我们的控制都足够精准，它是足以让你说从工作量上来说，它是一个人的全职工作来维护PM的这堆代码。对，只不过它的杠杆率很高。因为你改一次他就每天都在跑。你的这个instruction可以就是一些很难的一些功能。可对他来说就一句话，只有很难的工程被他是一句话的话，人肯定是贪得无厌的对，就是原来你花一周的时间干成了功能，现在变成一天了。那你一定不是一天干完了以后你就睡觉去了，你一定会把你的时间撑到一周。对，只不过你的产出比原来的一周要多太多。</p>
-<p class="transcript-line"><span class="time"><strong>[00:44:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我是在想说你给我看的时候，我就觉得很神奇，就是在想这会不会是未来软件的一个形态。当然每个人都有能力web coding，但是实际上你大部分人都从零开始构建很多的构建块，其实你要错无数次，或者有些构建块你就没有那个接口什么啥啥的，你就会有很多问题。但是假设你做了一个，你那个是情绪跟踪，对吧？他可能就要跟比如说要跟苹果的什么东西联通一下，他要跟网上的一个什么心理学联通一下什么的，他会有一些基础的能力块，你可能已经放在里面了。那可能又有人提出来，比如说我要把我的这个跟我的心率挂钩。假设这个需求是很好，你可能又会从很多的那个支分支里面又把这条融进去，变成你的一个基础能力。可能你的烧了100美金token才把这个东西烧出来。那也不是说每个人都烧这一百美金。那这样子有可能未来的话，就是你这边其实是一个基础能力块加上基础的核心能力的一个APP。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是每个人手上其实可又可以完成它的定制化。比如说他在结合我的跑步，对吧？有些人他在结合他的滑雪，每个人的看到的东西是可以不一样的。而且它就相当于每个人有一个程序帮他定制化开发。但是它是基于你的80%在上面开发，他不需要每次从零开始，大部分人也搞不定。我在想说好像你打开了一个未来软件的那个样子，觉得还蛮有意思。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>开玩笑，就是说最近这很长时间我已经不从APP store里面下载软件了，我都是从class code里面下载。就是学什么就一字要写一个就行了。我也是包括我们公司里面的那十几年的财务的同学都自己写了一个小游戏，玩的可开心了。就是软件它其实作为一个功能的一个载体的这个功能似乎在慢慢的淡化。对，就是叫即抛即用型软件。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>甚至于说有一些软件它的形态简单一点的，它会融在大语言模型本身。你比如说你做一个APP的输入，如果不是特别复杂的话，不就是比如说你拍张照片，然后他给你做一个一堆的处理以后，经过那么多的处理，最后给你生成出来一张照片，那你就不需要这个特定的APP了。大语言模型其实就有点像承载了原来的浏览器的那样的一个东西。虽然有无数的网页。</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我这边有一个真实的例子，就我想下载一些视频啥的那也会有很多软件都是帮你什么youtube下载视频什么的。现在我都是跟cloud code说来，那就做一个scare，那个视频第八秒到第27秒你给我一下，然后它就会自动剪好，给我把它什么大小缩小，变成屏蔽T最高的格式。你就不需要下载那些软件去做下载器什么的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对它其实最底层的东西，这些基础的一个构建模块，一些building block其实还是一样的。就比如说你做视频，你赞誉模型怎么做视频到最终都是用FFMPG对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>做的。我之前都知道这个东西的存在。</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个玩意儿它肯定大语言模型不会再写一个这个东西。对，但是像这样的封装会越来越多。对，你看现在我们在用这个来做的时候，即使去web coding，哪怕是一个很成熟的程序员，经常性的就卡在一些必须手中的东西上面。比如付钱现在就很难，X402协议一直还没有推广。比如说这个注册token什么，这个也是我们就是到处去注册账号什么的，这些的物品都卡在我们很麻烦。但是这些东西我觉得半年之内肯定解决的妥妥的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:47:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其中最典型的就是cloud fire，前两天已经开始把他成为他的客户，就是注册一个新的客户，然后支付去注册域名，然后域名上线等等，就这些东西全都变成自动可以完成了。在他做这件事情之前，如果要想去上线一个网站，什么东西都好了。但是买域名这件事情还是得手工，就是class code或者这个AI会向你求助说什么东西都好了。但是就这么一个东西必须用你的小手手去点一下了，对，否则我干不了了。但是这样的东西就是现在会一天一天一次一次拦住这个机器。但只要这种情况，这种tension就是不方便存在，它会迅速的被解决。所以我估计再过个半年一年，应该已经不太会出现需要就AI告诉人说，接下来你应该干这些事情的这种情况了。如果还有只要有一个就是一个创业机会，只要有一个就有一个新的解决问题的可能性。然后全世界有这么多聪明人，肯定全力找的盯着人我。</p>
-<p class="transcript-line"><span class="time"><strong>[00:48:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>感觉我现在就是帮AI打杂的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:48:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但我们你帮我，我们就是AI的阿姨，的确有很多AI需要小助手来帮忙，他点一点干一干的，或者出去买点啥的这种事情，但这种事情会越来越少。</p>
-<p class="transcript-line"><span class="time"><strong>[00:48:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那你觉得现在还有什么机会吗？因为刚刚讲说软件大家自己做一个是吧？那个AI反正也会越来越强，那些坎儿也会很快，那些大公司其实反应也很快，他们也会把那个坎儿给磨平的。小公司比如说买玉米好了，那卡菲尔他去做把马渔民嵌进去的更顺，对吧？所有的东西现在对于普通的创业者来讲，还有什么机会窗口吗？总觉得好像就是我现在看到其实觉得挺悲观的，就觉得说好像未来两年就是所有的白领工作都不用干了。在未来五年所有的创业机会全部被大模型吃进去了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我会觉得这是一个百万mindok question，或者说更贵的一个问题。当然我没有答案了，如果我真的说一个答案，大家信吗？就为什么不记赶紧去偷偷的干了，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是我会觉得有几个大的趋势是非常明显的。我们会重新定义自己的工作。从本质上面来说，我们其实我们这一代人，大多数人现在就已经进入了叫做带薪失业状态。就是我们还得拿着工资，但是我们的工作其实已经都没有了，只不过说别人还让你坐着而已。但是我们会出现很多新的工作，但这个工作一定不在我们现在的这个层次。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>AI不是来就这一轮，它不是来提高我们工作效率的，主要是把一些事情彻底把人类挤出这一层的。是但是他只要挤出了这一层，人类一定会到上一层去解决这个问题的。就像电脑，不是有了电脑以后，打字员就不需要了，对吧？然后抄资源不需要了。绘图员我小时候是个绘图员的，画画图描图那种，有了凹凸协议D以后也不需要了绘图员等等。这一层肯定是没有了，但是大家会用凹凸协议地来干，很多很多层都在上面来说。所以未来的话我也不知道，我只是有一个非常清晰的判断。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>现在有工作的人挺危险的，因为只要现在有工作，他就会把他所有的时间在花在现有的工作上面，而这个工作又是没有意义的。现在失业的人，反而他会学习一些新的技能出来，这个很吓人的，就像现在的程序，你知道我是一个从小就开始写程序员，然后写了这么多年的一个程序员。我对程序员说这个工作是非常有这个情感情的。但是我现在觉得最危险的真的就是程序员。对还在写程序，而且不到最后一刻他还会坚持写程序。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当他觉得你说这里不行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那里不行，他就一直告诉你，就跟我妈妈一直说这个洗衣机洗的没有手洗的干净一样。直到现在才认为没有休息的概念，就是他会一直坚持，直到他没有办法坚持的时候，再学上面这一层，可能别人都已经学了十年了。对，赶不上这个是最悲哀的事情。所以每一轮大潮为什么会有那么多人倒下的原因，不是因为他笨，而是因为他还依然有着很舒服的工作来做这些事情。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那就比如说程序员为例，如果真的一行代码都不写了，真的是空出大量的时间。因为你的百分之百的时间全空出来了。你空出来的时间干嘛？你就可以去写上面的我们这个MD的文件。而且你发现真的你写一天过去的一两个礼拜的工作都已经完成了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后还是那个原理，人是贪得无厌的。就是说你只要接完了以后，后面四天你不会控制的，你还会再写更多的东西。然后你的复杂度越来越强，你的power越来越强。在别人还在底下代码这层工作的时候，你已经在另外一个新的城市。这个时候你不要觉得自己特别牛逼，因为未来所有的人都是这样子。对你仅仅是早一点点就是成为未来的普通人而已。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>虽然现在看起来跟谁一样，采乐部也是说月薪是毒品，就是你会有一种虚妄的安全感。但是实际上他举例子是妓女和出租车司机和比那个公务员更反脆弱。因为生意不好的时候他们会感受到，然后他们就会想着说，我要不要转行，这个新东西要不要看一下。然后他就觉得公务员的话不动就不动，然后要不就就是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大面积的这个就是嘎嘣一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，所以大家还是得搞起来。因为我有一个很悲观的判断，无非也就是你提就大洪水来的时候，你提前多上了两层楼，会不会？其实明年这一层也不要写了，接着往上跑的话，大部分人跑不到那么高和那么抽象的位置。除非我们完全换维度，就是不以生产力为维度，比如说我以自己为目的的维度。但是其实我们这些老灯也挺难找。</p>
-<p class="transcript-line"><span class="time"><strong>[00:53:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>老实说也别那么悲观，就是说很多的东西我们现在听起来挺吓人的。但是当我们随着大潮来的时候，你也不用跑，你就呆在那儿，然后等海平面光的上升了以后，你啥都不干，你就会提就会浮的很高的，什么都不用干。虽然你吃不到红利，但是也不会被淹死，整个大潮就这样子。</p>
-<p class="transcript-line"><span class="time"><strong>[00:53:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你想我年纪比现在的很多的年轻的程序员要大很多的。我还经历过20世纪。在20世纪的时候，你知道那个时候的古人们，我们常说一句话，在21世纪所有的人都需要会计算机。当然我们很多的人都很恐慌，怎么可能我们这种不会计算机的人到21世纪怎么生活？我们真的就被世界淘汰了吗？现在21世纪已经过了4分之1了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们再看一下20世纪末的论断，21世纪是计算机的世纪，不会用计算机无法在21世纪生活。这句话在20世纪的人听起来是耸人听闻。对，21世纪的人，比如我们这些人，对，再去看一下这句话，你觉得他说的对不对？21世纪是计算机的世界，所有的人都需要会使用计算机。对，当然只不过是计算机，就是手机对吧？现在这个人说如果今天你不会用手机，不会用微信，不会扫码，什么都不会，那的确是寸步难行。我都不知道他在今天的社会怎么生活。所以这句话在对20世纪的人，虽然听起来非常吓人，但是整个过程走过来的时候，其实还是很smooth的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你学会计算机的这件事情，没有像20世纪的时候学计算机那么难。因为那个时候学计算机，比如我小时候学的时候，你还穿白大褂进那空调房间的。然后到现在你去买一个手机，然后就刷刷抖音的，这个复杂度是不一样。就是大家说你要用AI现在用AI刚才我讲了一大堆，然后晚一些的话，如果我现在断定说十年之后实施AI的世界，然后不用AI来做自己的这个工作和生活是不可能的。这个断言其实跟计算机一样，是很正常的事情，也不用担心。也就说这期间这20年期间，大家为学习计算机付出什么努力了吗？连什么努力都不说，就自然而然的所有人都会用，那我就会用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>AI这边也是这样吗？不是有句话，只要你学的足够慢，你就不用学。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>有人我觉得这话也是对的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>去年上半年我那个合伙人就在督促我说用一下咳嗽，然后搞着搞着没学。然后到下半年发现，柯老师在不用学了，不用学了，好的，搞定了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是这样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>简单很多挺好的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以不用担心，大家会随着这个浪潮自然而然的往上走的。如果你是大多数的话，如果你学不会UIAI，那就不是你的问题了。那是这个产品的使用体验的问题。他的用户体验做的不够好，让你不会用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:56:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得大部分人其实也不是怕失去工作。</p>
-<p class="transcript-line"><span class="time"><strong>[00:56:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是怕失去工资了。但是这个问题我们也是讨论过很多，就是说他将来会是另外一种形态来发工资。但是中间有一点，我是真的如果每隔一年，我至少只会问自己一个问题，说在过去的一年里面，有哪些东西是你预测且是错了的。然后你必须要承认这个错误，我能想到的我的最大的一个错误是说，我一直认为对AI是抱有极大的乐观的。我觉得他一定是帮助人类的，然后给人类带来红利的。所以我觉得说你不用担心工作被冲击的行业，就是有前途的行业，然后不被爱影响的行业是没落行业等等这些论断。</p>
-<p class="transcript-line"><span class="time"><strong>[00:56:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>到现在为止，我认为大方向是对的。但是中间的路径是我当时没有估计的那么清楚的。如果说让我觉得我的错误的话，是我没有预计到这个中间的具体走过去的路径是将会如此之凄惨。或者换句话说，工程师和程序员的失业潮来得如此之迅猛。我原来还觉得他会慢慢的来，就会摧毁性的消失。对，和新的工作还没有形成的这个时间差没有预测到的。现在看起来这时间差有可能会有1年到2年，但是对于被影响的这批人来说的话。</p>
-<p class="transcript-line"><span class="time"><strong>[00:57:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是非常痛苦，非常深严重。现在其实大部分人已经就是你们讲的带薪失业了，只是他们老板没有发现而已。</p>
-<p class="transcript-line"><span class="time"><strong>[00:57:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>实质上是带薪失业。</p>
-<p class="transcript-line"><span class="time"><strong>[00:57:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>程序员这边非常明显非常明显。所以我也知道有我的朋友他的公司，他CTO然后在鼓励大家都不要用A这个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:57:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是标准的掩耳盗铃的做法了，可以临时的阶段性的多活一段时间。但是本质大家所有人都知道，对当你在做着一件完全有好的多的解决方案的一件事情的时候，谁都知道这个事情是不可持续的。软件，所以我都甚至鼓励我的员工是说，哪怕你去喝咖啡，你在外面闲着也不要装作很忙，因为这个对公司毫无益处。我需要跟我们的伙伴们保证他们的基础的安全感的前提下面，把工作全还。他至少在这个AI浪潮里面，公司和个人应该在一条船上面在异变，而不是对立。对对立对，所有的都没有。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:58:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以我现在有这些公司，我们在一起探讨怎么AI转型的话，我就说如果你是降本增效的话，反正转不动，因为都是对立的。对你就必须得小团队开心事儿，只有开心事儿的时候，大家是就是你才跟他是一边的，你是想的是我来替你这个活的时候，不管我们在PPT上写的多么的make sense，大家总会有一万理由告诉你这事儿是干不成的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且他不是骗你，对他剩下的是他最主要是骗了自己。因为他真的会看到问题，而且看到的问题也是真的。对，只不过他没有动力去帮你往死里面把这个问题给解决掉而已。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>只能是大家一起去抢地盘，往外抢地盘。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者我甚至还有另外一种，就是如果要是公司还能够不那么而紧致的情况下面，就是叫带薪失业。哪怕有一群人带薪失业，然后把这个工作全用AI来坐标，也好过他一定坚持用原来的方法来做。你就比如说这100个人在干着，日常都在干很多很多的事。我宁可这100个人的工资一分钱不动把他们放到旁边。但是这100个人齐心协力的把这个下面的部分的大多数的工作全都AI替代掉。你至少从产出上面来说，高于100个人傻愣愣的在那边做。但是然后这100个人就在旁边歇着都好过他们。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对抗就不会这么干嘛，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我这是很反人性的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他也不会相信老板会把我们100个人养着。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>谁会信这样的这100个人挪到这边什么都不做，AI是干不起来的对，所以这100个人需要挪到旁边。然后迅速的提高AI技能。然后等于说大家把把这个怎么去刚才所说的做这个MD文件，怎么去组织这些文件夹，然后定期执行，怎么把这个工作做好。这件事情第一他需要学这部分，第二再加上他对以前的业务的了解，合在一起那个就是双剑合璧的这样入户建议。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，然后他们就可以把这个AI做好，而且一旦AI做好，一个人可以掌控十几个20个AI也就是说这个产出比他原来一个人要高得多。那这个时候这个公司就应该有实力，有足够的能力去养活着一个人了。对，因为这个人的价值会比外面的同等的一个这样的员工要有价值的多。不是因为他工作更努力，仅仅是因为他的不就是因为他和这十几个agent形成一个共鸣。是说最后员工数还是这100个人，但是100人的工资涨了，比如说涨了一倍，原因是因为这边的生产效率涨了很多。虽然这个中间逻辑上是这样，实际上面来说，你如果这个A进它涨了这么多的能力，可能市场也并不接受你的rim也不涨。然后这时候完全阶段性的都是有可能的。不是说你的生产效率提高了以后，你迅速赚钱，因为你整个这是一个巨大的系统，你生产效率一下涨了十倍。</p>
-<p class="transcript-line"><span class="time"><strong>[01:01:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这边的客服没对，市场没有跟上，然后品牌没有跟上，销售没有跟上，客服没有跟上，什么智库合规，这是一连串的东西。不是说你这个井喷了以后就立刻立竿见影。但是你需要先井喷，然后就会发现瓶颈，然后再解决瓶颈。大概需要一段时间，可能是两年，可能是五年，这个才能真的打通。是所以这个不是一个立竿见影的事情。但是不这么做似乎也没有什么其他的解决方案。</p>
-<p class="transcript-line"><span class="time"><strong>[01:02:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>哎也只能拥抱来说。</p>
-<p class="transcript-line"><span class="time"><strong>[01:02:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>在行动来说的话，我最近有一个思考就是和一个指标，我认为还是很有道理的。就是我不管一个人跟我讲他的AI的认知有多牛，然后有多少想法是我只问一个问题，你每一个月或者说每一天的token时间量是多少？或者说对于公司来说，你们公司的总token使用量是多少？是就这么一个指标，非常简单粗暴。或者说你token使用量乘以单价，基本上就是说你每天在这个token上面花多少钱。这是一个像GDP1样的硬指标，这个指标如果上不去，其他什么的认知都是白谈，因为这个才是真正的衡量。对，这里面你说有没有浪费，有没有什么冤枉钱什么的，当然有，但是不要被这些的小的差异去蒙蔽了眼睛。里面对于大的方向的判断，所以我的判断标准特别简单，A组织和B组织我们看一下它的图片使用量，然后这个胜者赢在这个年代是就是这样子。所以对个人来说也是一样，我觉得硅谷很多人焦虑，我现在也是我的焦虑，我都要睡觉了，我的十几个A进都还没活干，我就睡不着。我就觉得我睡觉的时候他们不干活，或者白天的时候我在这边聊天。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他们不在我家。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我就很worry。不然我今天就烧不到那么多token。因为你要先要烧到那么多token，然后有这个生产效率。然后接下来下一个问题你必然要问的，能不能让他干点正经活。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不是狂烧这个狂烧。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，那么就是很多的时候这个时候千万不要省钱，就是省钱这件事情，省token这件事情会让大家遮蔽大家的双眼。很多人都以为我没有商家的token，仅仅是我不愿意花钱。但你试试，你把这个把钱放开了以后，你才发现真正的瓶颈是你的脑子，你的想象力。说你到底让他干什么事儿，以及好的控制，让他能很能优秀出品的能力。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你的使用方法，你如果光靠兑换，你烧不了多。</p>
-<p class="transcript-line"><span class="time"><strong>[01:03:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>广告对话很难的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一天要花个两千美金不容易的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>要并行，然后写代码，然后干活。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是千万不要把这个省钱这件事情。它就像这个身体上面的一个疾病的脓疮，那些脓你如果不把它清掉，你看不到真正里面到底是什么问题，你总以为是浓。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以最后就是大家赶紧烧偷看烧token.</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一定会有浪费。对，但就那天我们说我喜欢facebook的那个，叫move fast and breaks things，break things s是核心。所以我现在做了一个海报，就是使用token拥抱浪费。你如果不把拥抱浪费写在这上面，你很容易把以防止浪费为名，然后你蒙蔽自己。的双眼，以至于我们看不清，我们没有能力使用AI的现实。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们其实生活在一个智能比较稀缺的世界。所以我们考虑很多问题的解法的时候，下意识的会用节约的方式去解决。所以你要通过浪费token才能够看到真实的解决方案。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我很久以前在混沌举的例子，就是有人做了一个AI去帮小朋友批改作文。但是批改作文这个方法其实就是为了节约老师的脑力。对他并不是一个很好的教小朋友作文的方法，教他作文应该帮他重写，帮他画出来，帮他拍摄短片什么的。反正各种方法都有。但是批改一定是老师最省力的方法，就有点像以前可能大家还要节省那个纸什么的，现在就是给你打餐巾纸，是吧？那我们现在先浪费token，你才能够看到那个可能性。要不然的话我们会局限在自己以前的那个脑子里面就出不来。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，是这样的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是这样搞起来。如果实在没有钱的话，你可以先买套餐，这样也可以逼你浪费token。比如说你买了一个200美金的套餐，你没有把它用。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>完就觉得就浪费了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你这样子通过反向你的那种浪费的心情会逼你把它给用满。我有的时候看到没有用满一周的weekly linux没有用，我也觉得说我要找点事情把这个给耗掉。好的，谢谢杰叔也来这里，谢谢。先到这里好吧？拜拜，大家可以订阅转发，好，拜拜。</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>In the .</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>money and see what the sun, right?</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>And hold your friends and those close.</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>塞伦。</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你拉过那弄。</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Because I don&#x27;t know who you are.</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>People in love after. And so.</p>]]></content:encoded>
-            <pubDate>Mon, 25 May 2026 13:02:07 GMT</pubDate>
-            <guid>6a145491fe904f387314d866</guid>
         </item>
     </channel>
 </rss>

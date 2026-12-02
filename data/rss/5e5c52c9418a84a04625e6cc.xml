@@ -4,7 +4,258 @@
         <title>硅谷101</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc</link>
         <description>分享当下最新鲜的技术、知识与思想</description>
-        <lastBuildDate>Mon, 30 Nov 2026 09:50:37 +0800</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 23:58:20 +0800</lastBuildDate>
+        <item>
+            <title>E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b0f51fdf0445a20014e7b09</link>
+            <description>就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。
+说到AI基础设施，大家首先想到的可能是芯片、算力和数据中心。其实，企业每天都在用的数据库，也在经历一轮变化。当Agent开始替你比较商品、查库存，再调用工具下单时，它需要看懂多模态数据，储存上下文记忆。这些任务涉及的数据，过去往往分散在不同的系统里。现在，越来越多的厂商开始把这些能力整合起来。
+做大数据分析的Databricks推出了在线数据库Lakebase；Snowflake收购了Crunchy Data，扩展Postgres数据库业务；原本做交易数据库的公司，也在加强分析、搜索和多模态处理能力。原来分工不同的厂商，如今有了越来越多的交集。
+全球数据库市场的年收入已经超过千亿美元。Agent会让企业在数据上花更多钱吗？这笔钱会流向哪些公司？AI时代企业需要的数据平台，究竟是什么样的？
+带着这些问题，这期我们请到了OceanBase的CTO杨传辉。OceanBase是国内领先的分布式数据库，从蚂蚁的支付和金融场景中发展起来，正迈向AI数据平台。这期节目录制于融资消息公布之前，但节目中聊到的行业判断和转型路径，或许正是理解这次融资最好的注脚。我们想和他聊聊，数据库行业这一轮变化到底发生在哪里，AI时代又有哪些值得关注的新机会。
+【主播】
+Yiwen，硅谷101主持人
+【嘉宾】
+杨传辉，OceanBase CTO
+【你将听到】
+AI数据库概念和行业版图
+02:54 什么是数据库：OLTP（做交易）与OLAP（做分析）
+04:25 全球数据库行业有哪些玩家？Oracle、Databricks、Snowflake
+07:38 同一家企业，为什么需要多种数据库？
+09:29 走向开源：更高效，更多商业模式
+12:29 数据库与湖仓厂商，为什么开始走向彼此？
+14:18 功能越来越接近，企业如何选择供应商？
+17:05 中美企业软件市场的差异，以及全球化的机会
+AI时代的数据需求变化
+18:46 AI时代Agent有哪些数据新需求
+24:34 Agent的记忆如何更新？为什么需要数据分支？
+28:52 多模态数据：以酒店导航为例，如何同时搜索图片、位置和业务数据
+31:41 从向量检索到 Agent，客户需求发生了什么变化？
+34:46 电商场景下的数据需求和流程
+37:14 数据准确性与数据算力成本
+从分布式数据库到AI数据平台
+39:29 从数据库到AI数据平台：OceanBase的产品布局
+44:04 从BI到AI：报表开发如何变成自然语言对话？
+46:00 OceanBase与Databricks：从不同起点走向数据平台
+47:26 转型的难点：团队惯性、AI编程与研发效率
+49:13 独立商业化之后，为什么引入外部资本？
+50:48 开源、客户信任与商业化之间的关系
+【相关阅读和名词解释】
+数据库（Database）：用来存储、组织、查询和更新数据的软件。例如，一次购物涉及的用户信息、库存、订单和付款记录，通常都需要数据库支撑。
+OLTP（在线事务处理）：主要处理下单、付款、转账等日常业务操作，强调快速响应，以及多项数据更新的准确、完整。例如，转账时扣款和入账需要作为一个整体处理。
+OLAP（在线分析处理）：主要对大量数据进行汇总和分析，例如比较不同地区的销售额、分析用户增长或生成经营报表。OLTP 和 OLAP 是理解数据库工作负载的两个常用维度，并非全部分类。
+数据仓库（Data Warehouse）：将来自不同业务系统的数据整理起来，供报表、分析和决策使用。通常会对数据结构和业务口径进行较严格的组织。
+数据湖（Data Lake）：保存大量、不同形式数据的存储体系，可以包含表格、日志、文档、图片等。常以对象存储为基础，再由不同计算工具读取和处理。
+湖仓一体与湖库一体：湖仓一体结合数据湖的开放存储与数据仓库的管理、分析能力。节目中的“湖库一体”进一步强调在线读写、事务处理与分析能力的结合。不同厂商的具体架构和产品定义并不完全相同。
+存算分离：将存储数据的资源与处理数据的计算资源分开，使两者可以相对独立地扩展。例如，查询量突然增加时，可以增加计算资源，而不必按同样比例增加存储。
+向量与向量数据库：向量是模型用一组数字表示文本、图片等内容的方式。向量数据库或向量检索功能通过比较这些数字，寻找语义相近的内容，例如根据一段描述找到相关文档。
+RAG（检索增强生成）：先从外部资料中检索相关内容，再把它们提供给模型，辅助模型生成回答。RAG 可以使用向量检索，也可以结合关键词搜索、数据库查询等方法。
+多模态数据与混合检索：多模态数据包括文本、图片、音频、视频等不同形式的信息。混合检索则结合关键词、向量相似度和业务条件等方式查找数据，例如同时筛选距离、价格和图片内容。
+记忆、上下文与数据分支：上下文是模型在当前一次处理中能看到的信息；记忆是系统为后续任务保留的信息。数据分支可以创建相互隔离的数据版本，供测试不同策略使用。创建分支不一定需要完整复制全部数据，也不代表试验结果会自动合并。
+BI（商业智能）：Business Intelligence 的缩写，指通过报表、图表和分析工具帮助企业理解业务。节目中的“从 BI 到 AI”，主要讨论通过自然语言和 Agent 完成查询、分析与报表生成。
+Apache Spark：Apache Spark 是用于大规模数据处理的开源计算引擎。
+Lakebase：Databricks 基于 Neon 技术发展的托管 Postgres 数据库。
+OceanLake：OceanBase 发布的 AI 数据平台，其核心 AI 数据库引擎开源项目代号为 OceanSeek。
+【新播客：消费101】
+《消费101》是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&amp;研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！
+【监制】
+泓君
+【后期】
+Amei
+【运营】
+朱婕
+【BGM】
+Signal Containment - Out To The World
+The Hoover Dam - Bonnie Grace
+Sweet Escape - Humblebee
+Mindscape - Lennon Hutton
+【在这里找到我们】
+公众号：硅谷101
+收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐
+其他平台：YouTube｜Bilibili 搜索「硅谷101播客」
+联系我们：podcast@sv101.net
+Special Guest: 杨传辉.</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>本期为硅谷101主持人意雯与OceanBase CTO的对话，录制于11月下旬，核心讨论AI Agent时代数据库与数据平台正在发生的变化：应用从“以数据库为中心”转向“构建在数据加模型之上”，Agent带来弹性、并行试错、多模态和语义理解等新负载，推动交易型与分析型数据库、数据湖/数仓厂商走向一体化。对话同时覆盖OceanBase从分布式数据库转向“湖库一体”的AI数据平台、开源与全球化策略、中美软件生态差异，以及其首轮外部融资进展。</p>
+<h2>关键要点</h2>
+<ul>
+<li>
+<p><strong>数据库产业的基本盘仍是交易型与分析型两类。</strong> 嘉宾将交易型数据库对应“OITP”，典型代表是oracle；分析型包括数据仓库、数据湖和大数据处理系统，典型如data bricks、snowflake。AI时代的关键变化是：“应用它更多是构建在数据加模型之上的”，数据库既要保留数据处理能力，也要融入模型能力。</p>
+</li>
+<li>
+<p><strong>主流厂商都在走“一体化”路线。</strong> data bricks发布湖库一体的“lake base”，并收购neon；snowflake从数据分析系统向在线事务处理延伸；MongoDB从文档数据库扩展到搜索、结构化处理。嘉宾判断：“今天所有的主流厂商，我觉得都在走一体化的一个架构的思路。”</p>
+</li>
+<li>
+<p><strong>Agent的工作负载与传统应用有本质差异。</strong> Agent会并行试错、动态生成SQL、负载弹性且不可完全由人review，还会处理图片、文档、视频等多模态数据。为此底层需要“database branching”：毫秒级拉出数据分支或克隆表，多个策略并行实验，成功分支生效、失败分支丢弃；传统数据库只能真实拷贝TB级数据，耗时长且清理麻烦。</p>
+</li>
+<li>
+<p><strong>湖库一体、存算分离是应对Agent负载的架构选择。</strong> 存储放到远程对象存储，采用开放数据湖格式，计算层按需弹性扩展；多模态大对象不适合存算一体，否则“加存储也需要加计算”。同时要让基础设施“被agent理解”，需要把表、字段、企业知识构成数据语义图谱/知识图谱。</p>
+</li>
+<li>
+<p><strong>企业AI转型大致分三阶段。</strong> 先让程序员用coding工具；再让业务人员做知识库、智能查数、自己开发界面；最后进入核心业务，包括新建AI native agent和原有业务AI化。嘉宾强调，通用coding对数据依赖不高，数据密集型核心业务才强依赖数据与模型结合。</p>
+</li>
+<li>
+<p><strong>OceanBase发布面向AI Agent的AI数据平台。</strong> 文稿称核心组件包括“ocean thick”（OceanBase AI数据库），强调多模态处理、数据库快照、Agent友好和湖库一体；以及“ocean lake”，引入Spark、ray、df等开放引擎能力；还有面向开发者的“data studio”和面向业务人员的“data pila/Dad pilot”，后者基于本体语义建模做智能问数、根因分析和自然语言报表。</p>
+</li>
+<li>
+<p><strong>准确率是BI转AI的生产级门槛。</strong> 嘉宾称“data pilot”在很多实际场景中执行效率达到90%以上，已在保险、银行、航空交通等客户落地；某大型保险公司用于保险代理人智能问数，代理人达几十万量级；蚂蚁内部相关系统访问量“半年之内提升了将近十倍”。</p>
+</li>
+<li>
+<p><strong>成本与性价比被提到极高位置。</strong> 客户最大成本是机器成本；硬件今年涨价数倍。OceanBase称相比MySQL或Oracle，在几十台服务器规模的应用中可降低30%到50%以上，存储成本降低70%；其设计目标是追求低硬件成本，认为做好后是“杀手锏”。</p>
+</li>
+<li>
+<p><strong>开源既是信任机制也是商业化漏斗。</strong> 嘉宾称OceanBase目标从服务蚂蚁内部转为服务全球后，开源是解决开发者与企业信任问题的“第一个必须解决的卡点”；用户使用后可能转化为公有云、商业版和服务收入。原话：“好的数据库都是用出来的”，部分客户也会参与开源社区写代码。</p>
+</li>
+<li>
+<p><strong>融资与全球化是长远布局。</strong> 文稿提到OceanBase首轮外部融资接近尾声，总额有望超过40亿元，投后估值有望超过240亿元，20多家机构参与，恒生电子参与A一轮融资。嘉宾称融资用于全球范围产品、业务更长远更aggressive的布局，以及人才吸引，不是为解决研发服务器资金。</p>
+</li>
+</ul>
+<h2>独家细节</h2>
+<ul>
+<li>
+<p><strong>“卖铲子”定位。</strong> 面对personal agent等多种Agent形态，嘉宾直言不做“哪一种agent能成功”的判断：“不管哪个agent能成功，能铺的量特别大，我们都是卖铲子的，这个就是我们的定位。”</p>
+</li>
+<li>
+<p><strong>组织惯性是转型最大挑战之一。</strong> 从分布式数据库转向湖库一体AI数据平台，OceanBase把团队拆成两部分：一部分继续做事务型数据库，另一部分做面向Agent的湖库一体平台，“自上而下的直接把组织的关系给改变掉”。</p>
+</li>
+<li>
+<p><strong>AI coding已深度进入研发流程。</strong> 嘉宾称OceanBase“代码基本上肯定是百分之百都是AI写的”，但人工确认和review，核心部分仍靠人工；效率倍数级提升后，年底做预算时最大挑战是研发服务器需求暴增，因此要做大量研发服务器优化。</p>
+</li>
+<li>
+<p><strong>对Oracle的直率判断。</strong> 嘉宾称oracle代码量“肯定是千万行以上”，“基本上也改不动了”，难以在底层彻底改造以支持弹性扩缩容和Agent化工作负载。</p>
+</li>
+<li>
+<p><strong>产品细节来自真实业务场景。</strong> 解释多模态混合搜索时，嘉宾用高德导航找酒店前台的例子：一条SQL同时涉及用户信息、地理信息、图片信息，数据库优化器要计算先查哪类数据的代价，“工程难度变大了”。</p>
+</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Hello, 大家好，欢迎回到硅谷101，我是意雯。说到AI基础设施，大家首先想到的可能是芯片、算力和数据中心。但其实企业每天都在用的数据库也在经历一轮变化。越来越多的工作交给agi之后，他怎么找到数据、用好数据，成了数据库厂商需要解决的新问题。比如在一个交易过程中，他需要主动理解需求，比较商品、查库存，再调用工具下单。这个过程中，他还需要看懂多模态数据，储存上下文记忆。这些任务涉及的数据过去往往分散在不同的系统里，现在越来越多的厂商开始把这些能力整合起来，做大数据分析的data。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Brix推出了在线数据库lake base snowflake收购了crunchy data，扩展post gress数据库业务。原本做交易数据库的公司也在加强分析、搜索和多模态处理能力，原来分工不同的厂商如今也有了越来越多的交集，全球数据库市场的年收入已经超过千亿美元。Agent会让企业在数据上花更多钱吗？这笔钱会流向哪些公司呢？AI时代企业需要的数据平台又究竟是什么样的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>带着这些问题，这期我们请到了ocean base的CTO杨传辉。Ocean base是国内有代表性的分布式数据库厂商之一，从蚂蚁的支付和金融场景中发展起来，如今也完成了AI数据平台的转行。我们想和他聊聊数据库行业这一轮变化到底发生在哪里，又有哪些值得关注的新机会。这期节目录制于11月下旬。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>12月1日，恒生电子发布公告，参与蚂蚁集团旗下ocean base的A一轮融资，ocean base的首轮融资目前已经接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录。这轮投资由超过20家知名机构参与，全部完成后，投后估值有望超过240亿元。这是ocean base自2020年启动商业化以来的首次对外融资，这意味着在模型和算力之后，数据正在成为AI产业新的投资焦点。比如今年8月data bricks完成新一轮融资时，估值已经达到1900亿美元，市场正在用真金白银奖励那些长期专注技术价值的公司，那中美市场有什么不一样呢？Ocean base这轮融资对中国市场又有什么意义？以下就是我和杨传辉的对话。杨老师介绍一下自己。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我是梁朝辉，我是2010年左右加入到蚂蚁集团，一直在做ocean base的数据库的一个研发工作。Ocean base之前是一个分布式的数据库，到现在我们除了做这个数据库业务本身之外，也在做一些数据加AI的一些底层的基础设施。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，那我们就从数据库这个概念以及数据库这个产业现在大概是一个什么样的版图来开始聊吧。您要不要先给可能不太了解的观众解释一下数据库说的是什么，然后他在这个AI基础设施当中扮演一个什么样的角色呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>传统的IT架构，它其实是以数据库作为中心的那数据库基本上分成两类，第一类是用来做交易的数据库，叫OITP。第二类是用来做分析的数据库，叫o lap。举个例子，比如说我们在电商网站上去购物，或者在支付宝里面可能付一笔钱。那底下就要有一个软件，一个基础设施去做记账，甚至做一些算账。这样的软件他要考虑高并发，要考虑数据的一致性，数据不能丢，要准确，这个基础设施就叫数据库。同时每家企业肯定他每天都需要对他产生了大量的数据做一些分析。比如说给企业的高管去做报表，这样的一个数据库叫分进行的o lap的数据库。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>到了AI时代，有一个很大的变化在于有了大模型。所以原先的IT架构是以数据库作为中心应用，是构建在数据库之上的那到了AI时代，应用它更多是构建在数据加模型之上的。一方面既要有原来的数据库的数据处理的能力，另一个方面也需要把模型的能力给融入进去。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实我们讲到数据库产业，我们可能平时听到的比较多的是像data bricks和snowflake这样的两家公司。然后这两家公司，它其实也是在美国最直接的一个竞争对手。但同时也有比较传统的公司，比如说像oracle，还有像猫go DB，他们也是围绕着企业数据做生意的。能不能请尹老师带我们理解一下整个数据库的产业的架构到底是怎么样的？我们可能需要从哪些不同的维度切入去理解刚才我们提到的这些数据库的供应商？</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个数据库的产业基本上就是数据库的两种分类了。第一种是这种交易型的数据库，交易型的数据库，它最典型的代表就是oracle。Oracle应该是全球商业做的最成功的一家数据库的公司，市值肯定也是几千亿美金这样的一个量级。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>另外一类就是刚才讲的做分析的数据库。分析的话有的人会叫数据仓库，有的人会叫数据湖。数据湖的话是最近几年提出来的一个概念，它跟数据仓库的话做的事情还是比较相似的，就由数据仓库到大数据，只不过底层的架构会有一些不同。数据湖的架构它会更加开放一点，它相当于说我们会定义一种可以开放共享的数据的格式，然后被很多的不同的计算引擎去做共享。那数据仓库的话往往可能是自己定义自己的数据格式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>整个数据库产业它是非常大的，肯定是超过千亿美金以上的一个产业。所以这里面的很多的公司，不管是闭源的，还有开源的数据库。数据仓库其实每家企业都做的很不错。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>分析型的数据库的话，包括这种大数据处理系统，比如说data bricks。一方面它会有它自己的开源的组件叫Spark。另外一个方面的话，这家商业公司的话，它会基于Spark做一些商业化的产品。包括优化版的Spark，也包括跟这种数据处理相关的一系列的数据，跟AI相关的软件。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以现在每个数据库的供应商都是有数据库本身，然后这个是可以有开源，可以有闭源的。然后他们在这个之上是有提供产品的。现在的可能我理解这样一个商业模式是每家公司都是这样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是吗？就基本上中美这两个国家的主流数据库厂商，其实都是类似的这样的，提供完整数据解决方案的一个模式。它的底层肯定会有一个引擎，这个引擎的话以前可能是闭源的，比如说oracle，因为它是几十年前的一个公司。但是比较新的一些公司肯定是一个开源的一个引擎。那基于开源引擎之上，它会有各种各样的一些数据跟AI相关的一些产品。比如说这种data bx或者是no break。一方面它有它的数据库或者是数据湖这个大数据的一个处理引擎。另外一方面，它也会有一些这种数据加AI的一些产品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Data works叫date works。今年然后snowflake叫snowflake cortex。因为到了这个AI时代，客户他往往想要的是一个效果。他因为想要效果的话，所以他希望能提供一个端到端的服务，而不仅仅是很小的一个组件。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是我们刚才提到的这种不同的类型。就比如说像交易，还有分析，还有这些向量，搜索这样的数据库。所以他们都是服不什么样的客户的？就是这里面有一个非常明确的区分。这种每一个厂商他们的目标都是非常具体的业务，还是说这个中间即使在AI之前也是有很多融合和一体化的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实每一个客户都需要用到数据库。那对于商业公司来讲的话，商业价值最大的那些客户肯定是一些这种中等或者是一些大型的客户。小型的客户的话更多会通过比如说公有云的方式，他能规模化的去服务。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为数据库分成很多种不同的种类，它主要不是根据客户类型去分的，而是根据客户的业务场景去区分的。就任何一家客户，他既有做交易的场景，也有做这种分析的场景，也有说我要处理一下文档。我可能要做一些搜索的一些系统，或者说我要做一些这种向量化，做一些文档处理，可能要把它向量化图片处理等等的不同的场景。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>以前就选了不同的专用的数据库了。但是每一家数据库的能力都变得越来越强，大家都想去增加更多的一些功能。因为从AI的角度来讲，尤其是agent a卷的话，他其实不太care下面的基础设施到底是选A还是选B它更多看重的是整个的基础测试的效果。比如说成本，比如说这种数据同步的一个时间。就A9完成一件任务的时候，它可能涉及到多个不同的类型的工作负载。那数据在整个一套到解决方案里面流动需要多长时间，甚至是可能不需要流动。所以到了age时代，只能说是这种一体化的需求变得更强。一个是业务，也就是agent本身的需求，另外一个就是这些厂商的能力确实在变强。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我理解其实开源软件的兴起，也是对整个数据库的产业造成了一些冲击。这也是为什么我们后来看到了更多像mysql这样的开源的数据库。能不能请您解释一下，从数据库，比如说供应商的角度来说，为什么会去做开源这个选择呢？然后开源给供应商，包括他的客户又带来了什么样的好处呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实开源是一种效率特别高的一种软件分发的方式。就在没有开源之前，确实当时会有一些商业软件，它能有一个很长的成长周期，慢慢去成长出来。但是等开源成了一个大家都认可的一个模式之后，基本上以后诞生的一个基础设施的软件，它都会通过开源等等这样的一个模式去快速发展，或者是通过云的模式去快速发展。原因很简单，因为开源的效率比商业分发的效率要高很多。那另外一个点的话，我觉得我们是一家数据处理的厂商，相比oracle来讲的话，我们是后来者。那我们作为后来者，我们要追上前面的领先者的话，一定是要用更高效的一种方式。开源就是最好的一种选择。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>另外一个方面的话是开源它其实也有非常好的商业模式。因为数据库的核心在于说，你能不能被更多的企业或者更多的开发者去使用。当使用之后，它会对这个数据库的软件产生很高的依赖。因为企业最核心的资产是数据。要产生依赖之后，它一方面可以通过公有云的方式去做商业的变现。那另一方面，也可以在这种商业版跟开源版之间有少量的一些差异化来形成变现。或者是提供一些服务费来去做这样的商业变现。变现的方式还是非常多的对其实我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>理解我们一开始提到像oracle这样比较老牌的公司，它其实一开始存的也是表单数据。所以在这一轮变化当中，他们是怎么样去应用这个新的数据库架构的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先oracle他也在做很多的事情。第一个的话是oracle他也在他原来的表单数据之上加了各种各样的动态的一个管理的功能。包括对文档的管理，对图的支持，对大对象比如说图片或者视频等等这样的一些多模态数据的一个支持。但是因为oracle它的代码量太大了，它肯定是千万行以上的代码量，基本上也改不动了。他没有办法在底层层面去做比较彻底的改造，他没有办法去很好的支持这种化的一个工作负载。包括我们讲的能够快速的把一张表格或者考很多的分支出来。也包括我们讲的能够支持弹性扩缩容就存储不变，计算能力能够动态的去按需扩展。这些能力oracle里面是很难做的，因为有lexi。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个，我们也知道其实oracle也是很重视AI的。但是他做的方向可能是往这个云计算，就买了很多的这种S层去做了，这个就不太一样了。我觉得可能像data x或者snowflakes这样的一些新型的公司会更有借鉴意义。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>像data x跟snowflake，他们原先都是做一些偏大数据或者偏一些分析型的场景。那到了AI时代或者A卷变得越来越多的时候，其实大家都知道离线跟在线是很难区分的。A卷基本上是实时决策的，但A卷分析出来了一个结论，但很快就会应用到业务系统里面去做实验。以前人不是这样子的，比如说我们以前人，我们去给高管看报表，高管的话你给他白天给一个报表没有用的，因为他只有晚上才不需要开会的。Agent是任何时候都在工作。所以这种在离线的融合之后，data books他就发布了一个产品，其实也是湖库一体的，叫lake base。他在离线处理的基础之上，把这个数据能比较快的去融入到他的在线引擎里面。他前一段时间还收购了一家公司叫neon，他两个合在一起，最后做这种在离线的融合。Snowflake也比较类似，它是一个数据分析的系统，它后面也是有一家公司或者说一个产品叫foundation DB。他原来是做这种在线的交易性的事务处理的，他把这两类产品最后融合在一起去提供一个统一的解决方案。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说像MongoDB，他们会采取不一样的策略吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>MongoDB的话也是比较相似的。MongoDB原先它最早是一个文档数据库，开发者就特别好用。今天的话它已经不再是一个单纯的文档数据库了。除了文档支持之后，它还支持了这种搜索，支持了一些结构化的处理等等，都融入到一个引擎。今天所有的主流厂商，我觉得都在走一体化的一个架构的思路。把它融入到一套引擎里面，给AI或者说给A卷提供一个端到端的完整解决方案。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那我就觉得很有意思，因为我们一开始提到这，其实每个供应商他的区别是在于他们有的是做在线，有的是做离线，然后有的是做交易，有的是做分析。所以他们提供给客户的应用场景的专长有所不同。在今天的这些供应商都在往一体化的方向发展的情况下，客户是怎么样去区分不同的供应商的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得首先这些供应商他提供的能力确实会有越来越多的交集。包括snow flake跟data x其实原先snow flakes做数仓，data brix做大数据，他们原先竞争或者冲突的部分很少的，到后面就发现他们都在做湖仓一体，只有两家成为主要的竞争对手客户。我觉得做选择的话，首先这些供应商他还是有不同的长项的。他原先起家的部分往往可能是他做的最好的部分。虽然我们都想一体化，但是MongoDB做文档肯定是最强的。Ocean base做这种分布式的事务型的肯定是最强的。Snow freak做数仓，这个deal bx做Spark，做ETL做大数据是最强的。这些部分是不会变的，只不过是我每个不同的应用场景，我也会有不同的侧重点。我不是每个能力都要100分，有的能力我是要完整的100分，有的能力我的要求是最好是一个供应商比较简单。所以我觉得客户在做选择的时候，往往要考虑几个方面。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第一个方面还是说我今天的场景跟供应商提供的能力的匹配的程度。这里面的场景不仅仅包括AI agent这种新的场景，也包括一些老的场景。当我场景需要的能力，尤其是我特别重视的能力，是这个供应商所擅长的能力的时候，往往这个选择就会相对比较合理。第二是要从长远的角度来看，我们选择的这个供应商一定是未来能够一体化的去支持整个AI应用的。我们今天做选型不能仅仅考虑今天的需求，还得考虑未来agent的需求。而agent的需求它天然就是要一体化里面解决各种各样的工作负载。要实时做决策，我们现在就得做好准备。因为每一次数据架构的升级，其实都是一个巨大的工程。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第三个，我觉得今天这个时代，尤其是AI agent，一定要把成本跟性能放在一个特别高的位置。以前的这种传统的ID时代，它的并发跟这个数据量没有今天这么大，而且当时这个硬件的成本没这么高。比如说去年可能短短一，今年大家应该也知道机器涨价涨了几倍。那未来的这种软件架构，它跟硬件架构应该是协同优化的。而且我们需要把性价比当中可能是最重要的设计因素去考虑，而不仅仅说是简单的好用。既要好用更要考虑性价比。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，其实我们刚刚提到的像data break snowflake这些公司，他们其实估值都非常的高。然后da brick现在也是大家都在猜他什么时候上市，也是有一个非常高的资本市场的期待。但是好像我们在聊国内的数据库供应商的时候，他似乎不是一个资本热捧的这样一个对象。就是从估值的角度来看，这个能不能请您分析一下在美国和中国的这个行业的区别是什么样的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得中美其实在软件的行业跟软件的生态肯定是有比较大的一个差异的。确实美国它诞生了很多，尤其是to b领域估值都很高的一些，不管是数据还是sas的一些软件的巨头。但中国我们确实这些公司相对来讲会比较少见一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得有一些原因，一个是中国的发展阶段肯定相比美国还会更早期一些。因为软件这个行业属于说经济越发达，付费的比例或者付的钱它的占的比例就会越来越多。所以它随着时间的往后的推移，它会自然而然会有一个比较快速的增长。第二个是中国的企业，尤其是软件企业，因为我们以前，其实相对来讲是服务国内市场为主的。但未来我们发现越来越多的这种数据跟软件类的企业开始也在做全球化。因为美国的软件节一开始面向的就是不是美国市场，是全球市场。那中国的企业起步晚，但是可能5到20年之后，我觉得也是类似的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这也是您现在的就像于ocean base的一个策略。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对ocean base的这种出海或者我们叫全球化的一个策略，肯定是我们核心的一个策略。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当一个企业转型到agent工作流的时候，这个中间需要经历哪些步骤？然后其中哪里涉及到我们数据库所涉及到这些数据转型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们也看过不少的企业，就是企业去转型AI首先肯定是一般是CEO或者董事长的这个公司级别的一个整体战略，那他会分几个阶段。第一个阶段就让大家用coding的工具，尤其是先让程序员用coding。所以前一段时间只要是做coding的那些软件，它的增长都特别好，就token使用量特别高。第二个阶段，就是让更多业务人员去使用AI才会去做出一些产品。比如说做出一些知识库，或者是做出一些这种比较智能的去查找企业的数据，或者比较智能的让业务人员也能开发出自己的界面，就做出这样的一些软件，让业务人员也能把这种AI给用起来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第三个阶段可能是涉及到企业的一些核心业务。企业的核心业务又分两个部分。一个部分是说是企业有一些新的业务场景。比如说我们企业想做一些新的这种原生的AI agent。还有的话就是它的原有的业务，我可能要增加一些AI的能力。新的这种AI agent就有点像比如说蚂蚁，我们做了一个叫蚂蚁阿福。它相当于说是一个医疗领域里面，应该全世界现在是访问量最大的一个医疗的一个agent。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>原有的AI业务转型有一个例子是淘宝的万能搜。就淘宝原来它是通过界面的方式可以点进去，对吧？那我增加了一个tab叫万能搜，所有的操作我可以在那个框框里面就全部给解决掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>如果你只是用来做一些比较通用的一些coding，其实它对数据的依赖是不高的。因为它主要依赖的是模型。当你的应用场景，它是一个数据密集型的场景，那对数据依赖就比较高了。这些场景往往是企业的核心业务，不管是它构建新的edge还是原有的业务。AI native做的更加的AI化这类业务。因为它本来就有很多的数据，那就需要数据跟模型结合在一起。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那在这种情况下，您刚才讲到的这些底座它会发生一个什么样的变化呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先还是看A时代A卷对底层数据的需求。需求我觉得是分成几个部分的。第一个部分是它既需要考虑原有的应用的需求，也需要考虑agent的需求。因为agent不能说全都是新增的对吧？那第二个它是要提供一个一体化的解决方案，去把这两类需求都融到一套引擎里面去。第三个是这一套的这种解决方案，一定需要考虑成本性能。因为我们都知道这个AI时代其实对硬件的消耗，它是大幅度的增加了，硬件太贵。从技术上我们可能会有几个点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第一个点是要面向agent去设计，我们叫agent友好。因为A卷的话它的执行过程中是会有各种各样的试错的。它有可能在执行过程中把数据拉出不同的分支，然后每个分支运行一个不同的策略，最后看哪一个分支成功了就把它提交分支，不成功的话就把这个数据直接丢掉。A卷的底座，它需要有这样的能力去支持我们叫数据库沙箱的功能，就能去动态的去拉数据库的分支。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个是它这个agent的工作负载是相对来讲比较弹性的。而且它的这种查找，它的这个SQL语句，它是一种混合负载。因为agent它是基于我们的这个大模型去动态的生成一些查询语句，所以它里面不太可能在整个过程由人来review，所以是不太确定的，是弹性的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为有了这样的一个A卷试错跟弹性的一个需求，使得我们需要用湖库一体的架构。湖库一体的话，首先它跟原有的数据库的架构的区别在于它是存储计算分离的。它的存储层，我们要把它的成本做到最低，并且尽可能跟不同的计算引擎来去共享数据。要用开放的一种设计，所以我们讲叫弧的设计。它的计算层它需要非常的弹性，按需去计算。并且它这个计算层也能够去跟这个存储层配合在一起，去把agent的类似并行执行等等能力给治好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第三个点是这个age它需要支持这种多模态的一个数据。以前我们写的应用基本上是不怎么考虑多模态的。多模态的数据在传统的应用里面基本上是被扔掉的。只有少数极高价值的会用专用的系统在做处理。但是到了agent的时候，基本上所有的多模态能用模型去处理。比如我们讲的这个蚂蚁的阿福这个医疗的信息里面。当我去跟阿福对话的时候，我上传的不仅仅是我自己的一个病情的描述，我还会上传一些图片。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第四个点是为了让这个基础设施被agent去使用。我们需要让这个基础设施能够被agent理解。它最大的难点在于说需要理解这个基础设施里面它每张表，每个字段它的含义到底是什么？它的关系到底是什么？这个企业里面有什么知识。他需要把这样的表字段，企业的知识等等一系列的东西，构成一张数据语义的图谱。有的人也会叫做知识图谱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对总结起来就是我们要去面向AJ友好。同时因为要面向AJ友好适应这样的工作负载，我们要用湖库一体的架构。同时这个agent它需要处理多模态的数据，再加上要有很好的语义支撑来去满足agent的需求，让他就直接就能把数据用起来，而不是有人介入进去，给他一个一个就手工的做确认。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，对，我们可以拆开来一个一个来说。第一个就是从agent友好这个点上，您能不能比如说通过阿福的这个例子帮我们理解一下，就是agent去处理数据，他去搜索数据的这样一个流程，和我们人去处理数据是有什么不一样的。然后我们所谓的agent友好具体是在哪些方面和人去读数据是不一样的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>举个例子，比如说阿福里面或者所有的agent，它都会有一个功能叫memory，叫记忆。记忆它是需要去做进化的那记忆进化的过程中，其实它涉及到不同的策略。比如说我一个用户问了一个问题，我原有的这个已经有很多的一个记忆的数据。但我问了个新的问题，阿福给了个回答，又会产生了一条新的对话。那这条新的对话怎么加入到这个原有的记忆里面？它可能涉及到不同的策略。我可以是说把这条记忆直接加到对话里面，也可以说替换原有的某条记忆，或者把以前那些老记忆做一些压缩。这些不同的策略最后要应用到生产系统里面，它是要做各种各样的灰度的实验的那为了去支持这种记忆的自净化，以及在线上在生产系统里面直接做实验，我们需要让这个基础设施能够支持一个功能叫database branching，什么意思呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我能够去毫秒级拉出一个数据的分支，比如说对这张表快速做一个克隆，克隆出不同的版本，每一个版本支持不同的策略。最有可能某一个策略我通过一些评测数据发现它是OK黑的，我就让它生效，很多的策略我就直接给它丢掉了。如果是原来写的这个数据库，他没有办法做到这一点，他只能去真实的去把数据拷贝出来。可能拷贝好几份，数据量可能是TB级，那基本上这个拷贝的时间就会特别长。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且拷贝完成了之后，做完了实验之后，只有一个分支是成功的，你还得把其他的这种不成功的分支给删除掉。对，这就是AIA卷。因为有了并行试错以后，它的这种对底层基础设施的要求，跟原有的人来去做。因为人所有的都是确定性的。第一步做完第二步，第二步做完第三步它的一个很大的不同。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实我们刚刚提到就agent的工作流比较新，然后有很多不一样的地方。您是不是可以给我们介绍一下传统的数据库它更适合什么样的任务。为什么刚才提到的这种agent这样并行的任务，它可能没有办法在传统的数据库里面实现，而需要我们这个新的湖库一体的数据库来进行实现。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好的，这个传统的数据库，它主要是用来处理结构化的数据。相当于一张表格里面每个列可能是一些结构化的列，包括整数，浮点数，甚至是一些比较简短的一些字符串。而且传统数据库它的设计，往往存储跟计算是放在一起的，相当于一台机器里面又有存储又有计算。湖库的架构，它跟原来的一个很大的区别在于说，它不是纯酸一体的，它是纯酸分离的。它的存储是放在远程的对象存储里面。而且我们采用的是一种比较开放的数据湖的格式。那个计算是可以比较好的去做弹性的扩展的一些各种各样不同的计算引擎。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那不规则的架构它主要有几个好处，第一个好处还是对于原有的多模态的数据的处理。因为多模态的数据它涉及到很多的文档、图片，甚至在聚生智能场景里面可能还会有一些短视频。这些数据往往每一个数据它的数据量就比较大。如果放在数据库的库内，存储跟计算放在一起，你没有办法单独做扩展。因为当存储跟计算放到一起的时候，你加存储也需要加计算，所以肯定是不合适的。所以应该是橱窗分离的方式，用糊的方式，糊糊一体的方式去做支持。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个是AA他的工作负载是比较动态，比较弹性的。因为a agent它是大模型驱动的，当这个大模型驱动的过程中，它会产生很多的查询。这些查询可能是简单的，也可能是复杂的，也可能突然间有很多的这种查询就冒出来了。我们需要有存储跟计算分开的架构，支持弹性的计算。当查询来了的时候，只需要扩展计算节点，不需要扩展存储节点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实我理解多模态的数据一定是非结构化的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是吗？多模态的数据是一种结构化跟非结构化的一种混合。因为实际在企业使用数据的时候，多么大的数据往往会通过大约模型或者其他的方式做一层结构化。所以它会既有这个数据部分，也会有一些多么大数据的原数据。比如给这个视频打个标，或者给它做一个向量化，对吧？所以它是一种混合，而且这个视频它也有谁的视频，就有一些用户的信息，这个原数据就原数据加视频，加它的打标信息，加它的这种向量等等这样的一些信息合在一起，这来表示一个多模态的一个数据。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那比如说在一个搜索的场景里面，为什么这种混合的数据会更加难以搜索？就相比说一个完全结构化的数据。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我来举个例子，比如说我们使用高德的导航，当我们开到一个酒店附近的时候，我们要高德给我们推荐一个前台的一个位置。那为了实现这个事情，它涉及到几种数据。第一种数据是这个用户本身的一些数据，包括用户的编号。第二个是一定会用到地理信息的一些数据所在的位置。第三个数据，它会用到这个高德可能收集了很多各种各样的一些图片的信息，有的图片会跟前台长得比较像。我做这个推荐的时候，我们会根据这个用户的数据，地理位置的数据，找这个用户可能会比较喜欢的，然后离他比较近的，比较像前台的这样的的一个定位点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>为了去做成这样的混合搜索的功能，它的一条SQL语句会同时涉及到结构化数据。也就是用户的信息地理信息的数据以及这种图片的数据。这就会带来两个难度。第一个难度是你在这个系统里面，你既要存储结构化，又要存储非结构化的数据。但是你为了把这种图片等等这些数据存储的效率比较高，你不能像设计结构化的数据格式一样采用相同的设计。因为一个图片可能就特别大，他需要把这个图片存到系统之外，又得保证整个系统它的一致性。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个是这一条SQL语句，由于涉及到大量的不同的数据类型，它的SQL的执行或者优化会变得更加的复杂。就你优化的时候到底选哪条路径。以前我们讲这个数据库肯定有一个叫数据库优化器的这样的一个组件。那他需要去计算代价，先找地理信息，还是先找用户的这个信息，还是先找图片的信息。哪一个插头是先，哪个插头是后，里面都是要算代价的当这个多模态信息融入进来以后，存储变复杂了，这个算代价肯定也变得更加的复杂。所以更多可以认为还是一种工程难度变大了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得其实企业采用这个agent的工作流也是近几年的进展。我其实想了解一下，您觉得从你们供应商的角度，是什么时候发现客户在AI转型的过程中，他们会对数据包括数据库会有不同的需求的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我是大概两三年之前开始做一些数据加AI的一些研发工作。因为最早base是做数据库。那刚开始的时候，那个时候大模型它对数据库的一个需求主要是向量数据库，这是最开始的一个阶段。因为那个时候大家都知道有一个技术叫检索增强搜索叫RAG也就是给大模型外挂一个知识库，然后知识库里面做向量化。但是IIG这个技术很快就升级了，它升级为这种agented化的一个模式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大概我的印象中应该是1.5到2年前之间，对这个业界就出来很多很多的gently化的一些应用。包括我们自己是在阿里集团，在蚂蚁集团，我们也看到一个是蚂蚁的阿芙，一个是蚂蚁的灵光，一个是阿里内部也有很多，比如说千问等等这些原生的一些A级应用，它开始兴起，而且增速非常的快。这些A级应用兴起的过程中，自然就带来了agented化的需求，包括我们讲的agent它要比较弹性，agent它要能够动态的试错。比如说灵光，灵光它原先是一个用户通过对话是能够去创造自己的application的一个这样的应用。它现在它的新的方向应该在做那一。那灵光他其实在很短的时间之内，他就创造了几千万个应用。因为你为了支持这样的一些场景的话，它天然就会对底层的数据基础设施提出一些新的要求。我们做这个基础设施的供应商，我们就是去满足这些要求。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Personal agent会有什么新的数据需求？尤其是因为你刚才讲到一个人可能会有多个agent，然后这其实对基础设施提出了新的负载需求。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得不管是personal age还是其他的一些这种AI native的agent。因为对我们这种供应商来讲，首先我们的第一个判断就是未来的agent一定会特别多。但是哪一种agent能够成功，我们是不做判断的。不管哪个agent能成功，能铺的量特别大，我们都是卖铲子的，这个就是我们的定位。所以AI native也好，personage也好，它的通用的需求就是量变得非常的大，用户数变得非常的多。而且它的工作负载特别的弹性。而且他的这个执行的过程中有一些A卷特定的需求，包括我们讲的多模态，包括试错，甚至未来我觉得可能有些A卷还会产生一些新的工作负载。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先我们在底层上，我们就要先满足最通用的，量特别大，特别弹性的需求。其次我们在功能层面，有没有基于我们的底层满足现在已经出现的多模态跟所谓的这种病情试错的一些需求。第三我们又有很强的迭代能力，当下一个agent的新的需求期间的时候，我们开发的特别快，得综合在一起，不管谁赢。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们都是卖铲子的。其实我理解向量数据库很大的一个应用场景是在电商领域。您其实也跟淘宝，然后包括说其他的电商会比较近，我还蛮感兴趣。因为我们看到了很多个人助手agent进入这样一个电商场，代替人来进行一个交易。当我们看到未来的电商，它其实是一个有人在操作，也有agent在交易的情况下，最底层的数据库这个时候会发生一个什么样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>变化就对于电商的场景，他确实用了很多的向量库，有一些还是用了ocean base。因为ocean base有一个能力就是支持向量搜索跟全文搜索。包括千问，包括淘宝的一些万能说等等，里面都用了我们的向量引擎的能力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当这个personal age或者其他的gently的这样的一些应用出现的时候，我觉得要分两个维度去看。第一个维度是原有的这种对数据库的需求，它会变得更多。就像今天GPU的应用其实带动了CPU是一个道理，为什么呢？因为agented这样的一些agent，它主要是改变了这种应用最外层跟人打交道的那个界面层。因为A卷的方式它会更加的泛化，更加的灵活，不需要我们一个一个去找workflow。我们以前点界面本质上也是先第一步，在第二步，然后能慢慢形成一个经验，形成了book flow。这种方式一定会被的方式对话的方式就直就能泛化掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个，它对底层的一些基础能力其实是没有发生变化的。底层的基础能力，包括你做交易的能力。因为我们不可能把做交易让大模型去做，因为大模型会犯错，所以一定是用大大模型写出一个代码做交易，或者是做了一个skill，做了一个函数被大模型去调用。不管是MCP还是其他的一些方式被调用。所以这些原子的能力，它底层用到了这个数据库，它跟原有的需求是没有发生变化的。区别只在于说因为agent量更大，所以它的数据量变得更大。它的存储也好，对这个性能的要求也好，对成本的要求也变得会更高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>另外一块的话那一部分就偏整个AI原生那一部分。那一部分的话它是agent通过loop的方式去调用我们的数据的存储。它的需求就是要用我们前面刚才讲的这种AI数据底座也好，AI数据平台也好，它得是存算分离的一个架构。它得去处理多模态的数据，他的比较灵活的能够拿分支。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我想再问一下准确性这个点，比如说用户交易数据肯定不能出错的。就是我也理解可能ocean base的很多数据里面，其实是存在非常多比较敏感的金融数据的。包括说像央行征信，然后银行金融系统等等的这类数据。我们从数据库的角度是怎么保证agent接入之后不会出错的呢？就是它比如说在搜索到中出现的这个结果，它不会是一个错误的结果。怎么保证这个准确性的？这个从数据库的角度可以做到吗？还是说这更多是一个从模型角度的一个问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这是一个数据库或者数据角度的一个问题。因为模型最后它是把整个链路给串起来了，提供了一个统一的对话框式的界面。但是，模型提供的这个界面底下是要用各种各样的一些原子能力的。比如说这个原子能力叫交易，或者这个原子能力叫帮我找一个商品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个原子能力，它是已经写好的一些代码或者是一些需要的skill。这些写好的代码或者写好的skill，它是被充分测试过的。并且这些写好的代码或者skill，它里面就会用到数据库这样的一些这种一致性的一些保障的能力。所以原子能利用的那个数据库，它还是原来传统的数据库，但是它的量会变得更大。因为agent它的访问并发，它的操作会更加的频繁。但是还有一部分是驱动AI agent的那一部分的这个数据的能力会不太一样。因为它驱动那个loop的那一部分的AI agent，AI agent可能在执行的过程中，一会试试这一回试试那那最后是既要有原有的我们讲数据库的需求，也有新的这种AI数据平台或者AI数据库的需求。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对于数据库来说最大的成本是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>从客户的角度，最大的成本肯定是机器成本。算力对机器跟算力您会不在。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>进入AI时代之后，算力的成本大概是有实现多少倍数的增长？</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个问题比较大。如果你从很长期的角度来讲的话，我觉得如果模型的架构还是transformer以及这种AI的普及还会继续并且应用到所有的行业。包括物理AI包括存储，包括算力，包括CPU，我觉得这里面的增长都是很多倍的。甚至可以大胆的想，比如说有数量级的都是有可能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>的那我理解其实24号的时候，你们也要发布一个新的AI数据平台。可不可以给我们讲一下这里面最核心的创新是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>24号是欧洲base的年度发布会，我们这一次会发布一个AI数据平台，它是面向AIA卷设计的一个AI数据平台。因为我们原先面向传统应用场景的数据平台的话，往往会叫胡昌得到了AI这个时代的话，我们会把它叫做湖库一体。它不仅仅说是要解决离线的问题，它需要再离线体用这个湖库融合的方式去同时解决在线跟离线一体化的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个产品它有几个核心组件，第一个核心组件我们叫ocean thick，也就是ocean base的AI数据库。它的定位就是面向AI agent的场景，解决我们刚才提到的AI agent对多模态数据的一个处理。AI agent的一些数据库快照的一些功能，age友好以及湖库一体架构，这是ocean seek ocean base AI数据库。另外一块的话是ocean lake，它是以欧旋sik作为我们的核心引擎，在引入了其他的一些业界主流的开放的引擎的能力。包括Spark ray，包括df等等，就把这种ETL的计算的能力跟AI算子的一些能力融入到我们整个的平台里面。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>在我们的ocean link里面，还有一个非常重要的组件，分为两个部分。一个叫data studio，它就是面向这个数据平台的开发者，他去操作数据的agent，可以通过这个agent去给数据做ETR，去给数据做数据的一些治理，也包括这个数据的一些传输等等。另外一个是面向业务人员的一个agent叫data pila。Dad pilot是给这个业务人员来直接做智能问数，做根因的一些分析。做一些业务人员自己通过自然语言的方式做出自己的报表等等。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们的这个date pilot，其实它的一个优势在于说它的准确率特别的高。它的底层是基于ocean base on tos用本体的方式去做自动的一个语义的建模。建模之后，我们的agent它的执行的效率在很多的一些实际的场景里面达到了90%以上。就是真正的满足了生产系统里面由BI转向AI的一个的需求。并且在很多的一些保险，银行等的一些大的客户里面都得到了落地。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>您刚提到有很多传统企业的大客户都在使用这个产品。尤其是我觉得数据的准确性这个点非常有意思，能不能讲一下？比如说举几个例子，在哪些场景里面数据的准确性是特别重要的，而这个产品可能是有帮助的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们这次发布的产品里面既包括引擎类的产品，也包括像ocean base dad pad这种面向面人业务的数据。应用类的产品。引擎类的产品，它最大的一个优势肯定是它的成本一体化的一个能力，支持agent的一个能力。并且因为一体化的设计加上欧洲base的工程能力还是做的比较好的。所以最终我们的这种性价比是特别的高。相比其他的一些方案的话，应该来讲都能大幅度的节省我们的硬件。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们的这种数据应用类的产品叫data pila。Dad pilot它的一个核心的亮点，我觉得还是准确率，不管是冷启动，也就是不需要任何人工的介入。还是说在使用的过程中，通过一些人工配合这种agent的方式，做了很多的一些本体语义建模之后的最终的生产的准确率，其实他都是业界目前做的比较领先的那今天我们did pilot已经有很多的一些在金融，航空交通等等领域的一些客户。比如说某大型保险公司，他就用我们的dad pilot去给他的保险代理人去做这种智能论述。那今天他的使用，我们这个保险代理人可能已经达到了几十万这样的一个量级了。那也包括这个航空公司，它基本上是有一套的这种BI的平台，是构建在我们data pass之上的。前面我也提到了蚂蚁集团本身它的很多的AI转型，新的AI原生的一些应用，不管是BI也好，都是用了我们ocean base的一些产品的那通过使用ocean base的一些产品，确实准确率提升了，而且用户很喜欢，访问量也是半年之内提升了将近十倍左右。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，其实您之前也提到了从BI到AI的转型，你能不能讲一下什么是BI然后在这个里面系统是怎么样运作的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>今天我觉得AI它对软件行业它的影响应该是革命式的那有几个场景影响会比较大。第一个场景肯定是coding的场景。第二类场景可能是很多的一些sas类的场景。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>AI主要的优势其实是帮人提效或者代替一部分人的一些工作。原来SARS也是干类似的事情。SARS里面有很多的领域，包括客服的一些SaaS，包括这种CIM等等这些SARS，也包括BI这样的一些软件。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>BI原来是帮助企业做商业智能的一些分析。当这样的一些软件被agent化之后，其实它原有的界面设计的逻辑完全就变成对话框的一个模式。那原先的BI软件，它一般来讲是看固定的一些报表的。当我有一个新的看报表的需求，我们会给BI的开发商或者给公司里面做BI软件的研发人员提交一个需求。比如说过了两个礼拜，他开发了一个界面出来，我就可以去看这个东西了。今天有了这种AI之后，往往我们可能就根据我们的对话，按需就把我们想要的能力给做出来了。相当于每个用户他也是开发者，这是BI到AI的一个转变。我认为就以后的BI全部都会要讲那个话，他这个改变是会非常大的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>蚂蚁集团的我们内部原先有大这样的一些数仓问竖看报表的这样的一些需求。当我们用agent化的方式去改变之后，第一大家变得特别的方便。每个业务人员他不仅仅是研发人员，他可以按需去定制自己的BI的报表。第二他发生了这个变化之后，用户的访问量大幅度的提升。不到半年的时间，我们这一类系统的访问量就提升了十倍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白其实我们刚才提到了很多全球范围内的竞争对手，就包括最大的数据供应商。您能不能讲一下ocean base在整个行业里面，您觉得它和刚才我们提到这些公司最大的区别是什么？您最大的竞争优势是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Only base在全球范围之内的话，我们对标的一些产品主要可能是包括oracle，包括little book snowflake等等我觉得这些厂商大家都有自己特别擅长的一些方面，而且有很多我觉得也非常值得欧洲佩斯学习。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>HBase我们最近的data加AI的产品主要对标还是data break。我觉得我们跟data brix的一个核心的差异化在于说，HBase原先它是做分布式的事务处理的。我们相当于说从原来的这个交易型数据库往数据仓库数据湖这个方向走，由在线往离线走。我们在这种高并发的处理，尤其是海量数据，高并发保证一致性的数据肯定是全球最强的。但是我们在壶，仓等等这些能力，我们肯定是新增的一些能力。像data break的话，它原先是基于Spark去做这种ET，它肯定是在数据湖，也包括lake house数据仓库，湖仓一体等等这些能力，它是业界里面目前做的最好的。但是他现在在由离线部分往在线部分去走，去做那个base。他的在线部分肯定他做的时间相对来讲是比较短的，所以我觉得还是付出了厂商各有自己的看家本领。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>您觉得对你们来说，从分布式数据库转型到现在这样一个湖仓一体的AI数据平台，最大的挑战是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们是从分布式数据库转型到湖库一体的AI数据平台，我们希望真的能解决这种在离线融合的问题，来去适应AI agent的需求。首先从组织的角度来讲，其实一个很大的挑战是要改变这个团队的惯性。他改变团队的惯性不仅仅是一些技术问题。我觉得从技术的角度，其实分布式的OITP型的数据库基本上是业界最难的。它没有所谓的储藏一体的技术，它有很高的壁垒。对于螺旋base来讲，但是组织的关系很大。所以为了去解决组织的惯性，我们甚至做了团队上很大的一些调整。我们会把这个团队拆分成两部分，一部分还是做原有的事务型的数据库，另外一部分他会去做面向agent的湖库一体的平台，来去自上而下的直接把组织的关系给改变掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:48:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们其实今年也做了，一方面我们在提供很多的AI的产品。另外一个方面，我们的组织其实也在进行大量的AI的一些转型。比如说我们也在大量应用AI coding了，今天O线base我们的代码基本上肯定是百分之百都是AI写的。当然了，我们可能是人工来确认，人工来review的，尤其是核心的那就带基本上还是全是要靠人工的。我们的效率应该来讲也是有了质的飞跃的。可以举个例子，今年年底的时候我们要做明年的预算，对我来讲最大的挑战就是研发服务器需要特别多。因为我们的效率倍数级的提升，服务器不能倍数级的提升，所以我们也在做大量的研发服务器本身的优化的工作。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Ocean base最近有在启动独立的外部融资，这个和刚才提到的需要新的服务器，需要更多的资金有关系吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个没关系，因为这种服务器的资金，研发服务器还是偏少的这不算什么。但是我们需要做很多的优化，来确保我们是真的做到了最优。主要的一个点在说，就是AI来了之后，不管是研发还是企业去用AI有以后它对存储跟对CPU的使用，包括GPU的使用会有大幅度的增加，这个趋势是不会变的。所以欧洲base我们自己有一个设计目标，就一定要追求低硬件成本。这个东西做好了，我们认为就是杀手锏。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>了解可以讲一下独立外部融资现在的一个进展吗？或者就是为什么要进行这样一个外部融资？</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Ocean base我们是2010年诞生，到现在应该是十五六年的一个发展的一个历程了。我就被这家公司其实在2020年的6月1号，就正式从蚂蚁里面算是业务独立出来了。我们独立做商业化的运作，其实也有五六年的一个时间。我们这家公司的使命，或者说我们还是想成为AI时代的数据基础设施的那为了去完成这件事情的话，我们肯定会在全球范围之内，不管是产品还是业务，我们都会做一些更长远更aggressive的一些布局。为了做这件事情，我们当然也需要一些资本的助力。这些资本的助力不仅仅是解决我们的现金流的问题，也是解决我们的人才吸引的问题。所以我们需要用这样的一些资本的手段来去最终达成我们的长远的目标。</p>
+<p class="transcript-line"><span class="time"><strong>[00:50:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得非常好。而且这也让我想到了欧盛贝斯是2021年开始全面开源的，是吗？就是中间有经历过闭园的这样一段时间。所以其实开源是不是也和作为一个面向所有企业的这样一个基础设施是有关系的对你们来说可能也是扩大业务这样一种方式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:51:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，谈到开源，如果ocean base的目标只是支持好蚂蚁内部，就像2020年之前，其实开不开也无所谓，没有必要。当我们的目标变成去服务全球的时候，因为我们是一个基础设施。基础设施最难解决的一个问题是开发者跟企业的信任的问题。尤其是今天的这种geo politics，我们还要做全球的生意。这个信任的问题，它是第一个必须解决的卡点问题。开源他对于我们去解决信任问题肯定是非常大的一个助力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:51:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得开源今天也不仅仅是ocean base的战略，他也是我们国家的一个战略，就我们中国的软件行业或者其他的一些行业，我觉得要真的站在这个世界主流的舞台，一定是要更加开源开放的那从我们的商业的角度来讲，开源本身也是让我们的商业发展的更快。因为当有越来越多的用户去使用ocean base的时候，他自然而然就会转化为ocean base的商业用户。因为在使用的过程中，他们会发现ocean base的成本性能一体化的一些能力，它解决了他的问题。当他解决的这些问题能够帮助用户。比如说把硬件成本降低到他原来的2分之1的时候，他付出一些软件成本，得到更好的服务，他变成理所当然的一件事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:52:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>目前有看到这样的一个数据，就是很多用户可能是这样做的ocean base。</p>
+<p class="transcript-line"><span class="time"><strong>[00:52:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为我们的存储引擎的一些设计，使得我们相比传统的比如说mysql或者oracle这样的一个数据库。在使用量达到一定规模的时候，可能需要个几十台的服务器。就这样的一个应用规模的时候，我们都能降低30%到50%以上。整体的TCO我们的存储成本更是降低了70%。</p>
+<p class="transcript-line"><span class="time"><strong>[00:52:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>在大部分的主流的场景，所以很多的客户他使用欧旋背景之后，他发现即使我们用了ocean base的商业服务，它相比原有的开源数据库，它的成本也大幅降低。所以他越用就觉得越好用，他就觉得越依赖这个ocean配置。也就需要我们的服务，需要我们的公有云，需要我们的商业版等等。其实我们也非常愿意跟我们的开源客户，或者是有的是开源的用户去一起去共创。因为数据库还有一个特点在于说，他的需求其实是在客户里面挖掘出来的，而且好的数据库都是用出来的。所以很多的客户他不仅仅是用户，也是欧萱base在外部的开发团队的一员。</p>
+<p class="transcript-line"><span class="time"><strong>[00:53:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，就是通过用户的反愧是有不断的改进的吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:53:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是一个是通过用户的反馈。另外的话也有一部分的用户，他会因为他的一些需求参与到ocean base的开源社区里面，然后自己直接写代码，两类都有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:53:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，您刚才提到其实欧洲base已经独立商业运营大概五六年了。那在这个情况下是怎么处理比如说支付宝还有双十一的一些内部数据的呢？这个就是是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>ocean base跟支付宝之间的一个关系了。首先确实我们是支付宝，也就是它的母公司叫蚂蚁集团孵化出来的，所以我们肯定是有很多的相似之处。另外一个方面，到今天独立之后，ocean base也在给支付宝提供服务，并且支付宝也会用一个合理的价格给欧洲妹子付费。所以他是一个既是母公司，也是一个对他的业务是一个互惠互利助力的一个过程。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>全球化的策略和刚才我们所说的开源其实是相辅相成的。是通过开源去做到全球化，然后再去把客户可能转化为商业客户。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得第一是全球化的策略肯定是开源跟商业结合的一个模式，因为开源能够比较好的助力全球化，解决客户信任的问题。而且全球化因为涉及到大量比较分散的国家，那要有比较好的一些技术品牌，能够大幅降低我们前面的一些销售成本。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，谢谢杨总加入我们的节目，感谢。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，谢谢伊文。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好了，以上就是我们这期播客的全部内容了。国内的听众可以通过小宇宙、苹果播客网、易云音乐、喜马拉雅、QQ音乐、蜻蜓FM、荔枝FM来关注我们。海外的听众可以通过苹果播客和spotify，或者在youtube和哔哩哔哩上搜索硅谷101播客来关注我们我们部分的文字稿还会收录在硅谷101的微信公众号上。谢谢大家，我们下次再见。</p>]]></content:encoded>
+            <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+            <guid>6b0f51fdf0445a20014e7b09</guid>
+        </item>
         <item>
             <title>E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b0cafae03bf590bd9469105</link>
@@ -817,9 +1068,6 @@ E212｜AI数据中心的万亿大基建时代：美国GDP增长全靠它
 * PJM：覆盖美国中大西洋及中西部部分地区的区域电网运营与电力市场机构。
 【新播客：消费101】
 《消费101》是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&amp;研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！
-【硅谷101听友群】
-在这里，和同好一起深聊科技、商业与未来，期待你的声音，也期待更多有趣的讨论。
-扫码加入，即刻相遇！
 【监制】
 泓君
 【后期】
@@ -1123,9 +1371,6 @@ Virtu
 Knight Capital
 【新播客：消费101】
 《消费101》是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&amp;研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！
-【硅谷101听友群】
-在这里，和同好一起深聊科技、商业与未来，期待你的声音，也期待更多有趣的讨论。
-扫码加入，即刻相遇！
 【监制】
 泓君
 【后期】
@@ -9311,231 +9556,6 @@ Special Guest: 刘诚.</description>
 <p class="transcript-line"><span class="time"><strong>[01:09:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好了，以上就是这期播客的全部内容了。中国的听众可以通过小宇宙、苹果播客网易云音乐、喜马拉雅、QQ音乐、蜻蜓FM、荔枝FM来关注我们。海外的听众可以通过苹果播客和spotify，或者在youtube上搜索硅谷101来关注我们我们部分的文字稿还会收录在硅谷101的微信公众号上。我是雨山，感谢大家的收听，我们下次再见。</p>]]></content:encoded>
             <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
             <guid>69fe7a01140504ded81abb90</guid>
-        </item>
-        <item>
-            <title>E234｜未来实拍电影还存在吗？与导演陆川聊聊AI给影视人的恐惧与自由</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/69e8652f7992995028a2855d</link>
-            <description>最近，《灵魂摆渡·浮生梦》成为中国首部全AI生成的电影，暑期档即将上映。“AI能否替代真人演员”、“真人短剧是不是在被AI团灭”，这些话题最近都在冲上微博热搜，成为大家讨论的焦点。
-人工智能正以惊人的速度渗透进影视工业的核心流程。从剧本开发到视觉预览，从角色建模到声音演绎，AI 带来的效率提升令人震惊。这场变革不仅是技术迭代，更是创作哲学的重构。AI把传统影视制作中长达六个月的特效前期流程，压缩到了72小时；让个体创作者拥有了前所未有的表达自由，却也在审美趋同、情感缺失与版权争议中暴露出局限。
-本期《硅谷101》播客邀请导演陆川、配音演员黄莺与AI内容创作者KiSA深入探讨：AI正在如何重塑影视创作生态，而人类艺术家的价值又将在何处闪光。我们从AI工具的效率神话聊到创作的不可复制性，看看这场技术浪潮，到底是解放了创作者，还是在矮化真正的艺术表达。
-【主播】
-泓君，硅谷101创始人，播客主理人
-【嘉宾】
-陆川，中国著名导演，中国AIAIA联盟主席，红树林AI电影周创始主席
-黄莺，国家一级演员，上海电影译制厂有限公司译制导演，配音代表作：《哈利波特》赫敏、《盗梦空间》梅尔等
-KiSA，编剧、策展人，故事接龙StoryStorm AI影视社区发起人
-【你将听到】
-AI目前能做出什么样的电影？
-00:56 AI视频工具因涉嫌系统性侵权遭到好莱坞的集体声讨，引发关于AI是否威胁影视从业者生计的广泛讨论
-04:28 传统影视困境：IP开发周期长、成本高、返工常态化
-06:03 AI创作初体验：48小时完成短片，创作门槛被彻底打破
-07:36 陆川：传统视效流程长达6个月，AI将效率提升近100倍
-11:48 陆川讲AI创作痛点：人物形象同质化，模型审美被大众数据绑架
-14:24 陆川认为专业影视创作需要专属工具与统一工作流
-16:35 陆川认为AI只是工具，电影的价值仍要回归作品本身
-20:21 配音演员黄莺讲AI无法复刻人类下意识、情感与表演逻辑
-AI 时代的版权和维权困境
-25:59 声音的边界：AI克隆、版权侵权与行业维权困境
-27:31 声音权利：声音与肖像权同等重要，未经授权属于侵权
-AI 不可替代的是什么？
-29:36 陆川动情讲述《南京！南京！》拍摄现场，AI无法替代的创作瞬间
-32:18 陆川认为未来AI会成为一把尺，实拍将成为顶级奢侈创作
-37:02 创作者的底气：AI让每一个想法都有机会被拍成电影
-38:31 陆川对给年轻创作者的建议：电影学院的现场体验无法被AI替代
-【延伸阅读和相关术语】
-E164｜当电影遇上AI：与好莱坞特效美术聊聊他们和新工具的博弈
-E110 | 好莱坞编剧罢工：AI冲击波与编剧们的生存危机
-Midjourney：全球主流 AI 图像生成工具，可根据文字提示快速生成高精度图片，广泛用于影视概念设计、分镜与场景可视化。
-Story board artist（分镜师）：影视制作核心岗位，负责将剧本、导演创意绘制成连续静态画面，确定镜头、构图与叙事节奏，是拍摄与后期的执行蓝图。
-Motion board（动态分镜）：在静态分镜基础上加入简单运动、转场与节奏，形成初步动态预览，用于快速验证镜头逻辑与叙事流畅度。
-【监制】
-泓君
-【采访 &amp; 制作】
-静远
-【后期】
-Amei
-【运营】
-朱婕
-【BGM】
-Waiting in Vain - Kikoru
-The Connection - Lennon Hutton
-Poisson d&#x27;Avril - Ludvig Moulin
-Oh Please - Gerhard Feng
-Open Road - Lennon Hutton
-The Big Truth - August Wilhelmsson
-Cassette Party - Automatic Bananas
-Charcoal Stream - Curved Mirror
-Elan - Jakob Ahlbom
-Deep meaning - Timur Haisyn
-Deep motivation - Abstract solar
-Hidden Place - Finval
-【在这里找到我们】
-公众号：硅谷101
-收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐
-其他平台：YouTube｜Bilibili 搜索「硅谷101播客」
-联系我们：podcast@sv101.net
-Special Guests: KiSA, 陆川, and 黄莺.</description>
-            <content:encoded><![CDATA[<div class="episode-summary">
-<h3>内容摘要</h3>
-<h3>主题概述</h3>
-<p>本期节目由播客《硅谷101》出品，主持人洪军响对话导演陆川（作品《可可西里》《南京！南京！》）、配音演员黄莺（《哈利波特》赫敏、《盗梦空间》梅尔等角色的中文配音）以及AI内容社区创始人兼编剧Kisa。节目以字节跳动旗下的AI视频模型引发好莱坞版权风波为引，深入探讨了AI技术（尤其是视频生成、声音克隆）对传统影视行业带来的颠覆性冲击。核心议题包括：AI是否将取代实拍电影和真人演员？降本增效背后艺术价值如何守护？以及创作者在技术浪潮下的恐惧、自由与生存策略。</p>
-<h3>关键要点</h3>
-<ol>
-<li>
-<p><strong>AI将实拍成本与制作周期压缩100倍以上</strong></p>
-<ul>
-<li>陆川以电影中“勇士与怪兽作战”的戏份为例，解析传统流程：分镜（1-2周）→ Motion Board（数周）→ 预览（2个月）→ 视效公司重建模（数个月），总耗时约6个月，涉及数十人。而使用Midjourney等AI工具，仅需48-72小时即可完成同等视觉化预览，成本从“几百万”降至“十几万”。Kisa的个人经历也印证这一点：她的首个AI短片《加班夜》，从编剧到成片仅用15小时、花费420元，而用实拍方式“根本不可能”。</li>
-</ul>
-</li>
-<li>
-<p><strong>AI模型正在被“大众审美”反噬，导致创作平庸化</strong></p>
-<ul>
-<li>陆川在制作明朝题材动画片时发现，国内AI模型生成的主角“千篇一律”，都是“现在比较火的帅哥”。他透露，这是因为模型训练数据大量来自“古偶剧”，其男主形象高度同质化。模型被迫“对齐大部分人的审美”，而真正的艺术创作需要“作者性、独立性甚至批判性”。他认为，当前被短视频、短剧喂养的消费端数据，实际上是在“稀释知识库，损伤模型能力”。</li>
-</ul>
-</li>
-<li>
-<p><strong>工业级AI电影模型缺失，导致“好电影”尚未出现</strong></p>
-<ul>
-<li>陆川明确区分了“社交属性”的AI短片和“工业级交付”的电影。他指出，目前的AI电影全流程需要调用不同国家的模型（如以色列的炮兵、土耳其的步兵等），协同极其复杂，且各模型审美参差不齐，难以通过调色统一风格。他强调：“你不能因为你拿AI做的，你就叫电影……它是不是比《教父》厉害？它是不是比《辛德勒名单》厉害？” 他认为，至今还没有一部AI长片能被称为“好电影”，AI只是“一支笔、一个摄影机、一个剪辑台”。</li>
-</ul>
-</li>
-<li>
-<p><strong>配音演员的核心价值在于“非完美”的人类下意识</strong></p>
-<ul>
-<li>黄莺指出，AI配音最致命的缺陷是“没有下意识”。人类的停顿（因思考、犹豫、掩饰）、重音（因上下文逻辑变化）、甚至瑕疵（如破音、喷麦、口水声）都是表演的变量和临场感来源。她具体举例：在作品《剑来》中配“剑灵”时，她故意将台词“开天”的情绪压住，“为的是给主角陈平安让一个满的情绪”，而AI无法理解这种基于整体剧情和人物关系的“让戏”。</li>
-</ul>
-</li>
-<li>
-<p><strong>声音侵权的核心难题：技术鉴定与法律界定模糊</strong></p>
-<ul>
-<li>黄莺从2016年便开始与品牌方签署涉及AI声音使用的合同。当前最大的侵权困境是：即使拿到AI生成的声音，若甲方不承认，就需要技术手段证明其来源。但目前既缺乏可用于民事诉讼的高精尖声纹鉴定技术，又难以界定“50% A声音+50% B声音”的合成音归属。她指出，虽然《民法典》将声音版权等同于肖像权，但在执行层面“这是一个很模糊的概念”。</li>
-</ul>
-</li>
-<li>
-<p><strong>AI将倒逼创作者回归“不可复生”的表演瞬间</strong></p>
-<ul>
-<li>陆川认为，AI会成为一把“尺子”，能轻松做到的事物（如陈词滥调的打斗、重复的背景），就没必要再实拍。实拍的价值将回归到“拍人的那些不可复生的、不可重复的表演瞬间”。他以《南京！南京！》中范伟的台词“我太太又怀孕了”为例——这句经过一个月酝酿、一句让演员落泪并被赠送名酒的台词，是“人和人创作中间不能被机器和AI替代的那部分”。</li>
-</ul>
-</li>
-<li>
-<p><strong>AI赋予了创作者“无惧无畏”的自由，但淘汰不可避免</strong></p>
-<ul>
-<li>陆川坦陈，两年前他担心自己有电影“带进棺材里”，但现在他明确表示：“我不会把任何一部电影带进棺材里，因为我觉得都能拍出来。” AI让他获得了一种不受资金、体力限制的创作自由。但他同时警告从业者：“拖拉机已经摆在田头了”，那些“头上插着羽毛”（指固守传统）的创作者需要反思是学会开拖拉机，还是“举着烧焦的火棍挡住拖拉机入田”。</li>
-</ul>
-</li>
-</ol>
-<h3>独家细节</h3>
-<ol>
-<li>
-<p><strong>范伟为一句AI无法复制的台词送导演绝版五粮液</strong></p>
-<ul>
-<li>陆川讲述《南京！南京！》中范伟饰演的翻译官被枪决前，他构思了上百句台词都不满意。最终在车上灵光一现想到台词，范伟听后当场落泪，缓了很久后说“这句话太牛逼了”。两天后，滴酒不沾的范伟特意从家带来一瓶特定年份的五粮液到现场，当晚喝得“酩酊大醉被抬走”。这个私密的、充满即兴情感碰撞的创作瞬间，被陆川视作人类创作不可替代的范本。</li>
-</ul>
-</li>
-<li>
-<p><strong>中戏操场上的话剧：一个下午抵过所有线上AI训练</strong></p>
-<ul>
-<li>当被问及年轻人是否还该去电影学院时，陆川没有直接回答，而是讲了一个极具画面感的个人经历：他年轻时去中戏选演员，看到学生们在炎炎烈日下帮一个日本小剧团搭台子，旁边篮球场上刘烨、胡军在打球，他混在学生中看了一场小话剧。他总结道：“那一下午的感受，你在线上永远学不到什么叫‘戏剧’这俩字儿。”</li>
-</ul>
-</li>
-<li>
-<p><strong>AI模型生成“帅脸”背后的数据真相：古偶剧喂出来的</strong></p>
-<ul>
-<li>陆川在抱怨AI无法生成有“张力”和“个性”的男主角（比如《浴血黑帮》那种）时，透露了他了解到的行业内部信息：国内视频模型在训练时，大量输入了当下热门的古偶剧数据，导致其对“标志性帅哥”的审美固化。他直言这是一种“对模型能力的消耗和损伤”，因为这类数据“稀释了原有比较优质的知识库”。</li>
-</ul>
-</li>
-<li>
-<p><strong>配音行业正在“被要求去AI化”：连瑕疵都要被磨平</strong></p>
-<ul>
-<li>黄燕明确指出，现在甲方对配音演员的要求（不要有喷口、不要有口水声、不要有鼻腔声）本质上就是“趋于AI化的”。她认为，人类本身就是不完美的，而这些所谓的“瑕疵”恰恰是“临场感”和“冲击力”的来源，比如“喷麦的感觉，就感觉他就在面前”。她观察到，越来越多的创作者已经“不喜欢真人的东西”，而倾向AI生成的内容。</li>
-</ul>
-</li>
-</ol>
-</div>
-<hr/>
-<p class="transcript-line"><span class="time"><strong>[00:00:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Hello, 大家好，欢迎收听硅谷101。在我们正式的节目开始之前，先跟大家预告一下，未来我们会在南湾举办的两场活动。一场是4月25号，也就是本周六的下午，我们会跟大家聊一聊AI数据中心。其实现在不管是供应链还是本身数据中心的进展，在市场还是一个很火的话题。另一场是4月28号周二下午，我们有一场机器人的论坛。邀请了图灵奖得主，还有英伟达亚马逊机器人方向的研究员，以及众多机器人的创业公司。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这两场活动都是免费的，但是人数有限，先到先得。感兴趣的听众可以通过show note中的报名链接来注册。具体的活动与嘉宾的信息，如果大家想了解更多，我也放在我们的当中了。下面就请收听我们今天的节目。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>今年2月字节跳动c dance 2.0AI视频模型一经推出，可以说就引发了轩然大波。凭借着多项基准测试中他登顶的表现，它让美国的一些视频生成模型的领先优势受到了挑战。但是很快也在好莱坞引发了大规模的版权声讨。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Llyw is in crisis, more than new AI tool has. The entire file industry worry groups have condemned a new AI video generator, which they say violates copyright.</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Pe, 我们先来听一段视频录音。这是一段布拉德皮特和汤姆克鲁斯在摩天大楼屋顶的对打。因为大家现在看不到这个视频画面，他们的表情、口型、声线几乎全都可以以假乱真。那视频一经放出，很快就超过了700万播放量。迪士尼、派拉蒙和美国电影协会都发了声明，谴责这款产品存在系统性的侵权。他们的意思可以说很明确，该产品无视现有的版权规则，而这些规则本来是用来保护这些创作者，用来支持美国数百万娱乐行业的岗位的那AI到底会不会真的夺走大量影视从业者的饭碗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>7到8年以内就不会再有任何一个导演说什么AI我觉得不是不可能的。AI可以把它本来几百万的后期特效成本降到十几万的一个程度。那他不用AI的道理到底是什么？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>降本增效的背后又是否会以丧失作品的艺术价值为代价？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>AI在这个事儿上它就是一支笔，它就是一个摄影机，它就是一个剪辑台。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>欢迎来到硅谷101全新的叙事型播客，我是主持人洪军响。最近灵魂摆渡浮生梦成为中国首部全AI生成的电影，暑期档即将上映。那AI到底能不能替代真人演员，真人短剧是不是在被AI团灭？这些话题最近都在冲上微博热搜榜，成为大家讨论的焦点。我们试图站在创作者的视角来看看这些顶级影视创作者背后，他们的底层逻辑是什么。今天我们的节目请到了可可西里和南京南京的导演陆川，哈利波特中赫敏一角，盗梦空间中梅尔一角的配音演员黄莺。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:26]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>这挺刺激的，是不是违反校规？</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你还是我们认识的那个赫米格兰杰吗？以及AI内容社区创始人编剧kisa，来聊一聊他们创作中可以被AI替代和不能被AI替代的分别是什么？</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我是苏东环，平时大家很多人叫我lisa。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Lisa是内容社区stories storm故事接龙的发起人。在成为一名人工智能生成内容的创作者之前，lisa是一名编剧。他入行的时间点也很巧，刚好是卡在2015年。然后那个时候国内长视频平台把网剧当成了主战场，而且可以说竞争异常激烈。我不知道大家还记不记得在那一波里，爱奇艺的盗墓笔记、余罪，乐视的太子妃升职记，搜狐视频的法医秦明，这些可以说都是当时跑出来的现象级的剧，而lisa就是在法医秦明的项目中参与创作的编剧之一。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>因为对我们编剧来说的话，左边是埃批海量小说，右边是平台。我们的任务就是把内容从埃批端搬运到平台端。但是有的时候你开发一个，尤其是S加什么这种的剧集，经常是需要好几年时间。中间非常多的不确定因素，大家资本也很多，有的时候你也不能说什么，因为老板本身其实承担的压力也非常大。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>在传统的影视行业里，IP开发看起来就是一个非常繁琐的长期战役。比如说影视公司，他们每年会收到成百上千份的埃批需求，他们得在几天内从几百本书里找到能开发的那几个。但是其实从文字到上线，要把一个埃批真正做成一个工业流程，最快也需要两三年。而且在这两三年里变量非常多。比如说平台导演意见不一样了，或者演员没档期，或者制片需要去协调资源。就算是大纲阶段通过了，后续的剧本也可能会出问题，而且角色可能还被要求修改，所以说对他们来说，反攻几乎就是一种常态。那个时候kisa就在想，有没有一种方式能让文本更高效的转换成剧集或者电影，把这件事儿变得更简单一点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:49]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那时候就非常渴望能够遇到一种方式，就是迭代非常快，内容非常轻巧，投资也很少。然后觉得AI给了我们这种可能性，所以二三年的时候就觉得我就不要在公司里去做剧本这个事情了，我出来开始做AI.</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:03]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>的内容。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我第一个片子是在二三年8月的一个周末。就是那个时候中文互联网上做演讲片的人屈指可数，可能不超过十个人。然后我做了一什么呢？我做了一个片子叫做加班夜，是我随便写。因为我很喜欢诺兰，所以写了一个类似于像诺兰那样一个什么单一空间，然后去找表现主义的这样一个故事。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:26]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那个时候是由于journey去做图的，me journey出的图他没有办法保证他的动作方式是能够符合剪辑的连贯性的。所以很多时候你拿到的镜头是不符合你的规划的。我就边做边改剧版。幸好我是个编剧，然后把那个剧本改顺了，我才把它就给做出来了。大概就是两天时间，15个小时就把第一个片子做完了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>做完的那一刻我觉得我汗毛都炸起来了。因为我觉得我靠这他妈太因为我以前我要去做这样一个水平的短片，我想象了一下，因为我也用5D或者叫其他DSR或者什么什么那些东西。然后后来我倒腾一些小相机Z看国内的各种各样的相机我都买过。我很清楚我要如果说用拍摄的方式去做那么一个短片，我需要怎么一个难度，根本不可能。但是我那个片子就是420面做完的，所以那一时刻我觉得真的表达是无穷无尽的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>原本根本不可能的事儿，突然在48小时内变成了现实，这对于任何的创作者来说，都像是突然获得了一把有魔力的新钥匙。其实，和kisa同样感到震惊又惊喜的，还有导演陆川。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Hello, 硅谷101的听众大家好，我是陆川，是中国的电影导演，也是一个AI行业的创业者。传统失效的这个方式，它非常的缓慢。六个月左右时间，比如说有一个年轻的勇士跟一个怪兽去作战，那么有一个镜头，你比如说你希望他们是在楼顶上跟怪物去博够。一般的情况下，你想象出这么一个镜头之后，你可能要请你的分镜师去把它一格一格的画出来。这个绘画的过程一般来说就要1周到2周，画的慢的话可能都要一个半月。因为这不是说纯粹画的时间，因为画完之后要开会，大家要聊聊完之后再去修改。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>画出分镜头之后，你要把它做成一个简单的一个动态的预览，把它简单的动起来，看看这种连贯性还有节奏。这个就是叫motion board分镜头，确定了之后就直接进入previous翻译过来，叫前期预览。它也得有一个专门的团队叫预览团队，把你的这里边的人物、怪兽、空间都重新建模。等他们把这个事儿做完，又得两个月就要做三个月，四个月就过去了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个确定了之后交到东文化公司。因为前面这两个都是分别两个独立团队做的。Story able artist可能就是1个到2个人，但预览团队有可能是七八个人、十个人，然后再到视效公司，视效公司做这场戏，比如说1分钟60秒，可能牵扯到制作人员可能就得是几十号人。他们要去重新搭建模型。因为预览团队的这个模型它是比较粗糙的，它是无法去直接复用的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>到了失效公司，它要重新建模。比如说怪兽，我们称之为怪兽的资产，甚至这个怪兽，它从里面的骨骼到肌肉绑定到皮肤到毛发，每一层都要建模。还有材质，还有打光这一整套资产的设计。这个就得短则一两个月，长的有三四个月的。人物也要建模。它的造型、皮肤的材质，整个的衣服、打光等等等等一系列。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以为什么失效片就特别的贵？因为这里面大量的人工到了AI这个过程中间，其实我们整个的这个工作流就变了。通常就是你把你的想法跟小米journey这样的出土好的这种软件合作。你把你的整个的创意分解成一句的核心的命令符，他就给你输出关键帧。但是这关键帧肯定是不完全按照你的想法做的，跟原来的区别就是所有的这些关键帧都是严格的按照导演的要求做的。但是AI可能给你的东西是出乎你想象的，但是说实话有可能比你想的还要好像me journey的话是16秒4张图，所以一天之内他可以出几百几千张图。基本上一天之内你的这一场戏的想象，这些关键帧都全部能够生图就生出来了。然后再用这些关键帧，再用合适的AI的软件，视频的软件把它做成视觉化。像这么一套工作做下来，如果是一两分钟一场动作戏的话，基本上我觉得48小时到72小时，最多三天就基本上可以把这套预览就视觉化做出来了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>从六个月数十人的不同的团队轮番劳作到48小时出图。在时间上我们看到效率几乎是提高了100倍。但是在品质上，因为电影它其实是有着一套极其复杂的视觉语言的。比如说除了打斗以外，这个年轻的勇士他需要长成什么样？或者说AI能否以符合导演参数的审美构建出这个人物的形象。他能不能构建出一个一百多分钟统一的镜头语言。陆川在筹备他最新的作品的时候，他就在使用AI的过程中遇到了这样的烦恼。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们现在还有一个院线的一个动画片电影正在做样片，也在做人物的设定，场景的设定。由于大量的使用了AI的工具，它的效能的提升很高。但是也出现一问题，因为这是一个中国的一个明朝的故事。我们在设计大男主的时候，在使用国内的模型的时候，他们生成的这个脸基本上都是千篇一律的。比如说长得都像是现在比较火的这些帅哥，你知道吧？不管提示词写成什么样，他给你生成的都是这样帅成一样的这样一个人。因为我们之前无论是用胶片还是用数字的摄影机，你拿自己的相机或摄影机去拍摄的时候，你的手是能根据你的内心去决定你出来的东西的。因为你看到什么，你想表达什么，你还是能决定的。但是现在的模型有一个很可怕的事情，就是不管你怎么写，他总是按照他的一套逻辑在出，这个是一个问题。在满足大众需要的过程中间，他其实给很多的艺术家和创作者也造成了很大的困扰。</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>后来了解到国内的平台，他们在训练自己的视频模型的时候，其实他们大量的把一些古偶剧都输入进去。你知道吗？因为现在中国的古偶剧其实男主长得都差不多，你知道吧？所以其实你想要一些可能非常个性化的，或者未必很帅，但很有张力的，很有个性的对吧？就像picky blinder里边那种男主，你就会觉得他其实不是传统意义上的那种帅，但他非常有个性，非常有魅力。但是好像现在就是做不到了，因为现在的模型它要对齐大部分人的审美。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是艺术创作永远是小部分人的创作去引领的，是有作者性的，是有独立性的，甚至是有批判性的。而现在很多的创作，他批判性、独立性这一部分全部都被去掉的情况下，它就变成了要去舔大众的需求，大家都千篇一律的这种做法。尤其是现在比如说书评短句，还是很多模型。其实在肩负了这种去生产那些大量的量贩的，不太追求品质的这样的产品的制作。所以他的能力实际上是在被矮化的，并不是因为他做了很多的工作作品之后，他的能力被提升了。这种来自于消费端的训练，对他们的模型其实不光是一种训练，我觉得也是一种消耗，其实是一种损伤。你知道吗？这样的数据进去实际上是稀释了原有的那种比较优质的知识库，这也是现在的一个痛点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>陆川认为除了现在市面上面向大众的AI影视工具之外，影视行业它还需要一套专门为专业制作服务，甚至我们说能够工业级交付的AI电影模型。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得称之为叫industrial grade delivery，就能够去满足工业级交付的这么一套垂类的电影模型。大部分的普通用户做短片的逻辑，它是社交属性。我做一短片儿，我把我妈妈的老照片动起来了。我把我儿子从1岁到6岁的这些素材，我输入进去之后，15秒钟20秒钟就剪成了一个片子。我不需要知道它怎么剪的，剪的花里胡哨挺好看就行了。因为大部分人不需要知道里边剪辑的逻辑是什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是你作为一个工业级的，比如说你长剧中剧电影从影的影像诞生到现在正好130年了。这130年他其实是建立了一整套工业标准的。你要想参与到这样的一个专业级的或者工业级的作品，同时又让它具备商业发行的价值，就需要一些比较垂类的、专业的电影级的模型，去帮助有志于创作这些作品的艺术家们，或者电影的爱好者，或者那些有天赋的，没有机会上过电影学院的，没有机会拿起导筒的那些年轻导演们，给他们一个机会去创作自己内心的那部电影，这个就变得很重要。也不是说现在的这些模型就完全不能做，但是他需要你就看到很多的人攒了很多的工作流，做了一个很多的agent这相当于你想要做一支军队。但是你这个炮兵是放在以色列，步兵放在土耳其，空军放在了西班牙，这个海军呢放在了法国，步兵放在了中国，你调用不同的模型，你攒了一个军队一块打仗。因为你协同这些，调动这些就已经很复杂了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>关键其实每个模型之间水平是参差不齐的，它里边的审美，它很难到最后你通过一次完整的调色，你能做出一个统一的东西来。理想很美好，但现实很骨感到现在为止靠这种方式做AI电影，基本上没有出来过好电影。你不能因为你拿AI做的，你就叫电影。当你说你用AI做了一个电影的时候，你重要的不是AI重要的是电影。那你就要把它放在电影史上，它是不是比joker厉害？他是不是比现代启示录厉害？它是不是比罗生门厉害？他是不是比教父厉害？它是不是比辛德勒名单厉害？它是放在电影史上一类一类的去比。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>它不是说他因为AI它就天然地赋予它一个牛逼电影的评价，你知道吗？AI在这个事儿上它什么都不是，它就是一支笔，它就是一个摄影机，它就是一个剪辑台，你得用这个工具做出一好电影。来到现在为止，AI的长篇电影很多人都说做了，但是他确实没有做出一部好电影来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们究竟拿什么来判断AI做出来的是一部电影还是一段形似电影的东西？除了视觉，还有一件事很难被糊弄，就是声音。黄英是一名有着二十多年经验的电影配音演员，他是哈利波特里的赫敏，也是盗梦空间里的梅尔，还是碟中谍里的伊尔萨。2002年，他从上海戏剧学院毕业，在几万个人只录取四个人的选拔中被挑中，进入了上海电影译制厂，成为了一名配音演员。在上海译制厂的经典名单里，有音乐之声。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:11]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>院长嬷嬷。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>阿甘正传。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:13]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>你好，我是四。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>乱世佳人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>让一个士兵带着美好的记忆、去死吧。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>巴黎圣母院等等这些经典的著作。译制厂的配音演员们让一代中国的观众第一次用中文听懂了异国的情趣与浪漫。那个时候的配音呀，可以说得上是一种真正的工匠精神。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:37]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>大家好，我是配音导演，配音演员黄莺。在翻译这一档口其实就挺重要的，要做到信达雅。而且每一个人物角色他是有自己性格的。你的语言的方式用词其实还是挺考验翻译和配音演员的文学水平的。包括口型其实也是一个非常难过的关，包括现在的很多配音演员是不太会对口型的。因为英文的语言节奏、意大利语的语言节奏、日语的语言节奏，其实和中文都相差蛮大的。所以对于我们来讲，基本功是最最重要的那时候的配音老师们都会很耐心的来教导我们怎么来数口型，怎么来把这些外国的语言很好的用中文来表达，还有一些人物的演绎等等等等。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:27]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>因为当时录音的环境不像现在可以有电脑，然后可以及时打点，也可以收音。那个时候是用bet com机，其实是胶片还有磁带胶转磁这样的一个工艺来的，所以其实没有那么多机会可以试错。其实那个时候我作为新人和艺术家，老师们的创作很紧张，经常会汗流浃背。因为由于技术发展没有那么好，所以大家是在一个屋子里面去创作的。作为新人的话，可能录音会比较慢，对口型对不上。那你到音棚里面，所有的艺术家们都看着你，你可以想象一下这样的场景就挺吓人的。在和黄英的采访中。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们反复讨论的一个问题就是AI配音在哪一方面无法超越传统的配音演员呢？黄英的答案是人类的下意识。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:21]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>因为AI它没有下意识。有的人说话是有停顿的，然后他在思考，有的人他停顿他就是结巴，有的人的停顿是我不想说，还有的人是我找一个借口，他的所有停顿的目标是不一样的。我们重音点送，比如说他要看上下文，今天天真蓝这一句话你可以有不同的点送。如果说上文说的是昨天天好灰，下一句接的是今天天真蓝。如果说你前一句说的是太阳好暖和，那下面一句说今天天真蓝哪。所以同一句话它的逻辑性是根据我们整篇的上下文来的，并不是说它既定的一个重音。包括我们有一些词也是这样的。比如说你在结尾的词，你有可能是念轻声的，但是AI出来可能他就是还是小草，它会有这样的一个状态，那你可能就是小草，那就不一样。这些都是我们说在表演当中的变化，也是不可追寻痕迹的一个变量。所以对于AI来讲，这些他们目前还不会，但是以后就不知道了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:32]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>很多演员现在只会AI的这样的一种方式，就是有迹可循。他知道这个词儿怎么念，但是他说的都是中文。但我不知道他表达的是什么意思，他没有自己的一个情感在里面。它其实是一个僵化的一个模式，那就很容易被AI替代。包括我们演奏的音，它不是音一定要到那个音高的。它有的时候在这个配器的过程当中，它得让另外一个乐器的时候，它就应该不是正常的音，它就要让个半音。这些其实也是一个合作的过程当中我们需要的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:07]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>还有的比如说有的人会问我，为什么我在剑来当中配剑灵？我最后那句话，开天我不达到一个满的情绪。因为我要给主角陈平安让一个满的，他的情绪是要满的，所以我的情绪是要让的，这些AI是没有办法做到的。当然很多大众也没有办法理解说我们为什么要这么处理，但是处理出来的效果它的确就是好的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:34]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>包括在舞台上也是，比如说我们在配音的一个片段当中，可能它是某一个节点当中的一段，所以它结尾是往下走的。但是如果你在舞台上单独演绎这一个片段，为了达到舞台效果，你在舞台演绎的时候，你可能就得往上走，来达到一个观众的情绪高潮。这其实是一个心理学的东西。所以这些演绎不仅仅只是艺术范畴当中的一块儿，且是人类心理的一块儿。我们有的时候看综艺节目也好，我们看电影也好，你看在几分几秒要有一个反转，在几分几秒我需要有一个意外，或者在几分几秒我需要有一个情绪的渲染。其实它都是人类心理学的一个反射。如果不是这么做，有可能它的效果就没有那么好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:20]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>艺术演绎是一个非常复杂的一个人类情感的表达也好，人类的心理的表达也好，它其实和AI程序所能够推导出来的不一样。甚至于我们有的时候表现，比如说很激烈的情绪，整个人都是表情是拧巴的，整个肢体是不受控的或者是颤抖的。在这样的一个情绪下，你的声音是不完美的，是破的，甚至于是爆的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:44]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>在录音的过程当中有一些重口音等等等等。其实这些在现实的表演当中，我们会带小蜜蜂，包括头唛近距离的这样的一些设备。我们是愿意保留这一些所谓的瑕疵。但是他给人的感受是不一样的，他会有更临场感，就是你在现场的感觉，你会有更高的冲击的感受。有一个喷麦的感觉，你就感觉他就在面前。比如说需要情绪很激动的骂人的时候，你就会感觉他的口水就喷在我自己的脸上。我们很多时候现在被要求说配音的时候不要有喷口啊不要有口水声啊不要有鼻腔声，其实这些都是趋于AI化的东西，但是人类本身它就不是完美的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:30]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>前两天我还跟一些比较厉害的大师，比如说郑大圣老师，比如说杨浩宇老师。一位是在导演方面非常有成就的老师，一位是在表演上面非常有成就的老师。我们也在聊这样的一个话题。他们说其实他们不太惧怕AI会替代一些什么，他们所惧怕的是观众会被洗脑成什么样。也就是说目前的我们的玩家也好，观众也好，他们会被互联网的一些短视频，短剧啊，特别上瘾的一些东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:03]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>因为大家可能全方位的知道，AI的应用是在tiktok上面的。这个女人叫小美，那个男人叫小帅。但是有很多人其实是接受的。我甚至于在创作过程当中，最近几年我会有很大的感觉是有一些创作者就是喜欢AI生成的东西，他不喜欢真人的东西。所以观众能够接受什么，市场就会造什么，这个是非常严峻的问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>观众接受什么，市场就会造什么。这两年，声音被复制已经从伦理还有法律变成了现实的冲突，而配音演员往往最先被推到风口浪尖，接下来黄莺谈的就是这件事儿，当声音也能被复制的时候，侵权到底应该怎么界定？行业又该靠什么来立规矩？</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:59]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>其实AI声音克隆，声音的复制，我早在2016年和一些国际大品牌、大公司以及国内的大厂合作的时候就已经涉及到了。就可能我个人涉及的比较早，因为他们在合同或者说在项目的过程当中就会涉及到AI这样的领域。对于我来讲，这是和肖像权同等的一个声音权利。所以我们在和他们签署合约的时候，会和他们讨论，那个时候可能会两极分化。比如说有一些公司它是欣然接受不用于AI学习训练使用的。有一些公司是一定需要AI训练和使用的，所以我们会分开来谈，也会有一些尺度上面的不同。当然我是完全不能够容忍的是不在我本人授权或者知晓或者签署合同的情况下，随意使用我的声音版权的行为，我是不能容忍的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:04]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>16年到18年左右这样的现象还不多。但是这两年是非常厉害，而且已经有专业的配音老师被侵权的现象存在，且大量的产出。这个是对于我们来讲，是需要法律法规能够完善，以及技术支持所需要的一些维权。目前还是有一定的困难的。但是我相信在今后我们的法律体系完善以后，我们应该是可以规避掉一些违法的使用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:34]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>现在主要的困难的点是因为我们之前是看到北京老师有一个判例，以甲方承认这位老师的声音侵权，所以他能够打赢那场官司。但是现在有一些甲方不承认，拿到直接证据了。比如说最近有一位老师的声音被侵权了。可能在一些资料片的演绎上面，前面半部分是这位老师自己你亲自演绎的，后面半部分就是AI生成的。我们可以拿出实际的声音来比对，可以诉对方侵权。但是如果对方不承认，我们就需要技术手段来拿出直接证据。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:14]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>但是目前可能碰到的困难是没有技术手段可以告诉你，对，这个就是你的声音。因为也有可能换一个声音，它也同样的是这样的一个声纹。但是有一些更高精尖技术的，现在还没有在民用的法律范畴当中可以使用。还有就是有一些声音是合成的，比如说用50%的我的声音和50%的你的声音来合成的一个声音，它其实是有我和你存在的部分的，但它不是100%。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:45]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>所以这样怎样界定，其实是需要法律作为一个标杆去界定它，包括技术手段也是很重要的。因为现在目前为止，民法典是声音版权是同肖像权的。但其实这是一个很模糊的概念，因为要在执行的过程当中，它的确会涉及到很多场外因素。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>如果说AI势不可挡，会成为影视行业的一部分，真人剧组拍摄的未来会怎么样呢？陆川说AI迟早会变成一把尺，能被他轻松做到的，就没有必要再用人力去硬撑。但是那把尺量不出来的东西才是电影真正的价值所在。为了说明这一点，他讲了一个在拍摄南京南京时候的故事。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>南京南京其实在长春有一段时间我们拍大屠杀，每天早晨大概四点多钟要起床。我唯一印象很深就是有一个范伟老师被枪毙的那场戏，那是范伟老师杀青的戏。所以我会觉得要有一句特别坚强的话，特别硬的台词去说出来。对，那个日本军官，然后我就一直想不出来。其实那场戏在我脑子里想了有一个多月，那场戏前前后后拍了好长时间，我真的是在最后一天想出了范伟那句话。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>范伟当时被推到那个刑场上的时候，他被捆起来了。因为他跟那个日本宪兵队长也熟，那哥们给他点了根烟，他抽了两口，然后那宪兵队长想帮他摘眼镜，他就拒绝了，说不用摘眼镜，也别给我戴头套，没说话。那时候我总觉得她要说句话，但是我又不觉得不应该喊口号。我想让他说一句话特别扎心的话，然后就是我想了一百多种都不止，想了一堆的想法。最后就是到那天我在出差的车上，我突然想起那句话了，想起那句话我就热泪盈眶。但我也不知道好不好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>后来我到现场正好看到范伟了，我跟范伟说你过来，咱俩找一地，我跟你说一下那句台词，方敏说你帮我想出来了，因为他也纠结，他也想了好多话。我们俩都在对，说这个死之前一定要说一句话。我说你附耳过来，我给你低声的说一下。我说完这句话，他他刷眼泪就下来了。然后他说他他缓一会儿，缓一会儿，他就叼了根烟到旁边去，缓了好长时间走过来说，他说这句话太牛逼了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:23]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>李小龙啊，我太太怀孕了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我的太太又怀孕了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>范伟饰演的翻译官说完这句台词，被两个日本兵押赴刑场，举枪瞄准。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>喂。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且范伟是这样的，范伟不喝酒，但是就隔了两天，他专门让人从家里给我带，他带了一瓶酒揣到现场。他说导演为了这句台词，我要送你一瓶酒。他拿了一瓶特别年份的五粮液，他说晚上我陪你喝一口。那天晚上他喝醉了，他完全喝得酩酊大醉就被抬走的那种。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个是人和人创作中间是不能被机器和AI替代的那部分。AI会变成一把尺子，你过不了他这把尺子的东西，您就拿AI做就得了，是吧？你别浪费那投资人的钱了，因为AI能做90%的事儿。但是你的想法就是必须人来做的事儿，那就去做这个事儿，那他还是降本了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>观众也看到了最真的东西，我觉得不用担心AI会杀害真人实拍电影，但是会拷问每一个定的创作者和投资人，你这部电影需要不需要真人实拍？为什么他需要真人实拍？所以其实我还是很迷恋实拍的那个东西的。但是我会觉得当一个时代落幕的时候，当一个一种制作方式落幕的时候，它是不会给你任何喘息之机的。我觉得AI已经呼啸而至，就是我们作为我们传统电影人该怎么去拥抱它。我不愿意看着他完全被那个不懂电影的AI工程师去埋葬。我觉得我们应该像我们这些拍过电影的人，了解这种实拍的美妙电影史。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>此是怎么从零针起步一直到130年。它变为一个真正的艺术品，变成一门一独特的语言，变成一个有魅力的，能够在黑暗的空间里面跟观众交互的那样一种神奇的艺术品。我希望我能把我的认知，把我的这部分知识和感受能够放到一个东西里面去去支撑着在AI时代电影还能够继续永生下去，这是我的一个特别想做的一个事情。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我最近这两年去参加一些电影节的时候，我发现每一个年轻导演去提报他们的项目的时候，他们都会用AI去生成一段短片。这就是一个很大的一个进步。你能够视觉化直观的让大家知道你能够做什么，你想做什么，你要表达什么。而且这些短片越来越精准的在表达着导演的想法。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以我也在跟这些年轻导演说，将来我们的拍摄，我们拍什么？我们是不是应该拍那些最核心的部分，还是说从头到尾都要拍。那些明明都已经可以交给AI去生成的部分，是不是就交给他们去生成？我们拍什么一部电影里面什么样的段落是值得我们100号人举着摄像机，顶着骄阳，顶着暴雨去拍的东西。那一定是拍人的那些不可复生的，不可重复的那种表演的瞬间。你那些cliche，对那些都被重复的那些东西，那就不用再拍了，是不是？我觉得AI会淘汰一批，或者AI就擅长复现了那些特别不值钱的，没有真正的需要去劳心劳力的去做的这些东西，重复性的这些东西就可以交给AI去做。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你看AI来了之后，我经常在内部跟我的一些师弟师妹们说，我说未来你们再拍电影就会会变得很珍贵，就很奢侈。比如以前骑马是用来作为交通工具，现在骑马是贵族的运动。以前我们建立一个剧组，真人去到一个地方去拍摄可能是一个常态。将来可能用AI一个超级导演，超级创作者面前一堆电脑，很多的智能体在辅助他在做一部电影。那个时候你能够组织起几十号人扛着胶片机到一个野外到着急，而且还美术帮你搭一个真实的景儿去拍摄，那就是绝对的顶级的奢侈的一个创作体验。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我估计可能在未来是这么一个逻辑，你古法酿酒这个事儿，它实际上是一个商业模式，你知道吧？它是一个商业口号。怎么说呢？你不能说现在就是说这事儿，他确实拖拉机确实已经摆在这儿了。你刀耕火种这事儿怎么去能够共生，这不是拖拉机的问题，我是能看到拖拉机已经摆在田头的人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以确实是这些刀耕火种的头上插着羽毛的同学们，你得反思一下，你这事儿接下来该怎么办？你是快速的学会成为一个driver，能够去开这个truck，还是说准备举着两根烧焦的火棍站在田头挡住拖拉机入田，这事儿你得自己琢磨，这不是我的问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>真的我就两年前、三年前有时候躺在那儿胡思乱想，我躺着想我会觉得可能我会有几部电影拍不了，等到死的那一天。因为各种各样的原因，就是内容的原因，或者财务的原因，种种原因或者体力的原因。但是我现在会明确的跟你说，我觉得我不会把任何一部电影带进棺材里，因为我觉得都能拍出真的。就现在我会觉得我很无畏，你知道吗？我无惧这些东西了，我拍了我放在电脑里，我给孩子看不行，我不公开，但我拍出来我都能把它拍出来，它会让我觉得无惧无畏。所以我现在就觉得，如果有钱，我愿意再去拥抱真人实拍。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我迷恋那个现场，迷恋那种早上、晚上、中午不同的光记录下来的不同的影像，还有跟那些好朋友们在一起共同拍摄电影的那种时光，我觉得是非常迷人的。是那是不光是一种工作，那是生活方式，你知道吧？那有点像火人节。但是如果没有钱，我能看到这个希望，就是我肯定不会让我每一点想法带到棺材里去，我一定会把它都做出来，真的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>在采访的最后，我们问了陆川导演一个问题，在未来的AI时代，一个热爱电影的青年是否还要去传统的电影学院接受训练？还是说他应该告别传统，接受AI时代的电影制作训练？陆川的回答是这样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>再牛逼的AI模型，就是比如说我们里面有知识库，这些也替代不了学院的线下学习。我觉得如果他爱电影学院，如果能考上，你还是要在那个学校里呆一下，你知道吗？他跟阳澄湖螃蟹到阳澄湖去涮一下，这是俩区别，它不是这洗澡戏。我在中戏的操场上看过一个日本的小话剧的剧团。然后你从下午开始看中戏的这帮学生帮他们搭台子，然后所有人冒着暴汗旁边的人在打篮球，刘烨、胡军他们在打篮球。我当时去选演员去，我刚刚分到北京电影制片厂，我是一个副导演，挎着一相机跑到中戏学演员。后来我就混在学生中间看那小话剧。我觉得那一下午的感受，你在线上永远学不到什么叫戏剧这俩字儿。</p>
-<p class="transcript-line"><span class="time"><strong>[00:39:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你现在正在收听的是硅谷101全新叙事型播客，我是主持人洪军。本期节目由靖远采访与制作，后期靖远运营。朱姐。如果大家喜欢我们的节目，可以在小宇宙、spotify、苹果播客、B站和youtube上搜索硅谷101来找到我们，感谢大家的收听。</p>]]></content:encoded>
-            <pubDate>Wed, 22 Apr 2026 06:00:00 GMT</pubDate>
-            <guid>69e8652f7992995028a2855d</guid>
         </item>
     </channel>
 </rss>

@@ -4,7 +4,191 @@
         <title>人民公园说AI</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/65257ff6e8ce9deaf70a65e9</link>
         <description>AI界德云社！</description>
-        <lastBuildDate>Sat, 28 Nov 2026 10:29:06 +0800</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 10:14:17 +0800</lastBuildDate>
+        <item>
+            <title>Gemini 4终于赢了，但“散装Google”还能赢得下一场吗？</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b128f161cf81347ed819f36</link>
+            <description>短短七周连发 Argon、Carbon、Neon，大家都在喊哈基米又行了，甚至传出靠RSI起飞的神话。扒开底裤看真相：哪有什么自递归魔法，不过是算力收束加上 10 万工程师日活“吃狗粮”的人海大炼钢，趁着对手按兵不动打赢了一场反扑仗。可当搜索广告被 AI 拖累、财报靠拉长折旧硬撑、DeepMind 大牛接连出走，习惯了“散装”的 Google 一旦被迫举全司之力抗洪救灾，这趟车赶上了，下一趟还能赶上吗？
+00:00 Google这次又行了，下趟车赶不上？
+01:11 RSI起飞是泡沫？多少人工多少智能
+02:22 10万工程师吃狗粮，人海怼出翻身仗
+04:00 不再抢裸卡，算力收束全员冲Argon
+07:06 人效三倍的Anthropic，输给人海？
+08:33 TPU只要1美元，为何找SpaceX租？
+10:13 搜索被AI拖累，谷歌已徐娘半老？
+14:05 御三家：先砍Claude，靠GPT托底
+16:40 谷歌像海鲜市场：滑向重资产宿命
+18:43 Anthropic喂大TPU，缺帅才谁迭代？
+22:38 Google不散装会出事？看看腾讯元宝
+24:01 10万人全去救灾，原本生产谁来做？
+【订阅 JustSayAI 早晚报】
+📮JustSayAI 早晚报·粉丝专属福利
+每日两封 · 一键听报！现已全面支持邮件+IM+Skill端
+【关注频道】
+▶️Youtube｜ 📺B 站｜ 📕小红书｜ 🎵抖音｜ 📻Podcast
+📱 商务合作/听友群：justsayai666</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>这是三位对话者围绕Google近期连续发布模型后“为什么又行了、以后还行不行”展开的复盘。发言人1从产品体验和市场判断提出“暴论”，贤哥从后训练组织、内部报告、TPU与人才角度拆解，老肖从财务、算力成本和资本市场角度评估。核心议题包括：Google这波翻身是否只是“模型行”、10万工程师人海战术与算力调度、TPU成本账、搜索/云/广告的财务压力，以及“散装Google”的组织能力能否支撑下一场竞争。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>核心暴论：这次只是模型行，不代表Google形成合力</strong><br />
+   发言人1明确判断：“我觉得google这一次行，其实只是因为模型行。”他认为“散装的google很强，但是哪天google不散装了会出问题”，这趟车赶上了是天时地利人和，但“下一趟车赶不上”。他区分了“模型部门可以了”和“其他业务都行了、形成合力了”。</p>
+</li>
+<li>
+<p><strong>RSI式自我递归改进被指为谣言泡沫</strong><br />
+   贤哥称，内部报告要有人签字负责，编码过程“现在是百分之百人工审核”，但其中“88%还要多次的多轮就是三轮以上的引导才能搞定”。因此“完全递归自我改进”不成立，这波不是靠RSI起飞；他重复老肖的话：“有多少人工就有多少智能。”</p>
+</li>
+<li>
+<p><strong>后训练靠10万工程师人海战术，形成断层式兵力优势</strong><br />
+   Google内部约10万名工程师/开发者每天用新模型内测，细分约9万SWE纯研发、1万产品经理/TAM/技术支持。对比OpenAI、SO pic、anthropic各约千人级研发，mini max、质朴约五六百人，贤哥称这是“十倍以上的比较”。这些人被要求把最新模型用于日常工作，“不听话你就滚蛋”。</p>
+</li>
+<li>
+<p><strong>算力调度从抢裸卡变成抢“阿公”配额，战略六个月前已定</strong><br />
+   以前研究员抢裸GPU卡、越多越好；现在不能直接抢卡，要抢“阿公”的配额，并基于“阿贡”底座和antigravity编程底座做训练。贤哥称所有事情“六个月以前定”，大佬走之前战略已OK，细节执行交给人海战术。</p>
+</li>
+<li>
+<p><strong>TPU成本账与财务压力：低成本是优势，但重资产化明显</strong><br />
+   老肖给出成本对比：SpaceX/space EX租算力约每卡每小时11块多美金，自建算力中心运营持有成本约两块多美金，TPU第三方机构算的自建持有成本约一块钱左右；azara已承诺一千多亿不可撤销算力。云业务最近一次增长100%多、约103%，但折旧被调成6到8年，AI mode收入增长未达预期，发言人1称其“直接拖累”搜索。Google被形容为从轻资产高科技公司转向“重资产公司”。</p>
+</li>
+<li>
+<p><strong>市场空档与替换逻辑：天下苦cloud久矣，敌退我进</strong><br />
+   发言人1认为Google抓住两个市场原因：一是“天下苦oppos久矣，天下苦cloud的久矣”，只要达到80%能力就有人替换；二是老黄出事、OpenAI和cloud在下一代模型前选择hold一下，Google抓住空档，“敌退我进”。贤哥称“兵法还是用的很好的”。</p>
+</li>
+<li>
+<p><strong>产品体感：先干掉cloud，但绝不干掉OpenAI</strong><br />
+   发言人1称自己“不用cloud的人，用完了甚是欣慰”，并说“再也不会去碰cloud”。御三家中他“肯定先把cloud干掉”，但“一定不会干掉的是OpenAI”，因为需要一个可靠严谨的后端工程师、code review托底。贤哥认为germ line不能替掉CloudOps，但能在工作流里拿走很好的一部分；阿共模型幻觉率只有4%，最低可达cloud十分之一的幻觉程度。</p>
+</li>
+<li>
+<p><strong>组织能力是双刃剑：人海战术很强，但“散装Google”与后继之力存疑</strong><br />
+   贤哥强调人海战术不是随便能打，能调动10万人很强；但老肖担心10万人被调去做后训练后“生产谁来做”，且deep mind/D麦的解散、大佬走了，TPU迭代缺大将。发言人1用“散装江苏很强”类比“散装google很强”，并影射“举全公司之力做的元宝今安在”，认为下一趟车要看后继之力。RSI/ISI最快也要27年年底才可能上台面，概率不高，“故事性远远的大于实践”。</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ol>
+<li>
+<p><strong>内部报告的签字责任与88%多轮引导</strong>：贤哥特别提到，内部报告“要有人签字的，那个要负责的”，其中编码100%人工审核、88%需三轮以上引导。这比公开叙事更具体地打掉了“完全递归自我改进”的说法。</p>
+</li>
+<li>
+<p><strong>10万人日活内测的人员构成</strong>：不是笼统的“工程师”，而是约9万SWE程序员，外加1万产品经理、TAM、技术支持等研发上下游人员。他们每天拿antigravity、argon等模型内部试吃，“吃完以后告诉厨师，这他妈不行，改”。</p>
+</li>
+<li>
+<p><strong>抢算力机制的改变</strong>：以前研究员抢裸GPU卡，“抢的越多越好”；现在内部改成不能直接抢卡，要抢“阿公”的配额，并且要基于“阿贡”底座和antigravity编程底座。这是组织调度层面的幕后变化。</p>
+</li>
+<li>
+<p><strong>成本账的具体数字</strong>：SpaceX/space EX租算力每卡每小时约11块多美金；自建算力中心运营持有成本约两块多美金；TPU自建持有成本约一块钱左右；azara承诺一千多亿不可撤销算力。这些数字让“TPU管够又便宜”的讨论落到账面上。</p>
+</li>
+<li>
+<p><strong>即兴比喻与情绪化表达</strong>：老肖把AI市场比作“巨大的海鲜市场”，各摊竞争但互相串货；又说Google“青春不在”“徐娘半老”“中年少妇”，要养家糊口、带孩子。贤哥把人海战术比作“大炼钢”“抗洪救灾”，发言人1称“这他妈不仅大跃进吗”，还调侃“看这个脸就不像”是劈柴的能力。这些表达是播客对话中自然流露的判断。</p>
+</li>
+</ol>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我先讲一个我的暴论，我觉得google这一次行，其实只是因为模型行。我一直有句话是散装的google，散装的google不强吗？散装的google很强，但是哪天google不散装了会出问题。你会说。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你在洗。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你你这我就影射他举全公司之力做的今安在。所以我觉得这一趟车赶上了，有天时地利人和。但是我的观点很鲜明，下一趟车赶不上，我不知道你同不同意，意思先聊一下google对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>又聊人称爬吉米又行了，他吉米又行了对吧？我觉得这个短短七周里面连发这么多个模型，什么organ，什么carbon对不对？什么利用对不对？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我靠，我跟你讲，我这个不用cloud的人，我用完了甚是欣慰。我觉得我是再也不会去碰cloud，反正这是我的观点。所以今天也是说把老肖贤哥拉过来，我们一起聊一聊，一起猜一猜，一起猜一猜，就这波google，这波到底为什么又行了？那以后到底还行不行？这个是我最关心的问题。这个老师给我们讲一下，你觉得google这一波为什么又行了？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:11]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我觉得就像打三军打仗一样，我们看着他这次怎么就给了一个反扑回来，首先得搞掉一个军中传言，就是大家说他是靠自递归的那个自我改进值。这回牛逼了，这个是肯定是泡沫骗局是吧？对，这绝对是骗局和泡沫。他们这个只是大佬出来讲一讲我现在上的这个RSI的这个跑步机了。这个话很泛的，我拿了一个很偏远的一个小小的部分搞上去了，也是上了对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是到底怎么样，他其实有另外一个内部报告，他有讲他到底有多少在编码上互相拆台。对他内部报告是要有人签字的，那个要负责的那个边讲的很清楚，就是编码过程现在是百分之百人工审核，但是有那88%，还要多次的多轮就是三轮以上的引导才能搞定。所以大家想的完全递归自我改进这个事情，你大家想想靠这个数字就知道了。你人还要那么多人的人力在上面，怎么自我改进。所以这个事情就是网传的这个东西肯定是谣言泡沫没有靠这个东西就起飞了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是我们之前说的人工智能，就是有多少人工就有多少智能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是的，有多少人工就有多少智能。现在还是这个阶段的，他这次这个翻身仗，他的兵力是有一个断层线式的领先，就是这个后训练。这有一点我们大家知道，最近半年他就有一个最重要的事情，就是他把内部差不多有10万名工程师。我靠你们有没有想过谷歌到底有有多少名工程师？这个数字是我看了以后，我觉得是假数字的一个数字。我去查了，他是说10万名工程师，然后真的有10万名工程师，他是全球员工大概有二十多万人，然后40%多是研发的。所以他差不多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是人海战术。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>怼上去的，叫做是人海战术。Eat their own dog food, 吃自己的狗粮。堆上来堆这个强化学习10万人每天的日活，日活10万人在里面专门去试这些新的模型。就是大家可能都是要出去餐厅吃吃东西，他就在自己家后厨这边天天试吃，吃完以后告诉厨师，这他妈不行，改，然后这样就这么个过程改过来的那他这十万的，我们光听他十万好像不多，但是你去比一下OpenAI.</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>跟你绝对必了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:24]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>索bic和open I他们两个加起来研发，他们两个各自的研发大概就是千人左右的水平，就是一两千人这样子的水平，就是纯研发人员。如果再比到中国，我们国内的mini max质朴，他们是大概就是五六百人的水平，是这种水平的。但这些都是数字，大概是按照招股书里面公布的那个公研发人员的数据去算的。我靠，所以你看这个是十倍的一个比较，就是它跟OpenAI跟SOV它是十倍以上的。所以这个人海战术，但是人海战术有个问，就是大家肯定问，那那以前不也是这么多人，又不是这今年招的对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:05]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，所以这也是一个很关键的事情，就是说他这一次做了很大的算力的收缩。就是说我记得他们里面的研究员出来讲很有意思，有个变化。我觉得我看印象最深的就研究员说以前我们抢这个模型的训练后，训练各种东西我们就要去抢卡。对，那这个大家都知道，对他要去抢一个裸的GPU卡，然后抢的越多越好，拿来调。现在不行，他们内部改成你不能直接抢卡，你要去抢阿公的那个配额，你要去抢的是阿公的配额，你在抢这个配额去做你后面的训练。那那这个就变化就很大了。大家不是直接裸训练那个GPU，而是得基于你这个底座，还得基于你那个阿贡这个底座之外，还得基于你antigravity这个编程的底座。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以每天就有十万多人，10万人的开发者在他这个上面天天内测，每天日活10万里面其实细分我还查了一下是这样子，他大概本身的SWE就是纯研发的我们说的程序员这个岗大概9万左右。还有一万人还是很牛逼的这一万人是产品经理，然后什么TAM各种各样的技术支持，然后就是各种跟着研发上下游干活的那些人。他们自己拿起antigravity去拿着argon和其他。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>的这些模型内部创业，内部做个scale AI。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我操压力在就相当于压力相当于压。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:23]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是这些人你不听话你就滚蛋。但这个不一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是今天你不做数据标注，不做强化学习调优，你也是死你对吧？你做了你也是死，反正对，横竖都是死。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:36]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你反正横竖都得做。所以这里面出现了一个很我看的是觉得很割裂的。是因为大家知道6月8月的时候，他那些jeff定，各种大神都transformer的这些元老，还有包括像哈萨比斯他们都工作都都转向了，对吧？就是大神级都转向了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是为啥大神转向了，这些事都能接着干？因为这些事情他们自己的不来训练的老大是有出来说，这所有的事情都是六个月以前定，差不多就已经定型了。其实就是在大佬们走之前，大家这些战略都已经OK了。细节执行的问题现在交给人海战术去干了。所以这个事情其实就是有上面定这个策略定的很很OK。然后就是把大家确实集中火力，集中所有的事情，你就是用到最新的模型，然后用到这个日常的工作里面，每天都得用，所有的人都得进来，不管你研发相不相关。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这他妈不仅大跃进吗？没错。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个东西就是大炼钢一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你也这应该叫什么？就是google的抗洪救灾，你知道吗？真正大家全上那儿去堵那什么去堵那个水管去。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以你看这个东西，我就是说还是用这种打一场战役来看的话，就是人力堆到极限，所有的人都给搞上去了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且还是最应该是说大应该是最好的工程师群体。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:51]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对吧？他这个工程师绝对这是顶尖的工程师。谷歌的工程师我们不用说了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>绝对是顶尖的工程师。你说这个当时and sofia说做cloud code，很多也都是这种顶尖的工程师去慢慢去调出来的对，几个顶尖的工程师顶个几十个几百个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:05]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>没错，是这样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那那google这一波那那我觉得离我预期有点远，没有那就没有我想象中的好。按你这么说。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>已经这么大力的就是人力大力出奇迹的话，人力大力出奇迹OK因为我们做个对比，比如说像anthropic，他们是没有那么多的资源的。对他没有人那么多的人至少然后他的方式就是通过用agent的方式死烧他的一个研究员一天的配额。据说能搞到2万多美金都可以的，最高上限可以花。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>到2万美金了。如果我是老板，我也不好意思说我是用10万工程师去做这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对所以最后是robic的一个人效就好看了，就是他们有对比的，我看到有数据去算了，SO pic的人效应该是谷歌的三倍一个人是都说少了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你要这么重要比划。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是你想想人家那个人数是你的十几倍，那这个三倍也没。因为我最后赚钱还是比你赚钱了，我就总等一下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这老板发怒了，凭什么说我落后了？来全部公司全部给我全部工程师。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>后训练对吧？对，看不得你们闲，我就学中国老板你们下半年也得给我去做后训练。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>天天给我标注，每天反馈问题马上吃吃了这个东西不行，马上改。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是这样难用，你也给我受着对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，也得改。然后再接下来就是你看讲了他的兵力跟人力还有武器都有了。那最后就是他作为粮草辎重，后面怎么怎么源源不断的搞这些东西，那底下还有GPU拖着。我这里其实正好是真的想要问贤哥的问题，就是这个TPU到底他怎么能保证这个TPU的用量又管够又便宜呢？这个后面的账是什么样子的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对你说这个管购又便宜这个事儿，其实我觉得是一个怎么说不难很难证伪的事儿，对不对？因为现在明显看到，就当你说。10万人都在用。而且确实对于熊小酥的这个用户的感觉来说，很爽啊，已经可以不用那么贵的那个cloud了，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是说你咱们看这笔账，就他现在在跟这个space EX租算力，虽然说不是很多，几十亿的这个份额。然后他租算力基本能算下来，就是基本上每个卡的使用1个小时的是大概是11块多美金这样一个情况。如果说自建算力中心，基本上一个持有成本只持有成本只是说你有这个之后，你运营1个小时的成本，你知道大概是多少钱，大概是在两块多美金。所以你可以看到，这个租还是挺贵的，但是跟咱租房一样，该租也得租，你得你没你得你得住，你不能睡睡在马路上。但如果他用TPU，就是这个确实有第三方机构算了一个数，我就找到了，就是用TPU他自建的持有成本只有一块钱左右。所以你可以看到，就是说他用一块钱左右的成本去打市场，那现在space x给出来的价格是租差不多要11块多钱。所以他如果说未来他的TPU的供应量充足，那他可以花以这个八九块钱的往外租，都是能租的出去的。而且你像azara已经承诺要给他一千多亿的这种不可撤销的算力的作用，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以这笔钱已经已经估值就已经算到他的这个股价估值里面了。即使这样，它跌的很厉害。所以这也就是为什么我说举那个例子，当然那个例子比较刻薄，就在夜场那个例子确实如此。就是说你仔细去看你就发现他青春不在。他已经不是当年靠着搜索，靠着这个google然后那个广告就能活得很滋润。而且全球也就算你捏着鼻子，你也得带上花钱。因为花钱方案管有用，对吧？也就是facebook什么的或那个能跟他matter，也能跟他稍微在广告上能竞争，但完全不是一个量级的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但现在到了AI时代了，你要想再想那么轻松挣钱没有了对吧？那现在谁最容易挣钱，还是黄仁勋，卖芯片。然后那你TPU的产能各方面又供不上来，就自己的算力都不够。你想说能到了说能够把那个高再把高利润的这个业务拿回来的情况还看不到，那你只靠一个AI搜索。现在他自己也承认，他财报里说AI mode这块能够产生的这个收入增长还没有达到预期。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没有什么没有达到预期，是直接拖累了他。搜索翻译过来就是直接拖累好吧。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是直接掉在掉链子了，拉着拉裤兜子里了。然后这块东西又不可能说有什么东西能尽快剪剪出来，就只能吹云。但云的问题不是大家也说了，就是算力也没有那么快，然后还要是搞成SpaceX租，对吧？然后space EX人家那边照书里面写的清楚楚的，开开心心的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那觉得云这个就很扯。去年我们就讲过去年人家云的复合增长，我没记错的话，至少也有30%多。没错，那今年合下来这个复合增长应该百分之三四十肯定也有了。不止，最第一个季三季度最近一次的是涨了100%多，云的业务增长，对吧？103我记得这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>东西给我觉得吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>很虚。因为为什么？这个有你讲的跟这个s robic这些东西，我觉得还有一个很重要是大家都把这个TPUGPU的折旧调成6到8年了，对吧？这个直接是这。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不是学英伟达的把。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>利润做高了？不是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这是大家真的很恶心的公开答案，大家约定俗成为了好看，对不对？对，但问题是他这个增长达不到，就是这个收入增长达不到，说他搜索放款的一部分。现金流有增长，特就现金流投入又特别大算力又不可能说那么快的就能实现出来，毕竟还要去建，对吧？而且后面还会有有很大的折旧摊销等等等等费用。所以就是说从市场财务这端来讲的话，我觉得真的就是徐娘半老。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是而且贵族重要什么？就是说之前大家对google的印象是什么？一个高科技公司引领全球不作恶，对吧？什么时候都是说代表最好的产品，然后最大善人google大善人又有钱，然后又有格调，你看现在边释放信号，那deep mind解散了，可以说整个就凋零了。所有的这个大佬都走了，然后干嘛杀鸡取暖？就是我就用这个词来说杀鸡取暖，对吧？把那个成果肯定都拿出来，然后你能上的赶快上，不要再一直藏着了，赶快给我把那个市场抢回来，份额抢回来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后从于从产品端来讲的话，你看前两天发了一个说自己要也要做这个personal agent，然后用那个做做那个就之前那个Spark是IO大会的时候就宣布了，然后现在做成task。可是问题是我我研究半天，我就我真的我下不去手。你知道就是我有什么理由我不用muse人muse免费，然后muse也能打通good gmail对吧？而且muse查了二手信息在什么facebook上。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>很快我打断你一下，你说到muse，老修刚说这人海战术人家是不能做吗？我觉得你muse也可以做，对不对？</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>News为什么不能做？还是因为阿拱这个模型没有那么容易被被复刻对，就是说这三个东西是一体的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你得有阿汞模型。其实是有了这个2、三这些积累，才有了这个4。对对对，muse没有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，muse没有阿共这么强的一个模型，二共模型还是很强的，模型的幻觉率只有4%作为水平。他们有一个很很比较权威的一个幻觉测试，它的最低的情况能达到cloud 10分之1的会幻觉程度，这还是很强的。虽然我还没有实际测那么多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是光数据上的下，我是不同意贤哥这个，我对于我是亲身的体感，我个人会觉得说如果御三家现在叫我选，我肯定先把cloud干掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，因为我是完全没完全同意。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个季度内好不好？这个季度内记住了，但是我一定不会干掉的是OpenAI。因为为什么？我就需要一个非常可靠的很严谨的后端工程师。哪怕他不讲人话，哪怕他有诸多问题，我不可能断掉他，对不对？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是你有这个东西，它它其实我觉得它这个基础上面还是有一个过度自信的原生家庭的这个基因是吧？还是过度自信的。就是你你你你让他做前端想创意出架构，你还是需要有一个像GPT这种对老黄牛去给你托底，去给你这个code review，去给你提挑刺，你还是需要这样子。所以也就是说他能够替代cloud的一部分。也就是说当然像老修的，我是不相信说在老修这里这个germ line能够替掉CloudOps，这个不可能不行。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个不可能他能，但是他能在工作流里面拿走一很好的一部分。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这确实是的。也就是说我觉得他我个人觉得他为什么又行了，是因为刚才不管是说老邱刚才讲这个人海战术，后训练等等这些东西一下把它给上来，或者他本身机膜就还不错，卡也充足，对吧？我自己从市场端看两个很重要的原因。第一个就是天下苦oppos久矣，天下苦cloud的久矣，对吧？这个事情这里是有民怨在这里的。你一旦我能达到你80%的能力的时候，我一定用你有替换掉ob s这是一定的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第二个就是我觉得他卡了一个空档，这空档什么叫老黄最近出事了？对，然后这个老黄出事了，大家可能也都按住，然后open I跟cloud也这段时间也都按着，没有太大的动静对吧？因为cloud要and sofia要上市，然后OpenAI这个六发布以后也做了一些小修小补，他也没有做太多的激进的动作。大家在模型下一代模型迭代的时候，O跟A都选择先hold一下。这个空档对，被google抓到了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是的，我觉得这个兵法还是用的很好的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是吧？真的，我觉得这个老师打仗是有道理。这个用兵，天时地利人和。对，人和。你刚才讲这个10万工程师海量人和这个还不人吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:33]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，是的，就真的开始也把握的非常好，敌退我进可能就这么搞。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以我知道我就觉得这个就给我一种感觉，就是AI市场现在就是google这个硅谷现在就像一个巨大的海鲜市场，什么意思？就是你去过海鲜市场就知道，其实所有海鲜摊都是竞争对手，但是每个海鲜摊大家之间都串货，因为什么？比如有个大客户来了，说今天我要买鱼，买鱼还要买点虾，但我这家不卖虾，我得跟那卖虾好的那家说，串串点虾过来，我再跟你结账。就是我每个人都要把别人抓住，但是同时我每个人都有自己的特点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后现在google这个位置其实就很很有意思，他自己卖云，然后自己就做TPU，自己还做模型。所以他什么都都卖，但是每个卖都卖一点，都想赚钱。同时他还管c space EX珠算力，对吧？这些东西在问题是最重要的，就是他最黄金的这个广告收入。搜索这块再往下走，就是它增速在往下走。咱不能说人家收入没有往下走，增速往下走，所以他就很尴尬，就这个东西买来继续做，而且还能赚钱。而且你看就是最最牛的一个数，他卖那个Anthony的股票，对吧？也就是说人家那个投资最早的一投资，现在涨了10%就15倍，这一块又赚一大笔钱，但这种钱又不能持续，他不能每年投一个zarb出来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以整个来讲，我觉得在资本市场上来讲，对他的定位是清晰的。它已经不是原来那个轻轻松松的步履轻盈的少女了，然后已经是有点什么？要过养家糊口，要带孩子的中年少妇了，所以说要变成重资产公司了。所以这块儿来讲的话。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>让人就没有那么没办法。现在他们也会这么讲，现在重是为了以后轻。你当年做想用轻资产赚钱的时候，你不是也投了云，对吧？你也还上大学吗？对，我记得我刚刚出社会工作的时候，我进到机房，我当时还看过第一台就是google跟dell定制的那个服务器黄色。就当时20年前google就已经开始在做很多这样的事情，那也是重资产投入，只是那个时候媒体没这么发达，大家没有把这个事情讲的。只是说AI时代的重资产更重了，重到另外一种就是难以承受的重，那个时候也就是服务器的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对吧？重到都要上天去做搞算力了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>可能以后是吧？对，但是你这么想，你刚才讲那个跟他跟enrobed有关系。我先讲一个我的暴论，我觉得google这一次行，其实只是因为模型型，不代表就是你你看刚才你讲了他的整个后训练，贤哥讲了他的这个财务情况，我就只是代表他的模型部门可以了，对吧？不代表他其他的联通了，其他都行了不代表他形成合力了，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你看他跟and robic的关系很微妙。你刚才讲TPU如果没有今天的anthropic就没有今天的TPU。你承认这个问题吧？就如果没有你这么大的需求量，没有他在前面冲就没有今天google TPU，坦白说也就没有今天germ line。我是不是可以这么理解？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个从技术上来讲，TPU是运酝酿的更早了，十年以前就开始干了。但是他确实有一个问题就是需求。其实他一直以前需求没那么强的时候，他它的供给也不强，就是它制造的量也不太大，只以至于到后面就是像SOK来要的他都没有。所以大家后面现在都是把后面的产能全部给它包圆了，这个确实是有这个情况。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那TPU的这边的隐患是说这些做TPU的大佬，比如说像jeff dean，这些人后来都走了。所以这个事情就是从我从技术上的角度来看，我首先会担心这个东西的以后的迭代其实有没有那么好啊。因为TPU相关的一些竞争对手，其实我之前看过也都被英伟达收了。所以这个事情就是说到最后还是要看的对吧？我们回到时候还是要看将才的。就是这个东西你不可能说靠以前老本接着吃下去，不能靠现在好像没有一个很大的大将或者是帅才来把TPU给迭代出一个新的像transformer搞架构一样的这种新的TPU的什么架构出来。更牛逼的既有故事。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>人家我们的gm来开始自己在迭代我们的TPU.</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:33]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是有自己的故事，所以这个故事我一开始不就错掉了。嘛嘛2S还是泡沫，这个东西必须得有人必须得有人。至少你在这几年你没有一个人带进去的话，这个RSI他自己转不起来。这个应该也是刚刚离职不久的定位，有一个就是做很深度的这部分的。然后他就是讲说再快也是27年年底，可能这个ISI真正能比较上上台面，但是这个概率也不是特别高，也是最快情况也是这样子的。就是说上台面也就是说能日日到你日常的工作流里面，能够比较好的发挥这工作的效果，也不是说他主导的所有的加速。所以这个东西我觉得故事性大远远的大于这个实践。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这点我还是同意的。所以我觉得前两天我正好看一篇文章，咱岔开一句，就是讲到的说没有，就是大家有没有想象过真正指挥大兵团作战，就是10万人以上的这种战役的这种帅才是非常难得的，而且是不可能从学院派长长出来的。他举了一个例子，他因为当时有一个我就不说哪个咱们的国家元帅的警卫员，说当年在做那个战役的时候，真正的元帅在指挥室里面四天四夜不合眼，最后是被警卫员生给架到床上去休息的。因为大脑在高速运转，然后所有的信息都是滞后的，而且都是不完整的。而且你每一个决策都是几千人，上万人的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我指挥H也是这样子的对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是这意思。我就想说当时他这篇文章的落点也是这样，就是说真正能管理好大量agent，大这个跟这种高智能的这个是生物一起来过，就是咱们不能叫生物了，就高智能的这种存在一起来存活是很难的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>很好，我觉得回到我想聊的一个事情，组织能力我们回到这个组织的人海战术。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>也不是随便就能打的，是这样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得这个没错，挺厉害的，能够调动这个人海战术挺厉害的，我觉得肯定不是劈柴的能力，我觉得这不可能。看这个脸就不像。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>看这个脸就是干活的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你开始算命了是吧？洗脸。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，但是我觉得成也萧何败也萧何。我一直有句话是散装的google，散装不是一个坏的词。人家说散装的江苏不强吗？江苏很强，对不对？太散装的google不强吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>散装的google很强，但是哪天google不散装了会出问题，你品一品，就是你想想这种去中心化的公中公司，它都有几个特点。第一个就是主营业务非常赚钱对吧？第二个允许不同的部门赛马做不同的东西，或者给你30%时间干不同的东西，相当于投资对不对？相当于投资比较宽松的氛围，领导人比较少，一言堂。你是不是想到什么腾讯对吧？但这种事，你或者你在你影射同意了。好，我就影射他。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这都不是影射了，出来了还是影射。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我告你直接射举全。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>公司之力做的元宝今安在，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>想要被爱的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>要被小薇替代了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你就想这个问题，举全公司之力做的元宝金山在对吧？然后如果你想象一下google举全公司之力做一个事情，我觉得很容易很快就没了。所以我觉得这一趟车赶上了，有天时地利人和。但是我的观点很鲜明，下一趟车赶不上。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不知道你们同不同意，那就要看下一生在哪儿了。但起码现在这个资本市场已经先给出来了，对资本市场是很贪婪的，而且很没有耐心的对吧？虽然说的很好听，但它既有这个又有那个，又是这个，又这钱也赚，那钱也赚。但资本市场已经在这个Q3财报出来之后，已经给出自己答案了。而且我觉得还有一个不能不考虑的事情，就是你刚才说的那个问题，就是他后继在哪儿？就是老靴子刚才说的那问题，他的后继之力在哪儿？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你像D麦的已经解散了，然后很多大牛都走了。然后现在来讲的话，对，刚才也说人海战术，就是这十万人咱们可以考虑一个问题。他现在做后训练，做出了阿龙上下面的三个很牛的很能打的这个东西。那这十个人本来应该干嘛？就肯定这个十个人硬进goole的时候，并不是被后勤训练招进来的，不是被后勤这事招进来。那现在你把所有人都调集起来搞这件事儿，就跟抗洪救灾似的。那生产谁来做对吧？这个洪水开下来了之后，往有英雄事迹冒出来，大家应该给。</p>]]></content:encoded>
+            <pubDate>Fri, 04 Dec 2026 10:07:39 GMT</pubDate>
+            <guid>6b128f161cf81347ed819f36</guid>
+        </item>
         <item>
             <title>只谈AI提效，离死不远！员工效率翻10倍，为什么老板赚不到钱？</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b0961078006ecbdc5fa0f10</link>
@@ -5567,162 +5751,6 @@ Claude Code源码泄露，竟然是因为一个低级的 配置失误？这他�
             <content:encoded><![CDATA[]]></content:encoded>
             <pubDate>Thu, 16 Apr 2026 04:47:56 GMT</pubDate>
             <guid>69e06842e2c8be31555998b9</guid>
-        </item>
-        <item>
-            <title>电子黑奴Gemma4：它不是智能，是苦力！｜有端侧模型就不烧Token了？</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/69de06d8b977fb2c47e96e0d</link>
-            <description>谷歌最近在 I/O 大会前简直拉胯到了垫底水平。当“美军装备”干不了“阿富汗的脏活”，本地模型到底是应急的“煤油发电机”，还是省钱的“储能电池”？本期我们彻底扒光 Gemma 4 的底裤，看看有端侧模型就不烧Token了？
-0:00 Gemma 4 的水分有多大？
-6:06 本地模型真的具备价值吗？
-8:33 这简直就是 Token 黑洞！
-11:02 用AI就得像闲哥一样做个渣男脚踩五条船
-17:02 Google创始人喝酒泡妞去了：正事儿到底做没做？
-19:33 端侧模型竟然有 1 亿次的下载？
-21:13 像 WiFi 切换一样无感的 AI 路由要来了吗？
-23:06 很多 APP 对 AI 来说其实都是反 AI 的？
-25:15 给 Agent 分配工位和账号意味着什么？
-28:01 爱马仕小龙虾：合起来真的能为我所用吗？
-【订阅 JustSayAI 早晚报】
-🌈 新朋友！订阅「JustSayAI 早晚报」· 每日两封 · 一键听报🌟 老朋友！加入会员获取 JustSayAI 早晚报+深度研报+文字专栏
-【主播小红书】📕叫我小苏就好啊
-【关注频道】▶️Youtube｜ 📺B 站｜ 📕小红书｜ 🎵抖音｜ 📻Podcast
-📱 商务合作/听友群：justsayai666</description>
-            <content:encoded><![CDATA[<div class="episode-summary">
-<h3>内容摘要</h3>
-<h3>主题概述</h3>
-<p>这期节目由三位播客主（小苏、贤哥、老修）线下面对面录制，围绕Google最新开源的Gemma 4模型展开讨论。核心议题包括：端侧模型（2B/4B/26B/31B）是否能在自动化任务中替代云端模型以节省token成本、Gemma 4实际表现与宣传的差距、Google的开源策略与商业动机，以及未来agent间交互对计算模式的改变。嘉宾分享了大量亲身使用端侧模型和云模型（如Claude computer use）的踩坑经历，用“电子黑奴”“Token黑洞”“煤油发电机”等比喻生动剖析了当前AI工具的经济性与实用性矛盾。</p>
-<h3>关键要点</h3>
-<ol>
-<li><strong>Gemma 4实测“水分大”</strong>：Google宣称26B模型接近600B模型能力，但主播实测发现“没有吹的那么强，也没有那么拉胯”，跑分标准是Google自己的，与第三方基准差异明显。</li>
-<li><strong>端侧模型最佳场景是“苦力”而非“智能”</strong>：主播原话“你指望他智能没屌用，这个事情你要指望他能去做”，核心价值在于执行浏览器自动化、UI自动化等“烧token”的脏活累活，而非智能对话。</li>
-<li><strong>Claude computer use是“Token黑洞”</strong>：主播小苏使用Claude Max会员（200美元/月），让agent收集微信公众号信息并本地加工，一天就用光1万积分（值100美元），得出结论“没大学生好用”。</li>
-<li><strong>本地模型的“储能”比喻</strong>：主播将端侧模型类比为特斯拉储能系统——利用已有硬件（手机、Mac等）的闲置算力处理后台自动化，类似“屋顶太阳能免费发电给车充电”，关键在于沉没成本已花，跑自动化不额外花钱。</li>
-<li><strong>当前硬件瓶颈</strong>：跑31B模型时，M2 Max（32G内存）电脑“可以煎鸡蛋”、风扇呼啸，无法同时录制节目，说明端侧模型仍需1-1.5年优化才能实用。</li>
-<li><strong>Google的开源“养套杀”风险</strong>：Gemma从1到4开源协议改了好几版，如今改为Apache 2.0，主播担心“等你设备都跑上了，他又收紧收费，你整个工具链都得用谷歌”。</li>
-<li><strong>Google内部策略像“蒲公英播种”</strong>：贤哥认为Gemma 4开源是Google试验性撒种子，不指望立刻成功，但万一有人做出爆款（如“小龙虾”类产品），Google可快速商业化，毕竟“手里有更好的牌”。</li>
-<li><strong>端侧模型最终会像“APP/库”一样无感</strong>：未来不会有“端侧 vs 云端”之争，而是自动路由（像WiFi与移动网络切换），端侧模型在后台做电池优化、管理进程等看不见的任务，而非取代云模型。</li>
-<li><strong>Agent需要自己的身份与权限</strong>：当前API和APP都是为人类设计（UI、密钥），效率极低；未来agent应有独立账号、权限范围，agent之间可直接授权交互，大幅减少人类等待确认的环节。</li>
-<li><strong>80%生活不需要AI</strong>：贤哥坚持认为人类体验（如画画的无用之美）不会被自动化取代，工具型任务交给AI，人类仍追求个性化体验。</li>
-</ol>
-<h3>独家细节</h3>
-<ol>
-<li><strong>“以党员的要求要求自己”</strong>：主播反复用这句话调侃Google的自我标榜——跑分只跟自己比、标准自己定、限额5天才放一次水（被骂惨才改5小时），讽刺其“党性”和“大善人”人设。</li>
-<li><strong>贤哥闹笑话：把Gemma听成Llama</strong>：贤哥坦言一开始混淆了Gemma和Llama，看完觉得“这不是挺拉的吗”，后来才知道搞错了，引发全场爆笑。</li>
-<li><strong>“清明时节雨纷纷，google欲断魂”</strong>：主播调侃每逢3-4月谷歌IO前夕，谷歌产品就特别拉胯——Antropic限额、Gemini执行任务垫底、云端代理想干脏活干不了，像“美军装备干不了阿富汗的活”。</li>
-<li><strong>手机/电脑发烫的真实体验</strong>：主播描述跑Gemma 4 31B时“M2 Max可以煎鸡蛋”“风扇呼呼响”“手机约等于暖手宝”，且“不敢多开窗口否则卡死”，这些具体感官细节凸显当前端侧模型的不可用性。</li>
-<li><strong>“电子黑奴”与“煤油发电机”的即兴比喻</strong>：“电子黑奴”指端侧模型像不用付工资的苦力；“煤油发电机”比喻本地模型在应急时有用（如庙会没电），但正常有网时不如云端。两者都带有强烈的反讽和现场即兴感。</li>
-</ol>
-</div>
-<hr/>
-<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>小马是没多长时间就已经有1亿次的下载，我觉得水分有点大，这些标准是google的标准。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，以党员的要求要求自己。对，就这个事情你指望他智能没屌用，这个事情你要指望他能去做，因为是最烧token的对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那个简直就是token黑洞。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这老修得出结论，没大学生好用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>今天我们也换了一个这个风格，对吧？我跟老师在现场。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我终于要来现场了。我对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>谁又回去？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，你知道我们最近也是比较出名了，出名了就是大家开始会提需求了，说你们这个可不可以不要跟三个人开腾讯会议一样，你们这个可不可以真的在线下来来录一下。你们明明在现场，为什么还有这个多路？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>为了证明是现场的，我举一下这个杯子，这多角度的都是针对现场，不是合成的，不是没有了，不是合成的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有人说看我们视频看着感觉就好像token在燃烧。你们几个是不是AI做的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他总觉得我们有的是AI，今天真的证明我们是有场地的，是真人的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>聊一下最近几个我觉得比较关心的事情，其实我也一知半解。但是我们刚好聚一起，我们就聊一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这最近还有一个很火，是google的那个14的开源，它的开源号称是很强的。我觉得它最重要的是把他有一个turbo的那个算法给他也用进去了。他跟小模型二十几个B差不多，已经等于600个B左右的。我们的deep seek以及像GM5等等的能力，它的编程能力是很接近的。对他才二十几个B就达到了我们是六百多个币，差不多差二十几倍到30倍的样子，他就可以做得到。这个事情当然实测并没有那么的强，但是也没有那么的拉胯。他大概是这样。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>没有他那个官方视频下面大家说别吹了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不要注意，大家都觉得是吹，但是他是确实进步了。但是他讲的时候还是很重要的时候，他确实是跟自己比的，他拿了好多的极限是跟他的GM3去比的，或者说那个gamma的第三代。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对以党员的要求要求自己。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，然后这些标准是google的标准，你也不知道你拿别的标准是什么样子，所以这些都都会有这样的情况。但是像这种这这种新的这些模型，大家都会觉得说，至少说除了跑个分，现在也会拿很多新东西。因为这次d ramma应该小苏这边也是最早也在问我说有没有试一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我说我很关心这个事情。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我当时是看了一下，是我就和和跑分的，我觉得估计水分有点大。但是后面觉得我们还是试一下，至少我跑到手机上去跑，我觉得至少那个APP我挺喜欢的，就是那个google那个是叫什么edge gallery。对，edge gallery那个APP上去以后，他给了我几个场景，虽然说又是谷歌风，就跟谷歌以前我们说上去就让你选到底是think还是不think，research还是要干嘛是一样的。上来又选又要选什么？你要chat还是要agent.</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有五六种选法，无力吐槽。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后上去的我也不知道选哪个模型，还好我们提前做过的功课知道说最重要的就是那几个什么？2B和4B然后还有是26B31B就这几个不管你怎么组合，他给了几个场景，但是那几个场景你刚上来都都觉得有点难理解，但反正放上去之后至少能跑。虽然手机有点热发烫。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我的手机一直发烫。对，因为我为什么关心这个呢？因为既然你就是假设假设你像你吹的那么牛逼的话，那实际上我的虾粮的问题就解决了。因为我的虾帮我做了一些事情，其实还是很简单的，对不对？那那如果你真的能像你那么牛逼，而且现在不是说用那个欧拉玛，也能够直接在你的小龙虾上面直接就装这个对这个解码？这个模型了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那实际一用下来，我感觉我觉得这又回到一个悖论。大家说你要云端还是本地，就当你云端好到一定程度，便宜到一定程度，没人去用本地了，对不对？就没人去用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没人去想这个事情，跟当时的云云计算一样。云计算一开始大家都会骂我，他妈怎么会去用那个云端呢？现在我们现在都都都正常都是去用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为坦白说我说句实在话，你真的以google的党性要求他自己。Gm 3 flash的速度跟它这个叫做gamma 4的速度其实差不多。我觉得我我至少我人没有感觉上说有有多大的区别。当然证明它云端很快。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对不对？</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对云端特别快，对云端很快而且更智能。那后面我就是跟我们那个技术小伙伴聊了一下，他说有一个点我觉得还是蛮奇葩。这个事情你指望他智能没屌用，这个事情你要指望他能去做自动化。因为自动化是最烧的对吧？浏览器自动化，什么UI自动化，或者跑一些这种什么脚本，这种动不动你让这个大模型去做那个code dex没两天就没没没办一下就发完了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>usage了，额度就没了。对，OK一下有。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:02]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我所以我跟你说一个我自己特别亲身的感受，你可能特别有同感，就是你说这个东西就特别像煤油发电机一样。怎么讲呢？就是说你知道当时咱们不是做零售吗？有一次我参加一个本地的庙会，然后给了我一个摊位。你但是他本地不给电，就是你需要自己带一台发电机，要不然你就只能卖不用电的东西，你懂了吧？就是我就推离小冰箱去，便携式小冰箱去，但是你这个小冰箱是接电的，小冰箱这边特别兴这种煤油发电机，然后你接上它之后，能撑个10个小时、5个小时都可以，不行，得加煤油就好。然后我就觉得这种本地模型，这个东西就是你最好有一个，你应急时用，或者说你没事的时候省点自己那个电费。但是你要说真的是根据现在又有网，不可能24小时没网，好像也不可能说这个云端的模型接不上，对吧？那种时候我觉得这个小模型就没有那么大的作用，但你要说它本身具不具备价值，我觉得绝对具备价值，非常好的价值。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>贤哥你说这个比喻，我会想到可能实际的使用会更像特斯拉的那个mega储能。屋顶上面搞一个太阳能，买pad再搞一个太阳能，然后在这边收集天天太阳给的免费的电，然后把它储存起来。储存起来以后，晚上车回来就给车充电。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就跟我们小区楼下总是有人在晒被子。我问他说你那个被子挪开一点，他说你管我太阳又不要钱。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，所以其实我会想到是我我会觉得其实本地模型对我们而言可能更像这个。因为就是我已经有沉没成本了，不管是iphone还是什么mac还是什么哪个硬件服务器。家里的睡觉的那些电脑，就我们拿来养龙虾这些东西，那我这些东西就钱都已经花了。对，那你这个在上面只要在合理范围内，不要跑到我这个机子死机现在有点难受，现在可能还要再优化一下。现在是机器发热太厉害，而且我也不敢多开窗口。我们那台。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>mac多少配置都都有点吃力，对不对？</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:00]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就我们那台你是跑多大多大参数的模型。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>跑31B的，31B我自己的那台是跑26B的，我是M2 max然后32G的内存，还有我们技术那个是64季的内存，已经很大了。对他跑可能都还是吃力，我跑的话可能非常吃力。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>风扇呼呼响。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我跑起来就是那很烫的那个电脑可以煎鸡蛋，然后而且不能开几个，像我们现在的录制是肯定开不了的，开的肯定卡掉了。对，像这些事情是属于说现在还差那么一点。但是如果真的像储能一样，像储能一样，就是天天这些东西都已经成功，成本在了，就在那闲着的。我只要给他刷个CPU，不要占现在可能90%，那那以后占个百分之五六十。平时他就在那边帮我们做那些什么自动化，对吧？每天我们有好多事情，帮我们去收集一些信息处理一些信息。这些信息量也不是很大，但是也不是很小。你在外面要做浏览器自动化还是做个什么东西，反正烧token还是很烧token的那我用这个本地模型就搞掉了，那我很爽啊，因为那就差这一点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你看我其实我大部分的这个token就是花在这些浏览器自动化上面，真的很骚，你知道吗？那就是你如果正常，我比如说我跟我的agent聊天，那能烧多少个token就还好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对吧？没错，我有个具体的比喻，具体的很具象的。因为我是那个capacity的那个max会员，那个二百美刀一个月的。他最近不是应该就是这个月推了。他的computer use就是用的除了浏览器，还能操控你电脑上的任何APP。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我靠，那个简直就是有那个token黑洞，我就让他去帮我收集几个微信公众号的信息，然后再做本地做一点加工。其实就是也不重不算很重的。然后主要是要上网去爬，要爬爬爬完了以后拿回来处理。那上网八这个事情就几天就给我把它赠送的1万积分就干光了。然后他就提示我要花钱买，我就想一万积分可能也不要多少钱。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以老修得出结论没大学生好用，结果一打开。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>1万积分要100美金。我才用了一天，然后我在想，我操这个真用不起，这个真用不起。但是这玩意儿其实很它属于是量大但是很笨的工作。那如果本地模型这个也不要说不要说说很快，你能够跑两天能跑出来，那烧一点我本地的闲置资源，这个我觉得是肯定OK的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我是觉得你们讲这个叫做心理上就是说有有总比没有好，然后底线策略对不对？但是对我跟你讲，多少人真的能够说手机断网去修图，什么问AI，你这个场景其实是很少的，对不对？你不要说什么，我这个手机里面能够装个2G的模型进去，然后我就可以什么离线修图，离线我来这个需求其实不多。那我自己在想这个用例是真的有价值的场景是说以后像解码四这种模型可能就压缩到2G3G，其实他妈的就一个photoshop的大小，就一个软件。你就这么想，就等于你电脑上手机上一装一个软件好吧，但是他不要承担全部的工作。那有可能他就是专门做自动化，就给你这个cloud打下手，对，或者给你什么gm打下手对不对？就干一些这种脏活累活，自动化的部分路由过去让他去干，对吧？我觉得这个是合理。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就比如说我们这个视频搞完了，帮你剪剪视频，那个录搞搞字幕什么的，有好多一些边角的一些事情。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，你下了剪映对，剪映下来剪视频，那你要不要下几一个这个素材包下来一两个G你肯定是要的。你就把它理解说，我觉得这个东西发展到后面，那你作为一个默认的一个素材包，我觉得这是可以用的。你不要对它的智能有啥期待，我觉得它对智能也没什么期待。其实还可以，所以良心讲还可以。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，可以了，对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那不会很差。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:46]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>现在就在这个资源之下，它可以了，而且还是多模态。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>关键是啊是的，还是多模态，那图也能理解，然后一些基础的也还响应，我觉得也是比较快的，就是资源有点吃不消现在。对，那这玩意儿我觉得就是六个月到一年半，这应该会有一个跳跃。因为它毕竟现在是开源给我们，难道说不开源的版本可能会做更好？对，就大概是这样子的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实他们内部应该还是有蛮多我们接触不到的版本，应该是做的比较好的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且我跟你讲，为什么我觉得对google特别重要？你骂google最近特别拉胯，你知道吗？就是你知道每逢3 4月对吧？每逢3 4月的清明时节雨纷纷，google还有欲断魂对吧？谷歌IO之前这谷歌真的跟狗一样，对不对？真的是，你看这个antigravity又限额，你不做大善人，你看你天天去做大善人，人家夸你，你今天突然给人家断粮。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>人家就骂你。你这个限额我听说了很夸张。原大家都是行业标准，是每5个小时放一次。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>放一次他有自己的标准。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后他有他最长好像搞成五天才放一次水。对，五天才放一次凉。后来大家把他骂惨了，他才改成5个小时.</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>行业标准一样。然后还干一些什么事情呢？你发现如果你们用过龙虾，上过那个GM兰模型，你知道他去干活有多拉胯，就是可能是垫底的水平。就是你叫他执行一些任务，基本上是我觉得他是不可用的。我觉得games在这一块是有缺陷的，有严重缺陷你知道吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以这块哪怕是伽马，是我我贤哥你听一下，我听到一个评论，你分析一下是不是他大家从商业角度讲，有人说靠这个就是个坑。你看这个伽马，原来2123前三代，他什么开源的协议都改了好几回，原来有一段有一度都差点1元了，现在突然到了伽马4，又变成阿帕奇2.0的最开放的这个方式给你开了。虽然没有我们的跟MIT牛，但是apache 2已经非常开放了。然后他说那你就不怕到伽马5的时候你用的很爽，你到处的设备都跑上去了，他又给你收紧收成一个什么三个有可能，那你不就是傻逼了，你所有东西都在上面了，整个工具链，你的那个工具链和服务器，你可能都得用谷歌。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就得像贤哥一样做个渣男，脚踩脚，踩五条船，哪怕我没有五只脚。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:14]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不是我是觉得，首先我是觉得这个东西本身就不是to c的东西，对吧？无论是说他开不开源什么协议，对于我这种技术小的小白来讲，最多就是当个话题聊一聊。甚至说当时一开始你们说的时候，我还把他跟那拉八四混了，我说什么就是他没当时还闹了个笑话，你知道吗？我看了看，不是这这不是挺拉的吗？靠，然后后来才搞搞错了，搞错了，重来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后对，然后你我至于说这个开源，我觉得是什么？首先你们看今年最最热头最热门的肯定是这个OPEAI和author py上市，对吧？或者说现在这个新模型要发，google自己又有IO大会，他要Jimmy也要奋进，然后这各种各样情况都要弄。然后现在来讲搞一个开源这个东西，其实是承接去年这一也一年时间了，开出来我是觉得他在端测这个东西的实验。有可能会种下一个种子，但这个种子他也不管了，就跟这个蒲公英或者什么一样，飘到哪儿是哪儿。你说我把你开园了，你要万一真有人用它做出好东西来了，启发了我，我在内部之后，我马上就可以把它变成一个产品级的东西，对吧？因为我肯定手里有更好的牌。但是咱们这些人就拿这个开源东西，你知道哪个天才就能做出像小龙虾这种全球火爆的东西来，我觉得这是很有可能的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>而且就是现在来讲的话，本身它在模型上就当小苏说我也觉得比较辣，所以他们在本身的小龙虾这件事上，他已经落后了。因为这就是赤裸，是马拉出来遛遛，对吧？你谁用的多，以前是靠什么open router，或者说其他的来跑分来体现，现在就看谁仇恨烧的多。所以我是觉得这就是颗种子，也不是说他故意做的，也不是说他为了应对这个现在目前情况做的，而他持续不断的投入中，然后就不断的产生新种子，它就播种呗，到处撒呗。谁知道六个月以后或者三个月以后，有人用这个2B的这么一个特别小的一个本地端的东西，做出一个超级APP来，那放颗卫星也未可知。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:09]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>跟各位汇报一下，就是我们上线的just AI的会员频道。大家可以在youtube来订阅我们的会员。如果你只是想对我们的视频表示支持的话，你可以成为我们的股东会会员。如果你希望获得更深的这种支持，你可以加入我们的公园董事会这个会员的栏目里面。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:33]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>你可以获得第一个每天两封的JCI早晚报，一个能够用听的AI语音播报。我们每天从两千多条信息里面帮你精选两封邮件，然后AI双人主播我读给你听，每天多听十分钟，少刷手机2小时。中美AI资讯零时差，我觉得这个是非常棒的一个感觉，我们一定要拥有。对对对，你还可以获得我们美每一次在做视频的深度研究报告的文档，以及获得我们三个人撰写的主播专栏的邮件推送。所以我觉得你订阅公园董事会这一档的会员，其实是对你来讲最划算的。所以请大家多多支持我们的youtube会员。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>请我们的精神股东们，精神董事们尽快行动起来加入我。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我也期待大家后面真的能用起来的话，来给我们更多的产品反馈。我们这边持续迭代，让大家都拿到自己比较满意的这个资讯。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:34]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>是的，所以请大家一定要多多关注一下我们的频道，然后不定期升级福利，请不要错过。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，多提意见，多多使用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实google这个公司，大家还是不能用一般的公司的这个角度去看它。因为它还是他是一个富豪。你就这么理解，这是富人思维，广撒网对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>多子多就是这样，对生的多？养的多然后做的多，其实它有有一些方面挺像腾讯的。比如说平时是挺松散的，就是一个项目一堆人在做好多人在做对吧？好多人在做，有做jama的，有做这什么GM奶的对吧？有做什么什么什么，韦某的等等等等都有，但也都投资，投资也非常多。但是真的就是说生死局的时候，创始人出来搞一把，这个G2.5又行了，对不对？然后现在2.5行了以后到GM3，开始创始人可能最近又去喝酒了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那我就回关了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:37]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>回关了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后又不盯了。然后大家又开始，你看GM3现在更新的东西都在雕花，对不对？都在雕花。最近给你跟什么no book LM整合了一些什么功能？对。打进来，然后明天给你什么语音模式升级一下，都在雕花，但正式都没做。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这我说正式是什么？正式是大家现在都在工作面端，你你想你想想，那个cloud code work这两个出来以后，OpenAI出了code x然后现在OpenAI也要在上市前，应该还是会放出一个超级APP。超级APP即OpenAI这个chat TGPT code x然后这个还有包括他那个浏览器于一身的一个超级APP。对，这个会出来的这个会出来的。但是你看google它现在也就是放个风，他会这么做。但实际上他是还没有这个动作，还没有这个而且可能远远落后。因为我觉得他现在有个短板，就是他到今年突然发现，我靠我去年领先的那些多模态超长上下文，现在已经被追了7788。现在至少御三家全部都已经百万超长上下文了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对不对？对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>都是已经。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:46]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>全部都在编程领域，他还都排不上号了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>现在多模态可能大家在原生多模态还有一点点差距，有一些不多对吧？迟早能赶上。但是你会发现说就美军装备干不了阿富汗的活，你知道吗？在干这种小龙虾上面，干一些这种脏活累活苦活的时候，就真的就不行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但我觉得这次放这个GM4出来，我觉得挺好的。因为他很强调的一点就是我这个agent执行的能力那确实像我们很多这种朋友，像我们技术的伙伴，他就是说这个拿来给我做自动化是最好的，对吧？不是省不省token的问题，这至少是拿来做自动化的经济性是最高的。我也不需要你那么多智能，对吧？所以我觉得说这一个短板补齐了以后，我就反而我会很期待说你google IO到时候放出来一个german I这个all in one的APP，它是不是端侧跟云端都有，但是我觉得这个可能大概率没有，但如果有，我真的敬你是条汉子，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>还有一个期待一下，期待一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还有一个就答对了。那个对germ line入入这个iphone，端测对他来讲也特别重要。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>单车对他来讲也特别重要，很夸张。其实有一个数据我不知道你有没有注意，就java四这个好像是说有1亿次的下载，就是在这才没长多长没多长时间，就已经有1亿次的下载就到端侧上到端上，但我们不知道是哪些端可但是iphone的比例应该不低。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为厦门最多的都是2.6G的那个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>手机上的运行的那个还运行的蛮流畅的。Iphone 15不要pro都可以跑。对我倒是感觉未来可能不会那么多去讲端侧跟终端了。对，就是它会更像我我会觉得它会更像i iphone 1样。Iphone不会经常说你我在用AI但是实际上到处都是AI只不过说大模型没有到那个程度。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得就是wifi跟这个移动网络的切换，你感觉不到，这里有wifi，你连wifi了，然后这里没有你就切到移动网络了，对它自动就路由掉了。反正你只要认这个产品。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>帮你做这个事情。因为实际像我记不记得我们去年在讲G的时候，他已经在塞塞到chrome浏览器里去。那以后他在浏览器里用的jm来，我们其实也感觉不出来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他现在他这个就是前沿一点的这个chrome版本，它的默认会让你下一些端侧模型的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，那你看像手机，只是说现在由于手机这个生态，还有就是机能，因为机能跑这个大模型还是太烧，我相信那个电是受不了，就是电可能电量很快就没电，这手机是受不了的，机能受不了。对，就不要说发热，这其实发热最直接的情况就是电很快会没有。像这些问题就是现在没解决，但是以后如果小的端侧模型可以解决这类的问题的那他的那个就无所谓说不说我到底有没有用大模型来。对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实端侧模型干的事情跟云端模型干的事情完全不一样。就有可能你想象不到，比如说这东西在手机上除了做一些长时间的后台自动化任务以外，还有一些什么优化电池。举个例子，就这种很你想象不到的场景，就是跟你生产力没有毛线关系的对吧？什么管理后台进程等等这些。然后包括你之前不是说在这AI没出来之前，siri就一直在做的这种，就是猜猜你要打开对什么APP这些东西其实他已经做的不错了。对，只是说现在可能可以被这些端侧再重新做的更好做。因为你你这个apple AI一下就几个G，一下那个离线包是多少个G.</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我忘了。对，肯定好多个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好大的，忘记多少。如果有有朋友知道给我们留言，忘记多少句了，想不起来。对，还是蛮大的一个量的对所以我觉得它作为一个我个人的观点就是说我个人认为端侧模型它应该最终你理解它就是一个APP，就是一个APP。他做了一些跟你看不见的任务，但是完成了他的使命就行了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我他还会在他自己适合的生态里面生长的这我相信我还是觉得他更像各种的对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我会觉得它可能会更小一点，就是比较无感。要再小一点，就是有点像我们现在跑的。如果从技术角度可能就像一个library，像一个库一样。对，就是在那边跑。那至于到底是谁，两个观测方法已经不重要了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为这里面有一个挺我觉得也讲到另外一个事情，就是有一个事情在变化，应该是这这两这刚才我们讲那么多热点里面，我觉得这个共性的就是关于大家的计算量，还有计算的方式，其实应该会有很大的变化。因为有很多的东西不会再是人直接去用，而是由agent去用。对，就这个事情我们其实前面几期也有聊过，但是现在这个时候在讲，就会觉得更是这样子的。就是你在本地现在他会那么发热，会那么多东西，甚至有好多活，他得去跟我们原来人用的APP去打交道。对，我们人用的APP是为人设计的，那个什么有UI你要点一个地方点对和有个操作流程点对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这你说google APP做的不好反人类，那你还说人类很多APP对他来讲就反。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这样就完全反了。大家觉得我们的这个非常垃圾，那个关键的东西一句话能讲清楚的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我还得点好几个地方，还找不到的一个地方。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就不同的分辨率，那个按钮的位置肯定是不一样的。然后如果靠视觉是非常痛苦的那你不靠视觉，你大家又没有API暴露给他去用API调用，那也没有，因为没有CLI是吧？这现在其实大家都想用CLI重写。这些事情就是说他现在慢，除了机能和性能的一些问题之外，还有就本身这个用法就是现在还是都是写给人的APP和网页什么的。API也是对A键也不友好，因为API都得要健全。对，还有好多东西的健全都是最最原始的什么密钥，然后很多东西都是完全严控的，他也没办法自助的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大家通过比如说贤哥你有个代理，我有个代理，我们授权给我们的代理。我们俩代理之间可以随意的去在我们授权的范围内随便的去拿到他想要的东西，这是一个理想状态，现在是完全做不到。那那都不要说我们两个人之间，就我用这个设备里面，我到底有多少东西授权给他他能自己找。其实现在是管的还是很严的，因为稍微多弄一下，可能这个设备就崩溃了。那现在至少是这么这个阶段，但是如果后面这个有大量的agent的交互的基础层做好了，就agent有最基本的他的身份，他也要有他的身份。然后他跟我们所有的员工一样，他要有他的身份。你账号密码工位，然后你的那个权限范围是在什么地方的，你能拿到什么级别的数据。这些东西都是要给他有通用的一些方式拿给他。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他的话不用依赖于我们现有的这种模式，它的效率会提升非常多。因为它也不用睡觉，对吧？它不像我们人，很多时候我们人设计的的那个有很多的特点，就是关键地方就是等下来停下来等人去确认，像这个事情是效率是很低的。就agent基本上如果是用agent的角度来讲，我记得有看过不是A建有个社区，好像叫什么猫mota什么的。有个社区，它里面的人就是说人类怎么这么多地方要停下来，等他们给我们输入。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你不知道人类有老板这个物种。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我不想我在这边不知道等了多久，他还没起来什么的之类的这种事情。对，就是这种设计其实是因为设计给人的。那那像这些东西如果后面也变了，那我们的这些可能端侧的东西是会我觉得效率和能处理的能力应该会比以前会高非常多。可能也不需要花那么多token的，因为不需要那样子去用我们那些很重的东西的。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:23]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我不同意，我觉得这个大部分东西都不会变。这是我的感受，就是这段时间我用龙虾的一个感受。我觉得OK确实是有很多重复性工作，我能想象出来的，能够交给龙虾去做，去也去不断去养它，也能够从中获得快感。但是真正如果你说我每天的生活里面有多少东西是真的是想完全交给他去做的那并不是很多。实话实说就是说有些东西是属于锦上添花的。但对于那些可能80%的我生活上的东西，还是要自己去经历的，自己去做的。所以很多APP我觉得最后会并行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:56]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>有可能就是有些工具型的，为了追求效率而效率的东西，有可能会用CR或者说就是agent to agent的方式来做。但是好多东西其实它是融合了体验的，然后这些东西可能还会更变得更繁复，就跟画画似的，就是说出现各种风格，这有些风格就变得很抽象，甚至说变得很无用。但这种无用中有人类自己可以欣赏的美，而这种美并不是为纯粹为了效率而实现的，或者为了效率而存在的。所以这点上来讲的话，我反倒觉得未来有可能会更繁荣。就是说对人类自己的定制的东西会更繁荣。然后AAI的东西，AI自己去搞就完了，只要能实现就好了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，那这期节目就到这里结束了，就是把最近的热点跟大家给串一下。如果有可能跟大家预告一下，我们也可能去直播google的AI大会，对吧？贤哥可能会到现场给我们来带来一些精彩的解说。那就是希望今天聊这么多，我也希望说，当然我希望google大善人好人一生平安，对不对？Google人对最近比较拉胯，我希望他好人一生平安。然后我也希望说这个真的像我们今天聊这么多东西，又有顶级的这个cloud的新模型，然后端侧的都能够真的就是什么爱马仕小龙虾，对吧？真的就是能够都说合起来为我所用的。希望那一天早点到来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>又能上天，又能下地，还能帮我干活，我实在太开心了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这些不要等，赶快用起来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，这期节目就到这里结束，感谢大家收听，拜拜，好好，拜拜。</p>]]></content:encoded>
-            <pubDate>Tue, 14 Apr 2026 09:23:32 GMT</pubDate>
-            <guid>69de06d8b977fb2c47e96e0d</guid>
         </item>
     </channel>
 </rss>

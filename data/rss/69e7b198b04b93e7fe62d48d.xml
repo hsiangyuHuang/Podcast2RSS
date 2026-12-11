@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+    <channel>
+        <title>OtherWise他山之玉</title>
+        <link>https://www.xiaoyuzhoufm.com/podcast/69e7b198b04b93e7fe62d48d</link>
+        <description>全球科技最前沿的普通人不普通事</description>
+        <lastBuildDate>Sat, 12 Dec 2026 05:01:57 +0800</lastBuildDate>
+        <item>
+            <title>EP05｜26岁管一亿美金：美国投资人不看重回报，老黄和川普需要算力泡沫，没法回国做VC｜IOSG投资首席Yiping</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6ae38190c96c8942ec146d0e</link>
+            <description>💰 在美国做VC是什么体验？有什么信息差？他们是怎么看中国的AI的？
+我一直对这些问题很感兴趣，但在美国做 VC 的华人少之又少。能打入主流，和模型厂里的顶级研究员和美国VC同行们建立联系的，更是凤毛麟角。
+而今天的嘉宾 Yiping 就是其中一位。
+本期节目中，他分享了：AI巨头的循环融资到底是怎么一回事？为什么说做 VC 就是做产品？知名孵化器YC 为什么在走下坡路？以及中美 AI 生态到底有什么不同？
+他非常犀利，是目前为止金句最多的一期🌟
+希望这期节目对VC、创业、出海的同学都有所帮助❤️
+🎧话不多说，enjoy the show
+【🖼️ 关于频道】
+这是一档关于年轻人、科技、全球化的播客。
+我们在世界范围内找到有趣的人，聊聊对你有用的事儿～
+目前频道在起步阶段，欢迎大家多多点赞、评论、转发，对节目会有很大帮助🙏
+【🦈 主播】
+陈惑仔Harry，Plaud AI产品经理，OtherWise他山之玉主理人
+【🏆 本期嘉宾】
+Yiping Lu，IOSG首席投资人，负责Fintech、AI赛道，前Blockchain Safety工程师
+X：ofr_house
+【📮 想找我们聊聊～】
+邮箱：haonan.chen_666@outlook.com
+微信听友群：1140428509
+即刻｜小红书：陈惑仔Harry
+【🤔 不确定会听到什么？】
+01:25 | 巨头喊停AI训练的真实算盘
+借安全口号暂停训练，在上市前腾出算力冲推理收入
+04:33 | 黄仁勋与模型厂的同床异梦
+产能排到2029年，老黄需要持续军备竞赛卖显卡
+06:13 | 硅谷AI有泡沫？
+早期不确定性让资金扎堆晚期项目，只靠便宜不够，迁移成本才是壁垒
+08:53 | 扒一扒YC的数据下滑
+扩招到一年四期后A轮晋级率下滑，流水线式包装增长指标，早期项目找PMF困难
+10:15 | AI应用遇冷，下一个爆点在哪
+视频模型质量达标价格偏低；对比Instinct与Muse，独立App vs 纯聊天框
+12:42 | 草根创业如何防大厂抄袭
+靠对工作流的理解和社区壁垒，维护显卡供应链关系，卖大厂不卖的下沉市场
+15:55 | 中美VC生态不同在哪
+国内更看政策导向与名校招牌，硅谷更看团队履历和大佬背书
+17:43 | VC就是卖给LP的产品
+金主诉求决定投资动作，美国VC本质是帮中东资本与养老基金买投资头部AI公司的门票
+21:50 | 程序员因前女友转行VC的秘籍
+从安全独角兽审计代码到看投资项目；好投资人既要看人看技术，更要会讲故事卖项目
+26:31 | 创业者为什么应该拿IOSG的钱
+帮团队找低价现货GPU，开放数千家企业客户网
+27:35 | 快问快答：财富自由后怕没朋友
+不信巴菲特、只向身边朋友取经；就算财富自由也不敢退圈，怕丢了还在圈子做事的朋友
+【📖 延伸阅读】
+* NVIDIA Partners With Apollo, ... , to Establish AI Compute Infrastructure Financing Platforms to Mobilize Over $500 Billion of Third-Party Capital
+  华尔街六大资本联手提供超五千亿美元资金池，用金融杠杆帮企业贷款买芯片建机房
+* Distilling the Knowledge in a Neural Network
+  提出知识蒸馏技术，让小模型直接模仿大模型的答题规律，用极少算力获得相近能力
+* Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters
+  证明给模型留出更多答题思考的推理算力，往往比单纯把模型体积训练得更大更划算
+【🎨 相关术语】
+* Financing Loop (循环融资)：供应商借钱或入股客户，客户再拿这笔钱回头买供应商产品的资金循环模式
+* 过桥贷款 (Bridge Loan)：企业正式拿到长期大额融资前，用来救急周转、渡过空窗期的短期过渡贷款
+* Pre-train &amp; Post-train (预训练与后训练)：先让AI通读海量资料打好知识底子，再针对特定任务纠正答题习惯的两个阶段
+* Inference (模型推理)：训练好的AI模型正式上岗干活，根据用户提问实时计算并给出回答的过程
+* PMF (Product-Market Fit，产品市场契合度)：创业公司做出的产品切中真实痛点
+* ARR (Annual Recurring Revenue，年度经常性收入)：订阅制软件公司靠包年或包月会员，每年能稳定、重复收上来的账面收入指标
+* GTM (Go-To-Market，走向市场策略)：新产品造出来后的一套行动方案，专门规划卖给谁、定什么价以及通过什么渠道把货卖出去
+* LP (Limited Partner，有限合伙人)：把钱交给风险投资基金去打理的出资金主，只拿投资分红但不直接插手日常管理
+* DeFi (Decentralized Finance，去中心化金融)：这套金融系统跳过银行和券商等中介，直接用区块链上的自动程序完成借贷和交易
+* IC (Investment Committee，投资决策委员会)：投资机构内部由核心合伙人组成的最高审核小组，负责对项目做最终投票拍板拿钱与否
+* Term Sheet (投资条款清单)：投资人和创业者在签正式合同前，先把投资金额、估值和核心权利写清楚的意向协议书</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h1>播客摘要：26岁管一亿美金——美国投资人不看重回报，老黄和川普需要算力泡沫，没法回国做VC</h1>
+<h2>主题概述</h2>
+<p>本期节目由《他山之玉》主持人Harry对话IOSG投资首席Yiping（易萍），她26岁，目前在美国负责IOSG北美投资、金融科技与AI方向研究，管理规模约1亿美元。IOSG自2017年起以加密基金起步，已完成三期基金，最新一期规模1亿美元，近两年开始布局AI基金。对话围绕AI算力泡沫的底层逻辑、美国AI产业链的真实投资状况、中美VC生态的结构性差异，以及Yiping从安全工程师到VC的职业路径展开，包含大量一线投资视角的内部判断。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>算力金融循环的脆弱性</strong>：Yiping详细拆解了当前AI算力市场的"finance loop"——英伟达注资想买GPU的企业，企业再贷款买GPU、生产token销售产品，整个循环高度依赖GPU高价与高增长。"新一代模型性能更好、成本更低，到时候我们并不需要这么多GPU，GPU价格往下跌会引发连锁清算，导致整个financing loop崩溃。这是处于巨头位置的他们并不想看到的。"</p>
+</li>
+<li>
+<p><strong>模型厂商与英伟达的利益出现背离</strong>：头部模型厂商希望上市前"停战"冲revenue，把更多GPU用于推理而非训练；而黄仁勋需要卖更多GPU，"产能都排到2029年了，不能突然大家说违约了"。Yiping判断黄仁勋"手里有显卡、有资金，更有power去主动管控或调整这个市场"。</p>
+</li>
+<li>
+<p><strong>头部与腰部AI lab的算力分配差异</strong>：Yiping给出一个具体比例——头部lab可能30% pre-train、30% post-train、40% inference，"revenue就被卡死在那40%上"；而后面几名可以"抄第一名的作业"，消耗更少GPU。这构成头部模型厂商推动"暂停训练"的另一重动机——"正好在上市之前把估值抬上去，上完市再回来继续竞争。"</p>
+</li>
+<li>
+<p><strong>对AI恐惧的分层判断</strong>："对AI了解越多的人，对AI发展并没有那么恐惧，因为他们本身是受益者。对AI最恐惧的人是担心职业被AI替代，还有一些恐惧是觉得AI会帮助坏人做生化武器。"</p>
+</li>
+<li>
+<p><strong>泡沫判断</strong>："泡沫肯定有，经济发展的必然性就是有泡沫。但泡沫不代表它会破灭，可能会继续增长。所有人担心的是泡沫破灭那瞬间他在不在亏钱。"美国AI投资当前偏向晚期确定性强的公司，"PMF、有revenue的公司大家更喜欢"，早期投资不确定性非常高。</p>
+</li>
+<li>
+<p><strong>应用层竞争壁垒的四层拆解</strong>：面对"被抄袭、被大厂碾压"的创业困惑，Yiping给出四条护城河——（1）创始人独特的vision和workflow思考，"别人照猫画虎画出来不是你一样的东西"；（2）自有社区与distribution channel；（3）supply chain管理决定成本，比如与大模型厂商签5折token订单、自租或自购GPU优化成本；（4）与大厂形成清晰界限，"大厂priority速度慢、难扩展新客群、技术选型锁定"。</p>
+</li>
+<li>
+<p><strong>中美VC生态的核心差异——政策导向 vs 市场导向</strong>：Yiping举例国内"清华出了很多机器人公司，北大没有吗？那我得找一群人把北大机器人公司做起来，不管这公司好不好"。美国VC则围绕市场信号或"有影响力的人"下注——PMF、增长、创始人履历、谁背书（"黄仁勋给他背书，你说这种人行不行"）。</p>
+</li>
+<li>
+<p><strong>"做VC就是做产品，LP是用户"</strong>：这是贯穿全期的核心框架。"LP想要什么你得满足他的需求，就像你满足用户的需求一样。"美国LP对回报率的要求其实偏低，"VC回报率可能不如矿产，他们要求的是资产多样化配置——AI总得有点投资"。中国LP诉求更多样，有财务诉求也有战略诉求（如三星投Samsung X是为了知道手机该加什么新功能、寻找收购对象）。</p>
+</li>
+<li>
+<p><strong>YC研究的结论</strong>：Yiping团队把YC公司数据全部拉出分析融资情况，发现"融到A轮的数量比例或总金额处于下降趋势"，原因可能是创业竞争激烈或YC质量下降。她评价YC"越来越明白投资人想要什么，你想要增长我做给你看，你想要什么背景的founder我给你喊过来……它是一个商业化的机构，一年一千个项目，很难幽州选优"。</p>
+</li>
+<li>
+<p><strong>视频模型是下一个promising的方向</strong>："视频模型处于比较火热的时刻，质量达标了、价格还没到。很多视频产品AR挺高，几百甚至往上，但margin低因为模型贵。跟做短剧的朋友聊，他们觉得CDS 2.0/2.5非常好，就是特别贵。质量下一步只要降价，会有比较大的break。"</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ul>
+<li>
+<p><strong>AI渗透率的三级衰减观察</strong>："在湾区感觉AI渗透率很高，出了湾区降一级，出了美国或中国再降一级。跟爸爸妈妈、上一代人聊，渗透率还是没有我想象那么高。"</p>
+</li>
+<li>
+<p><strong>Muse vs Instagram的产品体验对比</strong>：Yiping以亲身体验拆解产品设计——Instagram是纯chat base、嵌在WhatsApp里，"使用体验不错但有点贫瘠"；Muse有独立APP，"上面展示一个小人物很卡通一直在动，你就觉得lively很好"，还有专门的tab监控任务、feed板块看感兴趣的事、每个事可进入discussion。"WhatsApp是distribution channel，但纯基于message做个APP肯定有点贫瘠。"</p>
+</li>
+<li>
+<p><strong>入行VC的偶然路径</strong>：Yiping最早在安全独角兽公司做代码审计，面向金融产品防黑客盗币。赶上市场想投加密和金融相关赛道、需要技术背景的人，加上前女友做VC"educate"了他，"当时基金总要融到更多钱，需要很多人干活，那我就进去了"。</p>
+</li>
+<li>
+<p><strong>对"偶像"的实用主义态度</strong>："巴菲特你可以给他买午饭吃，别人实打实从你的角度给你想这事应该怎么办。但身边的朋友你跟他说最近这个事咋办，别人会非常设身处地帮你想。更加定制化，很AI对吧？但定制化好处就在这儿。"他明确表示没有role model，更倾向于向身边不同朋友的长处学习。</p>
+</li>
+<li>
+<p><strong>财富自由后的悖论式纠结</strong>：先说想去海边、大自然"感受时间慢慢流动"，随即自我推翻——"你不做投资、不在湾区，跟朋友交流频率自然下来，万一丢了朋友怎么办？会有很多舍弃不下的东西。"</p>
+</li>
+<li>
+<p><strong>招full-time的核心标准</strong>："一定要会跟人打交道"；对intern则要求"看得懂手上项目、对市场方向有判断，判断可以对也可以错，但要有自己的思考"。他强调investor的核心能力是"听得懂人话"——"同样标的，有些人说得听着不激动，有些人说得感觉这玩意有戏，区别很大。剥去他们的framework和新概念之后，剩下的到底是什么。"</p>
+</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他们需要维持这样的高增长和finance loop。新一代模型它性能会更加好，它的成本会更加低。到时候我们并不需要这么多的GPU，以后GPU价格往下跌会引发一些连锁的清算，会导致整个finances loop的一个崩溃。这是我觉得处于巨头的位置，他们并不想看到的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实以前我想过说，在美国做VC挺好，说不定哪天想回国我跳国内的基金。后来我发现不对，这个生态不一样，大家做事方式好像也不太一样。我觉得更加是政策导向，说清华出了很多机器人公司，我北大的没有吗？那我得找一群人一起把北大集权公司做起来，不管这集权公司好不好，我们得做起来。说白了做VC你也是在做产品，只不过你这个产品是卖给LP的。LP想要什么？你得满足他的需求，就像你满足用户的需求一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>欢迎大家收听，otherwise他山之域，我是主持人Harry。他山之玉是一档聚焦于科技年轻人全球化的博客。我们在世界范围内找到有趣的人，聊聊对你有用的事儿。今天我们请到的嘉宾是一平一平，可以先简单介绍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Hello大家好，我叫易萍。然后我主要是在IOSG这边做投资。我们IOS的话是从2017年开始做，我们一开始做的是一个分泰基金，我们大概做十年左右。我们做了一共三期基金，最新一期的话是100。在最近我们也是开始做我们的AI基金。在过去的两年里，主要是在帮助我们基金在北美的一些投资，pinta CAI然后一些research，主要是我负责的方向。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我觉得我们可以先从最近的这个热点话题开始聊起，毕竟像那个anthropic diario，像OpenAI，像这个XI的马斯克，他们都说AI再发展会有一些影响到大家的安全，所以他们想放慢这个模型的一个进展。但是在国内其实有不一样的声音。有些人认为说这种说法其实是为了让政府更多介入来阻止开源模型，特别是中国的开源模型最近势头很好，在阻止这些开源模型的进展，我觉得因为你是两边的视角都有，就想问问你是怎么看这件事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实这个主要是分你对AI了解多少。对AI了解越多的人，他们其实对于AI的发展并没有那么恐惧。因为他们本身是一个受益者，他们知道怎么去用AI工具。那后面的人他们可能会感到不自然，会感到恐惧。其实我感觉对AI最恐惧的人是担心他们的职业被AI替代。还有一些大家的恐惧可能是来源于觉得AI会帮助一些坏人做一些生化武器。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一块我觉得也是GPU短缺。从算力角度来看，这个的话有两个方面。一个是说我们有这样的finance loop。比如说英伟达注资给这些想买GPU的企业，然后想买GPU企业就拿这批注资，然后再拿一些贷款去买GPU。买完GPU以后，他可能去生产token，将用户去销售一些产品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这里面就是非常依赖于高增长和以及GPU高昂的定价。因为只有GPU价格是定价是高的，大家才愿意给他借钱。所以大家要去非常精心的去维持这个市场的平衡。不管是NVIDIA他们之前做了一个很大的一个过桥贷款，500币或者差不多类似规模一个过桥贷款。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>又或者是说大家依在于产品的一个高增长，他们需要维持这样的高增长和bloop。新一代的模型它的性能会更加好，它的成本会更加低。到时候我们并不需要这么多的GPU，以后GPU价格往下跌会引发一些连锁的清算，会导致整个financing loop的一个崩溃。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是我觉得处于巨头的位置，他们并不想看到的最后一个思路。我觉得更多可能是跟现在大家想要上市有关。上市最重要的是什么？你要是要充revenue，那怎么充revenue？就你得做产品，你得卖更多订阅。那怎么卖更多订阅？你的GPU至少得给力，你得有更多的GPU去生产token。你能生产多少token？乘上你这些token的定价，差不多就是你公司的收入。那现在大家发生什么时候，大家是在努力去争第一的位置。这第一的位置非常难争，因为第一的位置代表你需要有一些做模型的架构的思路，想要去做什么data升级什么data，你的模型想要训练出什么能力，这里面是花很多research effort，同时你需要做非常多的experiment，那你就需要非常多的显卡。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>后面几名其实要好很多，因为后面几名他们可以去抄第一名的作业，不管是真的还是其他方式，消耗是其他人的GPU。所以在一些头部lab，他们可能30%的pre train 30%的post train 40%的那他的revenue就被卡死在那40%上，他只能用这么多卡去赚钱。他说都要上市了，我们要充revenue，能不能稍微大家停战一下，我们花更多的精力在influence上面，去赚更多的钱。正好在上市之前把估值抬上去。那等等上完市我们再回来继续竞争或者怎么样。毕竟现在瓶颈在于GPU，你的GPU放在哪里？对于你公司的增长，或者说对于你公司未来的训练都会有挺大的影响。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就要么是维持这个反弹性路，要不然是为了它不管是space还刚刚上市，还是OpenAI anthropic今年可能要上市，这个都希望自己的财报好看一点。因为我前几天看到另外一个相关的新闻，是关于黄仁勋参加某一个活动接到特朗普的电话。特朗普是非常不希望说这些公司说AI是有害，是要停止训练，而是说希望他们更加训练，而且说如果我们不训练，就是会落后于china。黄仁勋是点头称是，对总统大人说非常对，我们一定要增加训练，我们不能让这个模型停滞。所以他跟模型厂的说法至少是出现了背离。所以我感觉他们的利益应该也是背离。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这里面肯定我的感觉不管是从国家利益的角度，还是从公司利益的角度，大家越来越多出现了一个分歧，感觉好像不能把所有人绑在战车上是吧？大家会有对自己的方向，自己想做不同的事情。从美国的角度一定是AI是他们GDP的增长力，你需要继续发展。我觉得黄仁新的角度可能更多是他需要卖更多的GPU。毕竟它的产能都排到2029年了，就不能突然大家说违约了，说我不要GPU了，那他也会很难受。然后我觉得他其实手里是有显卡，手里是有资金，他是可以非常主动的去管控或者说调整这样的市场。感觉他其实更有power去做这样的事情。而不是线下的模型厂商。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>如果模型厂商专注在做产品上，只需要更多的是推理的GPU，可能就只需要它40%的部分。对但如果他们要做research的，需要60%，需要更多显卡，所以就更利于黄仁勋。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且我觉得你训练越大的模型，你需要越多的GPU，你训练越大模型需要越新的GPU。因为你的整个赛会越来越大。如果大家都不发展，这GPU卖给谁？我觉得其。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个问题引到一个大家老生常谈的话题。不管是这个finance slop还是这AI整个产业链，大家经常说有没有泡沫。你在参与投资了很多美国公司，你看到这些美国的AI创业公司，他们现在是在不管是做的事情也好，还是整个美国的AI的产业链也好，到底有泡沫吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得泡沫肯定是有的，经济发展的必然性就是有泡沫。但泡沫不代表它会破灭，它可能会继续进行一个增长。我觉得所有人担心的是泡沫破灭那瞬间他在不在亏钱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大家现在美国在做的，其实有一部分人，他们做的可能是符合他们的理想。他们说我们也有个远大的目标，想做一件什么事情。还有部分人他们会偏向于市场的需求，市场想要什么我要做什么。就比如说最近我们可能聊了很多influence optimization的公司，就出于说competition靠特别高，我们希把它降下来。但目前来说，我觉得早期投资不确定性会非常高。因为大家真的不知道AI是怎么变化的，所以大家会偏向于晚期的一些公司，这些公司确定性会比较强一些。像什么hix feel的这种公司，PMF然后有revenue，大家会更喜欢这样的公司。明白。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我感觉你刚刚说的偏可能创业偏早期公司分为两种，总是还是在假如说我们把它分为什么模型层、应用层这些，它可能大部分还是偏于中间的推理层。对OK像这种它的PMF会比应用更强吗？我觉得可以这么想。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是应用层你最简单的事情就是你可以把一个东西做到多快好省。多快好省本身是一个非常好的事情，但你不一定能从你的竞争对手那边把客户抢回来。比如说竞争对手说，我们这个价格也不错，我们有sales，我们给你提供24乘7的服务，我们保证稳定性特别好，我们可以给你提供一些附加服务。比如说我给你不光做influence，我还可以给你做agent，我还可以给你做storage，我可以做各种这样的附加符，我会想办法把你留在我这儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一种会比较危险的是，他们会造一些新的infrastructure。就比如说原来我们可能需要三四个不同的infrastructure出来的事情，它会浓缩成一个大家熟练的例子。就有可能说versus他们做的事情。在versus出来之前，大家是怎么部署网站的那versus l作为一个新的infrastructure，它一键就可以帮你去托管网站。又或者我觉得是agency，现在你可以为它做一些in infrastructure。比如说就你看一下YC就会有很多那种agent infrastructure什么else&#x27;s agents data base就各种各样的。但这里面多少真正是有PIY会流行，有多少只是一个中间产物。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Migration effect是一个很重要的事情，在不同行业他家migration effect都是不一样的。在今在fta可能是大概要100倍，价格便宜。在在科技可能不需要100倍，但你可能需要讲究develop experience，你可能需要一些新的抽象，这些都是有可能的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们听众朋友大家比较了解的是，YC是美国这边一个非常知名的创业的孵化器。之前我看一屏的发了一个关于YC的一个研究，能不能讲讲你是你这个研究的结论，怎么做这个研究的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得当时那个研究其实主要是想从数据的角度出发，我们就把那些公司全部拉下，看他们融资的情况怎么样。当然因为YC这几年变化很多，从比如说一年一个batch变到一年四个batch，所以有些公司他们可能融A轮就没有到融A轮的时候。但总体来说，大家融到A轮的数量比例或者说总的金额，我觉得还是在一个下降的一个趋势。可能是因为创业环境竞争比较激烈，也有可能只是比如说YC的质量下降了。这几年我感觉XRV的他是越来越明白投资人想要什么，你想要增长的心，我做给你看，你想要什么样的背景。Founder没事，我给你喊过来，最后你只要你买单我都开心。是一个我觉得大家并不一定真的是或者说PMF真的很难找，在短时间内找不到PMF，但它会迫使你去走向下，它是一个商业化的一个机构，它需要去挣更多的钱，而且上了规模。你这一年一千个饭，你总得需要有些思路，有些纲领，你也很难去那种幽州选优那种感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为我自己是产品经理。听众朋友大家可能知道，我可能对于这个influence测没有那么了。可能看AI应用比较多。我观测到AI应用就是经历了几个共识阶段。可能大家刚开始认为是需要一个行业垂直的模型加行业垂直的产品。大家认为说可能需要有行业垂直的agent然后最后发现说可能通用agent能解决很多事儿。最后发现说其实大厂做的这个模型的产品就能解决很多事儿。所以现在可能应用反而是处于一个遇冷的状态。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>最近出来几个这种通用的个人助手产品，在国内也是反响很大。但是如果大家还记得小龙虾的，小龙虾其实只是短短六个月之前的事情。所以就确实不知道应用层还有什么新的可能，会有什么样的机会和公司。所以就想问一平对于这个应用侧有没有什么观测？比如说你最近用过哪些AI产品还不错，或者觉得下一个可能的AI产品的方向是什么样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得现在视频模型可能在一个比较火热的一个时刻，或者说质量达标了，价格还没到。你可以看到很多做视频的产品，他们AR其实都挺高的。就比如说几百或者甚至往上一个AR，现在他们的margin可能会比较低，因为视频模型比较贵。然后跟一些做短期的朋友，他们都觉得CDS2.02.5非常好，就是特别贵。所以我觉得这就是一个signal，可能质量下一步我们只要降价，降价以后它会有个比较大的一个break。我觉得这个是比较promising的。我觉得垂类的我觉得大家是会继续发展的，我觉得整个渗透率还是没有我想象那么高。感觉跟爸爸妈妈聊，跟上一代人，就除了我觉得弯曲或者说弯曲，你感觉大家AI的渗透率很高，除了弯曲AI渗透率会降一级，除了美国或者说除了中国，AI渗透率会再降一级。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实我印象比较深的点还是instinct和muse两个的区别。Instinct大家都很喜欢，他们是一个纯chat base的，你可以在MSH或者在whats up里面给他发消息，他会给你回复，使用体验不错。后来就用了muse就感觉还是有个APP好。你有了APP，你上面可以展示一个人，那个小人物很卡通，然后一直在动啊动，你就觉得lively很好啊。你也可以在里面做更复杂的功能。比如说你有一个tab专门去看你所有的go，你monitor那些东西，它专门有一个板块是一个feed。你可以看到最近发生一些你感兴趣的事情，每个事情还可以进入一个discussion，产品会更加符合用户的习惯。Whats up我觉得是一个distribution channel，但你纯基于whats up和message做个APP肯定是有点贫瘠的。或者说后面人可以在你之上去迭代做得更好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个其实带来我从创业者视角的两个疑惑。第一个是你看现在有很多种wifi coding工具，其实也有很多便宜的闭源模型也好，或者开源模型也好。我怎么能确保我做的一个产品不会被某一个技术天才很快的抄袭，很快的我比我更快的增长，这是第一个问题。第二个问题就是说，如果不是技术天才是大厂拿钱砸我，我该咋办？或者这种就是大厂家模型厂，它模型上也有优势，然后可能数据上也有优势，然后钱上也有优势。我到底该怎么去选创业的方向？我觉得普通人来讲，可能就是说怎么去判断说这个创业方向的创业公司能不能加入。所以我觉得本质上是一回事。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就可以解答一下。对我觉得第一个问题，比如说为什么你别人会抄你的想法，你的优势在哪儿？我觉得当你有自己这样一个idea之后，其实你可能想法或者vision和别人是不一样的。就别人照猫画虎，说白了画出来不是你一样的东西。就是你用一些APP，其实有些APP你是可以明确感受到founder他们想要卖给你一个work flow。明确的发现了一个问题。他会跟你说原来的大家比如说ABC这样去pro出问题，那他觉得更好的approach方式是这个样子。你可以明显看到他对一些问题是有思考，他有自己的解决方案，他希望告诉用户。这种思路我觉得也是很难抄袭的，因为APP是不断迭代的，在未来你可能更知道说应该做什么样的产品，就下一步ABC走完以后怎么样去更加精简，或者怎么样去解决相似的问题，这思路是很难抄的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你有自己的社区，这些社区这些人都非常相信你，大家产品都一样的时候，他们自然会选择你。所以你要有自己的受众，你要有自己的distribution channel也好，你有自己GTM也好，总之你要把这些方案都搞定。Supply chain的管理会决定你的成本。比如说当所有人都在买token的时候，从open rotor买token的时候，你跟大模型厂商签的订单，他愿意给你5折的价格。那你的产品是不是可以卖的比别人便宜？在同样的quality的情况下，同样产品设计情况下，就是可以比别人便宜。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>价格战你打的，那同样大家都和大厂签了单的情况下，你自己租GPU去跑对吧？那同样大家租GPU的情况下，你买了GPU去跑，你可以去优化供应链，让你的产品的价格我觉得会更低。这个我觉得一定情况下是有吸引力的那对于个人创业者来说，你要明白大厂一些不具备的一些事情。比如说大厂他们priority速度上会比较慢。大厂有一些原有的客群，他很难去扩展新的客群。因为它的产品价值在哪儿？比如说一个大厂，他说我要做个产品，就比如说有一天LV说我要做个agent我跟你说我也做过agent，你LV也做个agent我怎么竞争？你说LV不卖给穷人，我卖给穷人，这不就很清楚。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你就跟大厂期有一条清晰的界限，他有时候也要明白大厂的技术选行。有时候大厂可能走的是，比如说高质量agents，比如说它主打说我这个agent质量输出质量很高，或者生成图片质量很高。它所有的train排版，所有东西都是为这些优化的那他很难去改变思路，改变战略决策，去做一个说我要做一个很便宜的一个agent，或者说我要做一个输出乱七八糟天马行空，但是我速度很快，并发很强的这样一个agent。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>刚刚我们你看我们从这个创业公司的角度聊一聊一级市场一个创业公司的部分。另外一个部分其实就是VC的部分，我觉得你是一个很稀有的背景。你虽然华人是中国人，但是是在美国做VC第一个问题就是你看到的中国的VC同行跟美国的VC同行他们有什么区别？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>讲道理其实以前我想过说，在美国做VC挺好，说不定哪天想回国我跳国内的基金。后来我发现不对，这个生态不一样，大家做事方式好像也不太一样。我觉得更加是政策导向。说清华出了很多机器人公司，我北大的没有吗？那我得找一群人一起把北大机器人公司做起来，不管这集权公司好不好，我们得做起来，他们会围绕不同，当然这是一个例子，但可能有不同的城市，不同的省份有这样的一些机会。基金追求东西也不一样，有的可能是追求更新的东西，有的可能是追求回报率。这些都会导致你max my不一样的东西投资风格是不一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后我觉得基金其实大家做决策其实都不太透明。大家互相其实并不能很好的理解对方为什么投一个项目。因为每个项目总是有不同的好事和坏事。最后怎么觉得通常是一个比较难的一个过程。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>美国做VC一般大家是围绕市场，或者说大家围绕那些比较有影响力的人。你德国项目主要就是看他们能不能把事儿做成。这事儿能不能做成呢？有可能是来源于市场给你的信心，发现这是个PMF，他们rather增长很快。要么就是对于人的信心，说这些人非常牛逼，可以把事儿做成。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对于人的信心又可以分为不同几个方向。比如说他们的过去的履历非常漂亮，比如说这训练的负责人，或者说真的去做过一些很厉害的事情。还有一块就在于谁给他背书，黄仁勋给他背书，你说这种人行不行？这小伙子你很行，你很懂我觉得美国VC的一些玩法，就围绕这些去做一些下注，做一些判断。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白，刚刚你提到一点，我其实有一点比较疑惑，是说你说国内的VC有的是追求回报，有的是不追求回报，追求别的。但是这是为什么？就是他的天生的使命不就是追求回报。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这其实是看LP有的LP真的是想要回报率，那就会迫使你的机构去做回报率。有些LP说我只是想保证我能access到最新的一些东西，我要明白市场的动向是什么，我要保证新的赛道火起来的时候我能赚到钱。这个里面会有一些不一样。就比如说你应该投那些风头正盛的项目，还是去寻找一些下一个风口，这个就是不一样的选择。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以这个其实很多时候是来自于LP的要求。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这跟LP要求挺有关系的。说白了做VC你也是在做产品，只不过你这个产品是卖给lp的。Lp想要什么你得满足他的需求，就像你满足用户的需求一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后就是说美国的lp可能大家要求的还是偏回报率或者市场的反馈多一点，但中国lp就要求可能比较多样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得美国其实要求回报率会少一点。其实都明白，就是VC回报率可能并没有不如一些什么矿产或者其他一些其他东西那么高。在大部分年份他们明白这件事情，那他们要求的是什么？我觉得他们要求是他们想要满足是资产的多样化配置。他说AI咱们总得有点投资，那AI能投啥呢？你说我想投OpenAI party，有这些风头正盛的AI功摄像头这些怎么办？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>找BC它是一个资产类别。VC的使命大部分说是帮必须获取更新的一个资产。因为没有其他人可以做这个资产的毕业口。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你看像我作为一个，我不是做VC但我也算一个创投这个行业的一个人。我理解到的中国VC是钱的来源主要是两两方面，一方面是一些政府的钱，另外一方面可能是一些美元的钱。比如说在美国的华人或者美国的一些机构他想投，比如说中国的一些公司，他会把这个钱给到了美元VC那还有别的来源吗？然后美国的这个LP它钱的来源一般是什么样的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>美元基金国内可能就是一些机构型的基金，像什么红杉、经纬，他们会做一些母基金的事情。我还有一些家庭办公室，还有一些上市公司，他们有一些VC的需求。那他们的需求可能是有的是财务，但我觉得有的是战略需求。他需要知道市面上发生了什么，他们下一个业务方向怎么走。就比如说samsung x对于samsung意义就在于你得得知道这下业务怎么走，我手机应该加什么新功能，我硬件有什么好功能应该做，或者说我一些潜在的收购对象，这些是对他们的意义。可能还有一些高净值个人，我觉得大概是这个样子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>美国基金LP我觉得也挺多种多样的，因为美国还是一个金融比较强的一个地方。其他很多国家，比如说中东的LP或者说新加坡大家都会买单。美国的一些去是美国基金一些产品，还有一些校友捐赠基金，还有一些养老基金，其实都是一些比较大的一些来源。但其实诉求或者说大家募资的环境，我觉得都是不一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那会不会说有的VC它可能专门就是服务某几个类型的LP有不同的这种投资偏好或者风险偏好的LP这会有。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为不同人他们寻找的产品都是不一样的。比如说能投早期基金人和能投晚期基金人可能并不是一批人。这些是都是用户。你深挖用户的需求，要知道他们喜欢什么，给他们一些什么样的投资机会。策略上真的有非常多的变化，最近帮我们AI进行去做策略，我觉得里面真的门道还挺多的。比如说你的部署节奏，很多的AI.</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>基金的策略，我投资的策略，就是虽然我还没看到的这些创业公司，或者说跟这些创业公司关系不大，但我先定一个我的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>投资的方式。对，就像你做产品的时候，你得做一个demo，总有一个你想做的东西告诉你的用户，对吧？你要我要帮你解决什么样的问题。比如说你要决定你要投AI也是个很大的赛道。你要投哪些方向？你哪些公司是符合你的标准的，哪些公司是不符合你的标准的，你从哪里去找这样的一些deal，这样的一些项目。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我感觉我现在能更深刻理解你说的那句话，就是VC它也是一个产品，只不过你的用户是给你出钱的。Lp对，OK围绕着LP大，LP想要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>什么就给他什么。因为做产品最重要的是什么？听用户的。是的，但只是有时候用户不知道他们要什么。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>OK我觉得其实思维可以引申到另外一个领域，说VC是产品，LP是客户。那也可以递归一层的，可以说VCD的投资人是产品，这些投资人的领导是客户。你觉得你身为VCD的投资人，你跟其他VC投资人你的不一样的feature是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>投资理念肯定都有区别。但我觉得对于投资最重要还是你相信价值是从哪里来的。有些人在相信价值是大VC名气带出来的，有些人相信价值是从市场里走出来，从revenue走出来。因为我相信价值可能是从团队的能力上，人才上面出现，这些大概会有一些区别。你怎么去跟founder打交道，你怎么去帮助founder成长，你从哪里source一些项目，你怎么做判断？你判断什么行业有机会投，你去哪里找找项目，我觉得这些都是有比较大的一个区别。最重要的是怎么帮项目做增长。你要给他对接客户，比如说一些我们认识一些大客户，给他们帮助他们度过寻找PMF那个阶段，我觉得这是最重要的投资方向。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>区别我觉得现在我遇到了很多人，他们喜欢狙神之南，他们喜欢data center energy。我个人觉得更重要的其实还是怎么去解决computation的limitation。怎么去让agent迭代更快，并且把agent带入更多人的一些生活。我觉得。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我记得你还是做过一年four time的招聘engineer。对，能不能讲讲你是怎么样入行的，怎样从做收费韧劲做VC一开始其实。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>主要是在一个安全的一个独角兽公司，给他们去做一些代码审计，主要面向的是一些金融产品。他们希望不要被被黑客盗取钱，所以他们需要他们会花钱请人去做代码检查，代码review，尤其是在安全方面。然后那之后的话，我觉得也是赶上那个时间点，大家想投一些跟迪拜相关一些赛道，跟金融相关一些赛道，他们想要招一个有技术背景的人。七我对BC当时也不了解，但后来碰到我前女友，前女友当时做BC就educate说做BC是什么东西？看着不错，当时正好就有这样的机会扩招。当时投资就是基金，总要拼到融到更多钱，他们需要很多人干活。那我就进去了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你还记不记得当时的一个面试的过程，或者面试的问题大概是什么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当时因为一般来说技术背景人进去，他一般都会希望你承担更多技术review的工作，或者说research的工作。他们问的比如说你对最近有些的趋势怎么看？你对于这些项目怎么看？你个人技术背景是怎么样的，你需要给出一些比较足够的例子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得主要是问这些，但后来你承担更多的投资的决策之后，大家问你是你为什么投这个项目？有时候项目觉得很好，但是没有投的，你的未来的投资思路是什么样子？你的项目资源去哪里呢？会问这样的问题。明白。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>假设说你现在有一个机会去招一个full type，你觉得你还希望他有哪些品质，或者希望他做出过有什么样的成绩？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对于in turn和对于four time大家要求是不一样的。这一个作为four time的话一定要会跟人打交道。我对于一个in turn的话，更多的是希望你要明白你在做什么东西，你手上项目你至少得看得懂。对于市场上发生一些方向，你要明白这是最基础的要求。你需要有自己的判断，你可以你的判断可以对也可以错，这无所谓。但重要是你要有自己的思考，自己判断。比如说你觉得现在什么巨神智能它不行，你得说出他为什么不行。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>有自己的之后，你还要有自己的投资判断。当一个项目出现在IC会议上的时候，你要比较有信心的说出这个好项目我们应该投。为什么应该投？这一部分是来源于你的经验，另一部分是来源于你的分析能力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不过我的一个疑问是说，对于一个没有做过VC的人，他可能对这个东西没有一个直观的概念。所以他的这种能力能不能更抽象到人的一些本质上的能力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以你至少会得sale.</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>得会sale对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你得想办法把这项目说的比较漂亮，在一定客观的程度上说的比较漂亮，说大家比较动心。就同样的东西有些人说的就是听着不激动，有些人就说的感觉这玩意有戏。其实是同样的标的，这个上面会有很大的区别。但有时候你作为investor，你就应该听得懂人话，他讲啥你得看一下这里面到底是什么含义，价值最后是从哪里来。有些东西剥去他们一些自己的一些思路framework，或者说一些比较新的概念之后，剩下的到底是什么就得再去考虑。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以我感觉是一个信息的input跟output。就是input你得能读懂，然后完全理解。然后output是能把它以一个很好的形式来呈现给别人。下一个问题就是说，假设我有一个我是一个创业者，我有很多的投资的term ship可以选择，为什么他应该选择你和选择IOS？</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一般跟我们合作的原因都是啊我们有一些GPU的resource。我们看到是刚刚讲supply chain的故事，你能拿到低价GPU就代表你真的可以比你的同行们价格更低，然后你可以比他们起步更早。为什么起步更早呢？如果你买GPU可能六个月或者以上到位，那那那那慢的去的对吧？那如果你要训练个模型师，我马上就要GPU你怎么办？你只能靠着给你找了，那我们就辛辛苦苦给你去看哪有GPU对吧？然后再说这GPU有没有价格好一点的对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>拉下脸帮你去找这个很重要。我们怎么去帮他们，不管是增长也好，还是去帮他们寻找客户也好，这是我们可能比较擅长的东西。像我们过去十年可能积累了几千家公司。有些公司里面有多少是有潜在可以成为你的客户的。我们有些是可以给你非常好的一些应酬，有些我们可以帮你问一问他们对这个东西感不感兴趣，这些都是我们可以做的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，下面进入我们的快问快答环节。好，第一个问题，我最近有听到什么想安利给别人的歌手？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最近王力宏要开演唱会，我觉得王力宏不错。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二个问题是最喜欢的APP产品是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最喜欢APP产品muse。我觉得最近muse其实用的挺开心的OK好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>下一个问题是有没有什么肉model？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得没有。我觉得像我一般都是从跟身边人比较，跟身边人去学习。比如说偏美国的公众人物，他们可能嘴上说和实际做的事情不一样，对吧？那我更喜欢是实在大家朋友之间听得到的，你真正知道他们痛苦挣扎的地方，吹到off是怎么做的。所以更多是这样一个不同的朋友，他们有不同擅长的东西，你有什么东西不清楚你去问他们。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是就是从识别身边人的每个人的这种长处。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后从他们的长处上学习。对，因为主要还是因为做鼻子你会认识很多人，有些牛逼人，他们起点也跟你不一样，路子不能复制，对吧？这个会有很大的区别。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我就要再补充一点，就是说这些偶像巴菲特你可以给大家买午饭吃，对吧？那买午饭别人就实打实，说不定从你的角度给你想这事应该怎么办。但你身边的朋友就是你跟他说最近我这个事儿这事儿咋办？然后我想你说你帮我看一看，那别人就会非常设身处地的帮你想说这事儿应该怎么办。更加定制化，很AI对吧？但这就是定制化，我觉得定制化好处就在这儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>需要请你的朋友吃饭了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那肯定这该吃饭该怎么样，这肯定是要的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>OKOK，行好，然后下一个问题是如果财富自由了想做什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>以前可能下意识会说我想做投资，支持大家去追寻一样的梦想。我想不对，我就在做这事儿，这不是还是在上班吗？后来我想想，其实可能想比如说去海边，去一些大自然的一些地方，可以静下心来感受时间慢慢流动，我觉得这样挺好的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是又想这个也不对，这个不对的地方在于大家还是需要很多的朋友。但你跟很多朋友的交流是建立在一些共识的一些content上面对吧？你比如说我们认识多少，是因为因为有AI有这样的一个弯曲，这样的一个机缘巧合在那。比如说我不做投资，我不再弯曲，我不去做，大家交流频率自然而然就下来了，加大家交流自然变少了。比如说你在这个朋友那那万一丢了朋友怎么办？对吧？就会有很多舍弃不下的东西感觉OK。好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们的这次访谈最后一个问题是，好，你最近有什么需要帮忙的地方，我们听众可能怎么样可以帮到你。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得其实做投资就核心是两件事儿。一个是我们需要找到更好的一些创业者。就像我刚刚说的，我们主要是focus在怎么解决计算需求，怎么去让A阵迭代的更快，怎么增加A的渗透率，这是第一块。然后第二块的话肯定是我们需要有更多的LP我们这些LP不单是作为我们VC的LP我们的一些portfolio，他们也有一些融资或者说一些另类财务计划的需求。大家对这个感兴趣我觉得也是可以来看看好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>行，感谢依萍的分享和介绍。这就是今天的播客，谢谢大家收听。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，谢谢。</p>]]></content:encoded>
+            <pubDate>Thu, 29 Oct 2026 22:30:00 GMT</pubDate>
+            <guid>6ae38190c96c8942ec146d0e</guid>
+        </item>
+        <item>
+            <title>EP03 文科生因焦虑成为AI网红3个月收获700万播放，受邀加入硅谷AI公司亲历“逆天”增长手段 ｜对话Cecilia</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6a2c5bd84233e62bc548ec9c</link>
+            <description>💰 AI公司不缺工程师、不缺产品经理，缺营销人才。
+硅谷如此，国内出海的AI公司更甚。广告投流、内容创作、网红合作…只要是能在任何一个增长领域做到顶尖，都可以收获百万年薪。
+而今天的嘉宾Cecilia，3个月内Ins从0收获了700万播放，小红书和Ins都做到6000+粉丝。
+她分享了她的创作方式、如何摸清两个平台的受众调性、以及自己的焦虑和挫折。
+希望这期节目对自媒体创作者、出海营销、创业、读书的同学都有所帮助
+🎧话不多说，enjoy the show～
+【🖼️ 关于频道】
+这是一档关于年轻人、科技、全球化的播客。我们找到有趣的人，聊聊对你有用的事儿。
+我们的观念是 知识平权、多元价值取向
+目前频道在起步阶段，欢迎大家多多点赞、评论、转发，对我们会有很大帮助～
+【🦈 主播】
+陈惑仔Harry，Plaud AI产品经理，OtherWise他山之玉主理人
+【🏆 本期嘉宾】
+Cecilia，互联网圣体、Ins和小红书双料AI创作者，硅谷GTM新星、曾在Ditto、Photon、Paradigm等硅谷AI创业公司实习，南加州大学USC大一学生
+小红书：cclia变变变！
+Ins：cc_liia
+【📮 想找我们聊聊～】
+邮箱：haonan.chen_666@outlook.com
+微信听友群：1140428509
+即刻｜小红书：陈惑仔Harry
+【🤔 不确定会听到什么？】
+00:00:31 | 大一新生三个月斩获700万播放
+从毫无头绪到硅谷争抢的营销新星，这一切背后竟然是焦虑逼出来的网感
+00:01:49 | 没剧本纯日常，结果竟成了爆款
+文科生勇闯硬核黑客马拉松，全靠真实的临场反应意外拿捏了流量密码
+00:06:12 | 小红书爱学习，Ins偏爱乐子人
+精准摸透不同受众的玄学，剖析两大内容社区截然不同的流量调性
+00:09:44 | 精心策划却糊了？如何急救心态
+把主观创作与平台推流分开看，拒绝精神内耗，轻松告别数据焦虑
+00:13:13 | 严肃路演秒变女装大佬换装秀
+给全队生成女装AI头像上台推介，极致反差感让路演现场直接笑翻
+00:17:55 | 优秀的诅咒与被爱的附加条件
+停不下来的做事焦虑，源于“优秀才能被爱”的隐形同侪压力
+00:19:32 | 硅谷CEO的满级人类社交局
+索取反馈前先提供价值，揭秘大厂AI夏令营一举两得的社区营销套路
+00:25:17 | GenZ产品的反直觉病毒营销
+搞点测试小玩具做流量漏斗，包游艇办派对，反常识的获客路子太野了
+00:28:26 | AI时代，文科生其实赢麻了
+开发门槛降低后分发成王道，搞懂用户脑回路比单纯写代码更吃香
+00:33:31 | 放弃查GPA，我决定停下沉淀
+跑太快导致知识消化不良，为了内化硅谷见闻考虑休个Gap年
+00:35:14 | 把AI当赛博玩具，别交出灵魂
+别让AI替代你的核心决策与创意，自身的认知水平决定了工具的上限
+00:39:14 | 爆火光环背后的那些心碎时刻
+初到美国的孤独、社团面试全聚德，还有被梦中情院拒之门外的破防瞬间
+00:43:25 | 纯干货无广的快问快答时间
+首推大模型Claude、把小红书当搜索引擎用，以及要求超高的理想型
+【📖 延伸阅读】
+When the Emperor Was Divine (天皇神明时)
+讲述二战期间在美日裔居民被美军关进集中营的真实历史，呼应播客中嘉宾上文学课时了解到的不常被提及的历史盲区
+【🎨 相关术语】
+* Hackathon (黑客松)：由“黑客”和“马拉松”拼成，指一群人在几天几夜内高强度把新点子做成产品雏形的比赛
+* Go viral (病毒式传播)：指内容在网络上像病毒一样短时间内被数百万人看到和转发
+* Pitch deck (商业计划演示文稿)：创业者或参赛选手向投资人和评委推销项目时用的简短幻灯片，展示核心产品和受众
+* Go to market (走向市场策略)：简称GTM，指产品做出来后推销给消费者的完整获客作战计划
+* Distribution (分发)：指把产品推送到用户面前的各种传播渠道
+* AI Agent (人工智能体)：能自主定计划、使用电脑工具完成复杂任务的高级AI
+* Gap year (间隔年)：年轻人在升学或上学期间休学一年去旅行、实习以寻找人生方向
+* Photon (硅谷AI基础设施初创公司)：提供智能体开发与部署框架的AI公司
+* Ditto (硅谷AI相亲初创公司)：由伯克利大学辍学生创办的针对Z世代的AI约会软件
+* Paradigm (硅谷AI教育初创公司)：嘉宾加入的一家初创公司，旨在利用AI智能体观察和拆解巴菲特等顶尖人物的做事方法与认知模板，以此辅助普通人进行深度自学</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>本期《Otherwise他山之玉》对话Cecilia（文稿中称“西西莉亚”），她是一名USC大一学生，在国内读高中后赴美。她在三个月内于Instagram和小红书做内容创作，开场介绍称小红书7000粉、5万点赞，Instagram短视频10万点赞、700万播放，并因网感被硅谷多家AI start up邀请做营销实习。节目核心议题包括：真实经历如何变成爆款内容、小红书与Instagram的内容和用户差异、焦虑如何驱动她持续行动、硅谷年轻AI公司的增长营销打法、文科生在AI时代go to market中的机会，以及她在大一探索中的挫折、时间失衡与对AI工具的判断。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>三个月的数据与身份定位</strong>：Cecilia称两个平台粉丝各6000左右、小红书近7000；开场介绍为Instagram短视频10万点赞、700万播放。文稿中她又称“两个加起来就6 million”，主持人归纳为“七八百万”。她不把自己当influencer，做自媒体初衷是“让我自己exist在大众的眼光里”，希望平起平坐交流观点。</p>
+</li>
+<li>
+<p><strong>第一条爆款来自真实hackston，而非脚本</strong>：第一条Instagram爆款是文科生参加hackston、被两个engineering朋友带着做项目。她“什么都不会，我只会玩coding”，但点子多、事多，碰撞出笑点；事后团队“再来一遍再演一遍”录下来。剪辑借鉴卡路里（文稿原词）的办公室剧情短视频，把真实笑点串起来。</p>
+</li>
+<li>
+<p><strong>平台差异与创作难度</strong>：小红书用户画像一半是想学英语的人、一半是创业者，偏学习、成长、创业资讯；Instagram一半是觉得搞笑、能relate的“tag bro CS bro”和marketing的人，一半是朋友及朋友的朋友。Instagram“找到一个笑点做搞笑就一定能火”，但维持笑点很难；小红书可高频输出想法感悟，但爆的概率更小。</p>
+</li>
+<li>
+<p><strong>数据焦虑的处理方法</strong>：她曾发一条networking event视频，给三个人设“attention seeker”“小偷”“找不到工作”，以为会火却只有几百赞。朋友告诉她大家以后谈的是总播放量，“没有人会去问你的平均播放量，或者你的单条视频播放量”。她学会把“自己认为内容好不好、有没有enjoy process”与“用户喜不喜欢、平台有没有推流”分开。她说“上天给我开了一扇门，我不能不走吧”。</p>
+</li>
+<li>
+<p><strong>焦虑是底色，也是行动力来源</strong>：她停掉独立站卖手机壳项目后空了两个多月，“每天就不得劲儿，心里难受”，于是决定做自媒体，因为自己喜欢表达、交朋友。她判断自己的焦虑更笼统：“我必须得在做事儿，我要是不做我就会焦虑，我甚至失败了都不会那么焦虑。”她引出的文化观察是：“整个中国社会，他会赋予我们所有小孩的一个期待。就是你优秀了你就可以被爱……但是我会感觉里面带有一份期待。”</p>
+</li>
+<li>
+<p><strong>AI招聘实习中的用户访谈方法</strong>：她通过USC学长进入AI招聘团队，观察CEO做customer interview：不只问问题，还能捕捉用户需求；在产品付费前先给用户提供别的帮助、推荐市面产品和资源。她学到的关键点是：“你想要别人给你提供宝贵的意见，你肯定得先给予他可以使用到的帮助。”</p>
+</li>
+<li>
+<p><strong>不做全职content creator的原因</strong>：她曾在湾区一家很火的初创公司“地图”（文稿转写）做content creator，但不想变成全职，因为创作原则基于真实生活，“当我日常生活中没有发生任何真实的东西，我就没有灵感”。她也参加了photon的residency：一周hacker house，第一期用于探索和明确产品description，第二期更像营销，每人做自己的agent发到社交平台，让外界看到“people behind the product”。</p>
+</li>
+<li>
+<p><strong>硅谷AI公司的增长打法</strong>：Z6（文稿原词）会每周产出2到3个AI小玩意儿，如body count detector、塔罗牌小测试，用低成本、娱乐化产品曝光主产品；还会在每个城市巡游办游艇派对，邀请当地influencer，波士顿、纽约、三藩、LA都办。她引用判断：“创业要做的就是去做反常识的事儿。无论是你产品本身，还是你的营销手段，还是你日常的这种运营手段，你都要……出其不意。”她主观感受投入比例：Z6 marketing约“47”，photon产品稍多但head of community很强，观感“fy”但实际可能“AD2”。</p>
+</li>
+<li>
+<p><strong>distribution大于产品，但不能超过产品</strong>：她认为“大家现在都说distribution大于产品本身，我觉得是合理的”，因为产品很快能做得还不错，成功要靠获客和让用户产生共鸣；但“它绝对不能说超过产品”，长期看产品本身必须做好，否则用户不会留很久。她也判断文科生机会变多：go to market需要理解用户、把品牌frame成用户想要的东西、教育用户，这正好适合对哲学心理学感兴趣的人。</p>
+</li>
+<li>
+<p><strong>大学挫折、时间失衡与AI建议</strong>：她大一上想当律师，做独立站后放弃；第二学期“我都没有查我的第二学期GPA”，第一学期GPA是4.0。她感到自己变得浮躁，难以长时间consume长段知识，考虑gap year一半时间内化知识。她建议把AI当玩具而非工具：“你不要把它当成一个工具，你就把它当成一个玩具。”同时不要让AI直接帮构思创意或做决定，“那样子少了灵魂”，自己先想清楚再让AI execute。她加入做教育的公司“佩尔兰”，想做agent观察巴菲特、张仔等远处的人的方法论，供自己自学参考。</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ol>
+<li>
+<p><strong>全队AI生成露肩裙头像</strong>：hackston要放头像，她先给自己AI生成正常照片，又生成穿同样衣服的照片，随后让全队都生成露肩裙头像。别的组焦虑严肃改slide、写稿，他们“在这边狂啸”，甚至觉得有点影响别人；上台时观众和评委都在笑。该内容小红书2.2万至2.3万赞，Instagram6万至7万赞。</p>
+</li>
+<li>
+<p><strong>爆款是真实发生后再演一遍</strong>：第一条Instagram爆款并非先写脚本，而是比赛过程中真实发生，团队觉得搞笑后“再来一遍再演一遍”录下。第二期真正去想脚本拍剧情，“明显吃力很多”，也没那么好玩，此后她回归“真的去做事，做事的同时去拍一些边角料”。</p>
+</li>
+<li>
+<p><strong>小红书第一条火的是即兴上台演讲</strong>：她参加带商业人员的hackston，每人可volunteer上台pitch想法。她没有任何想法，但想挑战舒适圈，直接上去讲了一分钟，“有点像一个段子”，把演讲讲得生动搞笑，小红书因此火了；她判断用户想从她身上学到东西。</p>
+</li>
+<li>
+<p><strong>停项目后的空窗与不查GPA</strong>：她此前做独立站卖手机壳，停掉后12月、1月空了两个月，“每天就不得劲儿，就是心里难受”，觉得自己没做有意义的事。大一第一学期GPA4.0，第二学期“我都不想查”，直接说“我不知道第二个学期是怎么样的”。</p>
+</li>
+<li>
+<p><strong>转专业被拒是“上周太痛”的挫折</strong>：她在转USC专业，现专业是行为经济学和心理学，想转入arts technology business of innovation这一创业学院，一届约六七十人、跨领域、边玩边学。她递交转学申请但没进，“我也挺震惊，我没有进的”，因为觉得自己做了很多尝试、“很有把握”。她真正想进的是那个passionate、driven的圈子，并说自己的学习方法是“从每一个具体的人身上去看他们怎么看待这个世界”。</p>
+</li>
+</ol>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这刚三个月。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>基本上模仿。再包括他们会经常办那种游艇派对，就很有趣，他们会每个城市巡游。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个期待不是来自于你父母的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我会觉得整个中国社会，他会赋予我们所有小孩的一个期待。就是你优秀了你就可以被爱。虽然我不优秀，我也被爱，但是我会感觉里面带有一份期待。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>同学你好，欢迎收听。Otherwise他山之玉。他山之玉是一档聚焦于年轻人科技全球化的博客。我们在世界范围内找到有趣的人，聊聊对你有用的事儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>今天我们请到的嘉宾是西西莉亚，西西莉亚是一名内容创作者，小红书有七千粉丝，5万点赞，ins短视频有十万点赞，700万播放。而这些都是他在美国读大一的三个月里达成的。卓越的网感让他被硅谷的很多AI start up邀请去做营销方面的实习。但希西娅却说这一切的背后都是因为他的焦虑。而在这些AS artur实习的过程中，他一方面看到了超乎常理的营销方式，另一方面也更发现自己的兴趣所在。希望这一期节目对内容创作、出海营销、创业读本科的同学会有所帮助，让我们来听听他的故事吧。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我刚开始在咱俩还没认识的时候，我是先在instagram刷到你。我当时都点了关注，结果没想到过几天就在小红书看到你的这个coffee chat邀请。我非常好奇的是你发的第一条ins应该就是超过了1万点赞。对你当时看到他爆火的时候是什么心情？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当时我本来是给小红书录了一个视频，因为我知道我想做小红书，我比较熟悉中国受众群体喜欢看什么样子的内容，我就发小红书，结果发小红书没有流量，就一百多个赞。我就说那我拍了拍了，我觉得你也发一下。我当时发出还挺尴尬的，因为身边的朋友都能看到，结果就发当时好像第一天就几百个赞，当时是400 300 400，我就觉得哇塞这么多个赞好牛逼。后面突然就自己越来越多，现在应该是14000左右，不记得了，觉得很神奇。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我记得在你当时拍的内容应该是文科生，就是White coder，在一帮真正的engineer。对对对，当时怎么想到这个脚本，因为它整体还不是一个应该算是短视频里比较长的，还是有一些起承转合。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，当时怎么构思是有情节的。其实我们当时根本就没有去构思任何事情，我们是真实发生了这样的事情。这是真的是我的第一个hackston，然后我去参加的时候，是我的一个engineering朋友，他带我去参加，他正好有另一个engineering的朋友，然后我们三个就组队，真的就是我什么都不会，我只会玩coding。他们两个就得一直教我，我的点子又很多，所以我又说这说那事儿很多，所以搞得我们就一直在碰撞，一碰撞就有笑点，就很自然而然的有了这些笑点。所以基本上就是在比赛过程中真实发生的东西，发生完了之后我们就很搞笑。我们说要不再来一遍再演一遍，就把同样的事情又做了一遍，就录下来。对我觉得最后他火，其实因为是剪辑剪的比较搞笑，把所有的东西都串到一起，这个灵感是来源于库里的对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>给大家科普一下，卡路里是旧金山的一家创业公司，他们做的是作弊软件。但是他们的产品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他们说营销特别厉害。对，他们在instagram上拍了一系列的这种办公室的剧情短视频，就一下就够歪了。对，他们现在的instagram的flower数量应该是在小100万。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>在旧金山的所有人都知道他，感觉美国的很多人都知道。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你当时看到他爆火之后，有没有一些比如说惊喜或者惊讶，或者有没有好像很有这方面的天赋这种感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当时就觉得很惊讶，我说这个火的莫名其妙，但是也很开心。当时我有一个做自媒体的朋友，他就给我发消息说你这个肯定会火，你一定要接着这个去拍。17号他跟我说必须每三四天就一根，这样子平台才会不断的给你正反馈，给你流量。我就说那好吧，那我就试一下，毕竟上天给我开了一扇门，我不能不走吧。对我就接着去拍，我们就拍了第二期剧情的那一期也还不错，现在应该是三千赞左右。但是那一期我们因为不是真实的在参加比赛或者什么，而是真正去想一个脚本，拍起来就明显吃力很多。像那个就感觉拍起来也没有那么好玩了，后面我又回归了我最开始的准则，就是我是真的去做事，做事的同时去拍一些边角料，去基于真实的东西再去创作内容。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个很有意思。因为我记得你的第二期视频是一个marketing girl，然后拉着一个工作中的engineer。对，然后那个应该是直接就go very。因为我看因此很多人都模仿去拍，真的吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你是原创吗？你说跳舞的人跳舞，我不是原创，但是我当时是很早就看到了另一个人的视频，他那个视频都没有我火。对我一看到那个我就拍了，后来我就发现有人去模仿我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对OK当然说你之后的内容都是偏自己真实经历发生的事儿，就很少去写脚本。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我基本上不写脚本。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你有统计过自己现在的一个播放量大概有多少网速的这。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>两个加起来就6 million.</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后感觉就是77七八百万，七八百万那样。你是从二月份开始做对吧？三月份这刚三个月700万播放。你觉得自己做这个influence or之后生活有没有什么变化？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我其实不把自己当做一个influencer，因为首先就是我觉得我的体量还没有到一个真的能做influencer的量级。因为我现在是两个平台分别都6000分左右，小红书快七千。我做自媒体的初衷也不是说想把我自己变成一个教导别人的influencer r更多是我想让我自己exist在大众的眼光里。这样子大家就可以知道我这样子我就可以跟大家进行交流，还是想要跟大家平起平坐，互相交流观点，处于这样一个位置。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，我们可以先聊一下两个平台的内容的风格的区分。因为我其实注意到你在两个平台发东西不太一样。比如说你的第一条视频就是在ins爆的那条，其实在小红书的数据就很普通。但是你的小红书粉丝数，你是怎么摸清两个平台不一样的内容风格。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>怎么去做的？我最开始以为的他们俩的区别是小红书偏为成长性的内容，偏为那种安利铁，这就是搞笑的视频多一点。所以小红书我就会发我的自己的一些感想什么的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我小红书第一条火的视频是当时我去参加一个创业比赛，就类似于一个hackston，但是加一些商业的人的一个hacon。当时是他们说每一个人可以去volunteer，去page自己的一个想法，选中的想法，大家就基于这些想法去组队。然后我当时没有任何的想法，但是我又很想挑战一下我的舒适圈，我就直接上去了，就讲了一个一分钟的，有点像一个段子，又有点像大概讲一下我的想法，把整个演讲讲的很生动很搞笑。这样一条视频我就发到了小红书上，那一条就在小红书火了，因为大家可能很想自己也去做这样子的演讲，或者说想觉得可以从我身上学到点东西，所以就关注了我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我小红书粉丝用户画像有一半是想要学英语的人，还有一半是创业者。因为其实小红书这个平台，大家有时候是奔着学习的心态上来看小红书的那如果你们做不同领域之间的这种集合，比如说你又教别人英语，又输出价值，输出内容的话，那其实我觉得这个是一个很好的intersection，大家会更愿意看。因为他们在学习创业或者了解美国这边资讯的同时，又可以学习到英语，就何乐而不为。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以小红书其实是画像更偏学习这种感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>至少我的粉丝我觉得是这样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你觉得instagram跟小红书比。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他instagram我觉得instagram有一半是刷到视频觉得很搞笑的，大部分感觉是tag bro CS bro，因为他们很relate，还有一点点的marketing的人，还有一半就是朋友以及朋友的朋友。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你觉得因为是两种不同的画像，你觉得哪个平台的内容更好做你自己的一个经历，你觉得这个喜好的感受，包括网友的反馈的感受，你觉得哪个会更好一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我的总体流量在instagram是更好的。Instagram我觉得只要你找到了一个笑点，然后你把这个东西做的很搞笑，他就一定能火。但是问题难就难在你怎么去保持你的笑点一定是好笑的，或者说你怎么去想到这样子一个笑点。所以做搞笑视频其实有时候我是挺累的。我因为我会想要保证更新频率，但是同时我要保持真实感，所以我真的遇到了好笑的事情我再发。那我就不可能说OK我固定每周都会发生一个很搞笑的事情，所以这个对于我来说是有一点难的。像小红书这边我就可以保证比较频繁的更新，因为我总是有很多的想法和感悟，像这些每天都自然而然的就会出现在我的脑子里。所以小红书就会稍微发的时候更简单一点，但是数据上来说，他报的概率会也小一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，因为我自己是肯定关注了你的小红书跟instagram，我感觉小红书确实更新频率要更勤，但是好像instagram我自己感觉是质量更高，或者更可能我更喜欢。对创作者肯定面临一个问题是说，你可能很费劲很努力的去想一些内容，结果最后数据就很一般。对你有没有这种时刻，然后你的一个感受和应对方法是怎么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得有这个得从心态上去调整。我觉得这个就跟大学申请一样。你认为你跟一个学校很匹配，或者说你很努力的去申请一所学校，你被拒绝了，这并不一定就是你的profile有问题。有可能就是当时在招生官他不是心情不好，或者说他没有办法relay你的申请材料，或者就是你的运气差了一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个录视频发内容也是一样的。我觉得我之前就是有点焦虑，会觉得这个数据反馈不好，就会觉得OK是不是我做的内容不好。但其实我有一天刷到一个理论，他告诉我说你要分开去想这个事情。一个是你自己做的内容本身你觉得好不好？就你主观的你认为你在创作的过程中，你有没有enjoy这个process。然后另一方面再看就是用户喜不喜欢，或者平台有没有给你推荐。所以等你两个划分开之后，如果你觉得一个内容你做的很好，你自己很有成就感，那就算流量差也没关系对吧？那如果一个内容你自己觉得你做的都不是很好，那流量差也没有关系。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对吧？对OK所以其实还是从自己的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个感受出对心态上去调整。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个事说起来很容易，但是做起来对，因为你每次肯定都是付出很大effort。你们给大家分享一个在你可能你的第一次觉得卧槽这个东西竟然没火，或数据虽然不好，你当时的一个感受。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>和情绪是什么样？OK这个是我记得非常清楚，是instagram。因为instagram我是一开始就非常顺利，可能连火了四五个视频，每一个都很高赞。我就觉得OK这个平台一定喜欢我，就是我发什么我都感觉会火，我就发了一条。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当时我跟我另外两个engineering朋友，我们去翻翻了一个networking event。当时是把我们每个人赋予了一个persona，就是我的persona是一个attention seeker，就是想当网红，就天天让人关注instagram这样一个person a我的朋友有一个是小偷，就是在这种network一边就偷饮料、偷水、偷包。还有另一个就是找工作，就怎么都找不到，就到处问别人要工作。就这样子一个三个我觉得很典的很鲜明的，在三藩很常见的这种性格特质。我以为他会火的，我觉得那个也挺搞笑的。但是他没有火，他就几百个赞，当时刚发出去一两天后都只有一两百个赞。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后当时我觉得完了完了完了完了，后来我就去跟朋友讲说不行，我就有点焦虑。因为我会下意识的觉得，如果一个作品它的赞很少的话，我就会尴尬。因为我觉得我的朋友都看到了，我就跟我的朋友去聊，朋友说其实你不要这么想，因为以后别人去问你，或者说别人跟你谈的时候，大家会谈总播放量。没有人会去问你的平均播放量是多少，或者你的单条视频播放量是多少。然后我就说那就好吧，我就没有管这一条，就继续发。后面有的流量数据也差，有的又比较好像这种我没有办法去掌控平台推流的逻辑，我就做好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我自己这个我觉得可能对很多这种内容创作者朋友都有很大的一个启发。因为说实话我觉得1 230已经是非常好的成绩，这是第一点。对第二点就是其实看像这种天天生的这种网络问题，互联网问题也会面临这样的一个难题。对我我其实除了你刚刚提到的几期，我印象特别深的一期是你当时跟另外三个男生组队参加，一个开个嗓，你把你们的头像都P成就是对对对，穿露肩裙的那种，我觉得那个特别又又有趣又没有意义。你还记得当时是怎么灵光一下想到这个事情吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是这样子的，我们当时是要做一个page stack，每个人要放自己的头像上去，我就放了我自己的图片，另外三个人中有两个人放了自己的图片，还有一个他没有professional的一个照片，他就放一个自己乱七八糟的照片。我说你这个肯定不行，我就说那我给你AI生成一个，就生成了一个正常的照片。我想我都生成一个正常照片了，我为什么不生成一个跟我穿一样衣服的照片？我就生成了一个，然后超级超级搞笑，所有人都笑得很很疯狂。我就一想，我说那你都有了，那为什么另外两个人不能有呢？我们就整个队都生成了那个照片。当时别的组都是非常焦虑，严肃的去改他们的slide，写那个稿什么的，我们就在这边狂啸。其实都感觉有点影响到别人，但是真的还挺开心的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你记不记得你们平时在最后你去peach的时候，评委是什么反应？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>看到去的时候底下观众都在笑了。因为我们真的拿着那个去备注，那不是一个假的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你记不记得那期的播放是小猪好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是隐藏那期小红书发的这个图文？那是我报的第二条帖子，小红书的流量也很好，小红书的流量好像是22000还23000的点赞，instagram是六七万点赞。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>给大家一个概念，就是小红书一万的浏览，一千的点赞，已经属于非常高质量的帖子了。底下这个直接是十倍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>当时我记得好多朋友或者朋友朋友都刷到我的小红书了，就来问我怎么刷到你的，很搞笑。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你看我们刚刚聊了很多你做内容创作的这个经历，但是一个是你现在还年龄非常小，你怎么会想到说做这么多尝试的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你是说除了创作以外的所有的一些是吗？还是就是纯count方面。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得你可以从count方面开始讲起。对，因为我知道是你先做创作，然后又在很多的这种硅谷的ASR习。我觉得作为一个大一学生来讲，有点过于。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>努力了。我觉得其实是我闲不下来，这个你可以从两个方面去理解他，从好的方面去理解，就是我会一直想要成长。因为我觉得大家都有不同的人生目标，有的人可能是享受当下，有的人可能是开心。但是我的人生目标可能就是成长，我想用最快的速度去体验最多的事情，去学到最多的东西。但是从坏人的方向去想，可能就是我有一个有点焦虑的底色。我会希望通过我的work，通过我的工作上的成就去证明我是一个优秀的人我觉得我很想去证明这一点，所以我就会有很多很多的动力去迫使我一直往前走。像我最开始做这个content，也是因为我发现我每当我手头上有一件重要的事情的时候，我的心态就很好。我每天一起床，我知道OK我今天有意义的事情可以干，我那一天的心情就非常好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是我差不多在我做自媒体是2 3月份开始的。在那个之前12月份一月份的时候，当时我停了我上一个创业的项目。我之前是在做独立站，我在卖手机壳，我停了那个项目，然后我中间就空了两个月。那两个月我每天就不得劲儿，就是心里难受，就觉得自己没有在做有意义的事情，很焦虑。我就说OK，我必须要给自己找到一件事儿做。我又一想，我觉得自媒体是非常适合我的，因为我本来就喜欢表达，我就喜欢交朋友。我这么一想自媒体很适合我，我就直接大胆的开始尝试了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就相当于说你当时一个是一方面有点焦虑，另外一方面又正好参加了活动，有这个很好的点子。对你就借着这个契机就拍了第一条对视频。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白。那你觉得你这种焦虑是一种对过程的焦虑，还是一种对结果的焦虑？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你怎么定义过程的焦虑？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得比如说对过程焦虑，可能是说你只要在做事情你就不会焦虑。然后对结果的焦虑可能是说你不仅在做事情，然后还得取得一个比较好的回报或者一个数据。可能你觉得这个事情还是我做成了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得更多的是一个笼统的焦虑感觉generally我必须得在做事儿，我要是不做我就会焦虑，我甚至失败了都不会那么焦虑。所以其实我对于结果长期来看并不是特别的焦虑。但是在做每一个事情刚开始，比如说刚开始做自媒体的时候，数据不好我就会焦虑，但是像现在我就完全不会了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你觉得这种就是焦虑，因为你年龄肯定比我小了。在我身边的很多朋友在我上学的时候也很焦虑。你觉得这种焦虑跟两方面，一方面是我们在可能美国是国际学生，我们面临这个身份的问题。另外一方面是现在尤其在硅谷有很多这种AI裁员的这种声音，你觉得跟这个两个原因有关系吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得应该有，但是我现在焦虑肯定不愿意这两点。因为我觉得我现在还是处于一个大学比较早的阶段，我没有往那么以后去想，我觉得我的焦虑更多是可能就是从小的生活环境。我觉得我的家庭特别support我，我爸爸妈妈对我特别好，我觉得我是来自一个非常有爱的家庭，我非常感谢感恩这一点。但是我会觉得整个中国社会，它会赋予我们所有小孩的一个期待，就是你优秀了，你就可以被爱。或者说虽然我不优秀我也被爱，但是我会感觉这个被爱的里面有一份期待。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个好意思，就是说这个期待不是来自于你父母的，而是来自于一种隐隐的文化外界的期待。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不然说身边朋友为什么会有这种竞争的关系，大家总是会聊说OK我有这个远大的理想，你有这个远大的理想，互相之间也会就是peer pressure多少都有一点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你现在你觉得这种压力，因为你能在至少是在创作这方面已经取得不错成绩了，你觉得这个压力会稍微小一点的，就觉得说自己达到一些期待这样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得之前压力大，是因为我感觉我没有开始尝试，所以我会觉得一切都是未知的，就去臆想一些压力。就现在我已经在尝试过程中了，就算失败我觉得也比不尝试要好很多。所以这个压力就是是一个减伤的过程，我觉得是还不错的对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就相当于说自己通过探索。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是对还是获得一些有对有帮助的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>可以，咱们刚刚聊完了创作的部分，我们再可以聊聊你的另外一个探索的部分。我知道你在非常多的硅谷的都实习过，我觉得这个对于我们听众朋友来讲是一个非常新奇的体验。一个是在硅谷是另外一个国家不同的工作文化。另外一点是说这些startup都是由非常年轻的人创立的。对你可不可以给大家分享一下这几家start up你可能各自印象最深的一个点或者一个事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我最开始进入到AI这个领域，是我当时认识的一个我们USC的一个学长。两个学长他们当时是在做招聘方面的东西，AI招聘对我就加入了他们的团队。当时其实就是通过这个契机，我了解了AI这个行业。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个小初创的CEO，我觉得他是一个识人非常厉害的人，他是一个情商很高的人，他很知道怎么去捕捉大家每个人的需求。我跟着他，我shadow他就是做customer interview。我当时就会有观察到，他跟别人做访谈的时候，他不光会问别人问题，他也能在聊天的过程中捕捉到那个人的需求。然后在我们产品出来之前，他先给那个用户提供一些别的帮助。比如说告诉这个用户现在市面上有什么产品这个用户可以用，或者给这个用户推荐一些资源。我觉得像这个就是我学到非常重要的一点。你想要别人给你提供宝贵的意见，你肯定得先给予他可以使用到的帮助之类的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他在这个用户这个用户付费之前，就先给了这个用户很多的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>建议和那他这个是对每个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>用户都这样吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是对，但是我们的访谈就十几分钟，可能也不会给出很好很完整的这种建议。就是一个小点。比如说告诉他你有没有听说过这个平台，你可以看一下这个平台，或者说最近怎么出了一个新的功能，你可以研究一下，就这样子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个确实很很投入了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得这个就很棒。第二个我基本上就直接去了点，就是我们非常我们湾区非常火的一个初创公司。对，我很喜欢这种的环境，就是大家就很genzyme，就这个外非常好。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是我后来没有做太久，是因为我觉得我不想让我自己变成一个全职的content creator。因为我觉得还是我刚刚说的，我所有的创作的principle，我的原则都基于真实的东西。所以当我日常生活中没有发生任何真实的东西，我就没有灵感。有的人他可能是一个director，他可能学电影创作的，他就可以去捏造一个故事。但是我感觉我做这个方面我没有那么有灵感，所以我就没有办法去只做一个content create，我必须有另一个事情做。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我也在photon的residency待过一段时间，就是我没有加入photos这个公司，但是他们自己办了一个hacker house，就是为期一周的。他们去select一些普通的engineer，就把大家放到一起，大家就每天自己做自己的age，同时大家互相进行交流。我不知道这个是不是能说明photo整个公司的环境，但是肯定可以说明photo这个community，或者他用户，或者follow他这些人的一个整体的画像。我觉得是非常好的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个我觉得是很有意思的一个形式，因为在国内是不可能有这种形式。就是说你找一些算实习生吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不能算，就更多是他们办了一个夏令营。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后就找了一些学生。然后来大家到一个大的AMBNB里边边工作边玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一周超级开心。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你能做出什么样的东西，其实他也不是说领导给你的任务，这种就是你自己去探索是吧？这个是算你觉得算一个AI nap公司的一个新的尝试。因为我在国内确实没见过你有跟比如说foton的他们CEO或者founder聊过，说他们做这个东西的投入，他的产出这个事情怎么样，还是说他们不在乎这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我有稍微了解过一点点，就是我参加是第二期，他们做第一期的时候好像就是通过这个营去大家一起探索photo是什么？就是通过这个residency大家一起去定义photo。当时大家就在做这个产品，也不知道这个产品具体是产出会是什么样子一个形式，或者说用户客户是什么样子，或者就是这个产品本身缺乏一个description。他们就花了这个residency去探索，明确了这个description，我觉得他们就目标就达到了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>至于我们这一期，我觉得这个目标是一种营销。我们每一个人会去做我们自己的agent。这样子我们自己的agent我们发布到我们的社交平台上，大家就都知道photo了。同时我们又玩得很开心。这样子大家就知道OK photo是一个非常有趣的地方，又会对photo的印象很好。就是people behind the product就能看到这个团队其实是很有意思的一个团队。对我觉得这就是很自然的一种营销手段了解。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以他其实第一期的那个夏令营是在做产品的时候，可能我他们已经有了技术，但是不知道怎么定义这个产品的use case。所以他找了一些同学来一起探索怎么去用好这个东西，从他们用的过程中提炼出这个use case出来。对，第二期相当于就是说产品已经比较成熟了，但是我们需要营销。我们可能就是一方面是这个夏令营本身作为营销的一个点，另外一个就是大家在夏令营里做出来的东西，可以靠你们的个人的影响力去营销出去。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>没错。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你刚刚提到一点是说低头它有一个真正的一个风格。真Z就是翻译成中文就应该是2000年之后生的。你要然后。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是对你觉得。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个风格它具体是怎么体现的？然后因为国内也有很多公司，他们强调说希望获得一些年轻人的氛围，但是按照我跟这些老板交流的感受是很难。所以你能不能介绍一下，可能他们这边是怎么做，然后有哪些你觉得很有特色的点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得其实每个创业公司他都是他创始人的缩影。我觉得deal的创始人他就是一个非常gensec的人，他自己很有viral sense，他知道什么样子的东西能火。然后他平时就是很有网感的一个人，他平时也很有趣。对我觉得要做这种gensec社交平台，这个创始人本身肯定是要一个有趣的人我觉得只要你有趣的，你就已经成功了一大半了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我觉得就很厉害的一个点是他go to market做得很好。它会有不同的这种content的想法，而且都是很新的。比如说在photo，比如说deo他最近做了一个strategy，他们会每周去产出2到3个AI这种小玩意儿。就比如说一个body count detector，或者说是一个一个什么塔罗牌的东西。像这种小玩意很很有趣，就像像之前就我小时候小学时期很火那种小测试。因为你发到网上，他就会想点进去去玩一下，看一下，因为使用成本很低，而且是一个带有娱乐属性的东西。这个就很自然的去曝光了你这个产品，同时又让你整个品牌显得更加生动。因为大家会觉得OK你这个品牌非常有趣。在用了比如说body on detector之后，就会去好奇，那这个body count detector上面写那个有的logo是什么东西？我去搜一搜就知道，原来这还是一个daily的产品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是一般人的想法可能是说，我如果一个小产品能火的话，我就把这个产品自己去做深或者做大。但是他们的想法是说我围绕着我的主产品做很多个小小的产品，让这些小产品吸引大家去关注这个主的产品。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后这个效果是非常好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得这个很好的，我觉得就是所有东西你把它汇聚到了一起，再包括他们会经常办那种游艇派对，就很有趣。他们会每个城市巡游，就波士顿办、纽约办、三翻拌LV办，超级有意思。然后会邀请一些当地的influencer什么来参加，就一下子就朋友知道了，就一个人知道他的朋友就都知道了，然后传播的很快。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个确实是一个让大家注意到自己的一个很好的一个方式。因为我刚开始看地图，我说我虽然我知道他们是做dating APP，但是一个in APP包下一个游艇，然后请几百个这种男靓女去玩儿这个事儿，我还是觉得很怎么说呢？超乎大家的一个常常理。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得创业要做的就是去做反常识的事儿。无论是你产品本身，还是你的营销手段，还是你日常的这种运营手段，你都要出乎不料出出乎出其出其不意出其不意对你都要出其不意，这样子大家才会眼前一新。就突然好玩，我来看看这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>让我想到了另外一个事情，就是我看到硅谷现在很多的创业公司，因为有web coding之后，你做产品是容易的，但是你增长是难的。所以大家会在这种沟通贸易上投入很大的一个金钱和精力。你觉得这个事情对你自己有什么样的一个影响？然后你的一个看法什么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得对于我自己的影响，肯定是我作为一个比较偏文科的文科生，我的这个就业市场，他来了就从小大家都说你得学理科，或者说就是理科赚钱多，理科工作机会多。然后从小我就对人文的东西更感兴趣我很，我很感兴趣哲学心理学这方面。然后我就对数学和物理什么的就还好，就没有什么太多的感受。然后我就觉得这个世界不利于我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是现在突然方便了，因为大家都说go to market你需要理解用户，你需要了解用户，然后你再去把自己的品牌去frame成一个用户会想要的东西。或者说你就想办法让用户去接受你的新的观点，去教育用户。我觉得这一点对于我来说是非常有意思的。然后以前小时候我不知道就是这样子东西是存在的对，然后至于我对于整个东西的看法，就是大家现在都说distribution大于产品本身，我觉得是合理的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为产品现在你很快就可以做出一个还不错的那你怎么样才能真的成功呢？那就是让用户迁移成本变得很高。那你首先就得先得获客，你获客就得通过distribution的方法，你就得很努力的去吸引他们，让他们觉得他们跟你的产品共鸣。但是与此同时我又觉得这个稍微有一点点over了，这是不是很重要？但是它绝对不能说超过产品，因为产品本身你肯定还是要花很多很多的心思去真的去做好它。不然长期来看，大家不会在你这儿留很久。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你看就是你看你待过这几家硅谷的这种AI创业公司，他们在产品跟营销上面，你觉得他们投入的一个精力的比例是大概什么样的水平。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>每一家肯定不一样。我感觉Z6是1个marketing做的很好的，所以我会感觉他可能marketing做的比较多，可能47，然后photon可能就是产品稍微多一点，但是photon他们的head of community特别厉害，所以他single hand，我觉得把整个company做的很棒，所以给我的观感也是fy但实际上他们可能是AD2这样子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白，但是不管他的投入经历怎么样，在重要性来讲确实就是同等重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对你必须两个都对，两个必须我觉得得两条腿走路。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白看我们刚刚聊到这个就业的事情，你说你其实之后不想做一个纯的content creator，你之后是想做，比如说营销这方面吗？还是说也考虑别的方面。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我肯定还是在探索过程中。但是我现在当下的task就是去探索go to market。对，因为我觉得我都走到这一步了，我肯定要先把这一块钻清楚了，我再去看别的领域。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我知道你之前是在国内读高中，你觉得跟从国内的高中换到哪本这个有关系吗？因为我是在国内大陆读的本科，然后也没有什么太我我我已经很努力去探索，但是感觉探索机会还是不是很多。你能给大家分享就是你在AI时代，然后你又读美本，然后又自己又这么有探索。你觉得这个整体是一个什么样的能量？和你自己的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一个感受能量的话，我觉得是很很exciting的。就是来美本之后，就是我感觉这个世界突然就多了很多很多可能性。因为以前在国内读高中的时候，虽然都是国际学校，但是我还是会觉得我每天就是上学，玩儿，然后就是跟朋友交流，打打辩论，然后参加各种sports比赛，打篮球什么的。然后来到这边之后就会发现除了学业、社团、朋友以外，还有工作。我以前没有想过工作这个方面可以去怎么探索，然后我就突然一下对于这方面很感兴趣，因为工作我觉得也是一种自我表达的方式。对我我觉得我是完全做不了那种twenty five的。如果你逼我天天上班的话，我受不了，我必须我会，但是我也可以为了我自己感兴趣的事情就是坐班。但是我肯定可能时不时来参加一下这种podcast，或者时不时参加点活动，在活动上去学习。对，就来了大学之后，这些opportunity ties就突然就一下就打开了，非常有意思。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我的下一个问题就是说你看你做了这么多事情，然后你还要上学，你的这个时间是怎么样平衡的？还是说没法平衡。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实很难平衡。大一的上学期，我当时想当一个律师，所以我就花很多时间在学这方面。然后我也去看书，什么各种乱七八糟去尝试法律这条路线。当然那段时间我也同时有在做独立站和我自己的独立品牌。也就是做了那个独立站之后，发现我真的不想当律师了。然后就开始第二个学期，我就开始很有意识的去多去了解创业和AI方面的东西。相较的我上学的时间就少了很多很多，我都没有查我的第二学期GPA。我第一个学期GPA是4.0，但是我不知道第二个学期是怎么样的，我都不想查对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后现在我就会觉得学习上确实就是时间不够了。一方面其实是一种好事，说明我是在实践中去学习，这肯定比课本上学习要来的快。但另一方面我也会觉得我其实变得越来越浮躁，就是没有办法去长时间的去把自己的心定下来，去consume那种长段的知识。比如说看书，深度学习。我觉得其实我比较惋惜的一个点，我还是想要自己多学习的。然后说到这一点，我就有在考虑我明年要不要get peer，我没有想好。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是你是你该理解的原因是说想完全投入到在这种工作重的事情，还是说想抽出时间去自己补充一下，一半一半。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>OK。对我觉得工作很重要，但是自己了解自己也一样重要。我觉得这段时间还好，几个月前我是爆炸式的在成长。因为就像你刚刚说的，所有的又又AI，又各种新的technology，又创业，又自媒体，又跟各种人交流。Coffee我就天天都在洗手，我没有时间去慢慢的去process它，就我的脑子里有很多东西，但是他都在我的short term memory，它没有被我内化到我的long term。所以我就觉得我需要一段时间去吸收，去消化。然后我觉得如果我get的话，会花一半的时间去真的去内化这些知识，然后并且去思考一下，哪些知识是我想要吸收的，哪些知识是噪音。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白OK，我觉得你能不能给一些正在读本科的同学，不管是在国内还是国外的一些在这个AI时代的一些建议。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我觉得有一句话，张大大他说的非常对我也非常very good。这句话就是你可以每一天或者每一周你抽出一段时间你去玩ai你不要抱着任何你一定要学会它，或者要用它去做一个产出一个产品的目的去用它。你不要把它当成一个工具，你就把它当成一个玩具，你去玩一玩它。这样子你可以解锁各种各样的不同的use case。或者你也可以通过它的这些跟你的interaction，你去多了解你自己想要做什么东西，就不要太带有功利性的去看待AI。然后再一个就是肯定不要去恐惧AI，因为AI我觉得at the end of day，它还是一个你的一个伙伴。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我之前有一个错误的误区，就是我会很喜欢跟opens去聊我的一些想法或者什么，然后我会想让他帮我去做决定，我想他就是直接去告诉我一些我不确定的东西。但其实我会觉得很多事情你还是要自己想清楚了，你再去让AI去帮你execute，你不要让AI直接去帮你去构思去想法，尤其是做创意方面的东西。因为我觉得那样子少了灵魂。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是说它还是提供信息，但是最终决策和这个核心的思考还是要来源于。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>自己是这样子的这就是为什么我觉得学习能力和学习知识其实变得很重要。大家都说不要上大学了，我觉得可能是大学这个形式他不work了。因为上课学的那些东西，每天老师就过PPT，过PPT你其实自己很快就可以学。但是学习这个点本身肯定是还是非常重要的。因为你的认知决定了你所能创造的一切，能决定了你怎么用AI，你怎么去创造产品。这也就是为什么我加入了一个做教育的公司佩尔兰。因为我们就想要去帮大家去真的去深入学习。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这里其实就引出了另外一个大家经常讨论的问题。就是你看你是首先你很年轻，然后你又在这种创业公司工作，可能就会有人担心说，在这样的一个创业公司，大家都很年轻，没有人有经验去给我一些指导。你觉得你在过往的这个经历中，你的来源是来自于有一个人能帮你指导，或者有一个这种你的学习的对象，还是说完全就是自己去摸索学习。你觉得这两个有一个高效的先后吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个问题我跟我一个朋友讨论过，他是一个很明显就是要自己做事中学习的人，他要在实践中才能学习。但是我就是一个两者都需要有的，我会自己摸索。但是我自己摸索的同时，我又想要有一个人去带领我。而这确实就是我的一个痛点，就是觉得身边感觉有时候不一定有人，他完完全全知道我想要去学习什么，或者说他没有办法跟我有同样的经历去真的指引我。所以我就需要去翻阅资料，或者看youtube视频，去各种各样的去搜索，看别人就是离我更远的人他是怎么做的，我去向他们学习，其实这个是一个有那么一点点不方便的东西。所以现在我在的这个party，我就想要去把它打造成一个我们会有agent，然后agent他去观察那些离我们很遥远的人，比如说巴菲特，比如说张仔，他是怎么做事。然后agent他去帮我把他们的做事的一套行为，一种methodology给我移给我就是搬到我自己这里。然后让我自己在我自学的同时，我可以有一个参考的模板。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们在进入快问快答之前，有没有什么我们还没有聊到你觉得应该值得给大家分享的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我想想，你还有什么对我好奇的点吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我其实还是可能比较好奇，我刚刚聊了很多偏积极的方面，也有偏消极的方面。有没有哪些时刻，比如说从国内到美国上大学，这大一这一年以来，你觉得哪些时刻是特别挣扎，特别有这种挫折感，但最后你可能想办法给他overcome。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得有好几个，首先刚到美国的时候，我特别难过，特别想家。当时所有人都在orientation party，因为USC是出了名的party school。大家都很开心，都觉得哇塞来到这个学校就可以办排队，很开心。但是我就是前面两三周，我就每天都郁郁寡欢。因为觉得我好难过，离家好遥远，从来没有住过校，一下就被流放到这么远的一个大农村，都都不了，都不能在农村。但是跟深圳比起来，我觉得就是农村我就很难过，然后离家很远当时就觉得崩溃了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后不光觉得离家很远，还突然觉得大家都很有目标感，大家都自己都知道自己在什么。但其实我不知道他们是不是真的知道自己都在干什么。因为所有人都想进投行，所有人都想做finance，做咨询，或者就是engineer，或者lawyer什么的。然后我当时我就不知道可以干什么，当时就有点压力上来了。当然这个就是随着时间的流逝，就慢慢就好一点了。对，然后我也就是跟父母有regular的这种打视频。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，然后第二个比较痛的点是当时大一上申请那种社团，创业社团什么的，就是全被拒，就是进了一轮面试然后就拒了。当然我知道我那个时候确实没有什么成就，所以被拒也是合理的。但是当时就很痛，因为高中的时候就自认为自己是一个比较优秀的人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我也会觉得我是一个综合能力比较强的人我不是一个纯学习的人。结果到了大学我突然感觉我变成那样了，就是我觉得我最强的能力突然变成了学习能力，怎么会这样子呢？对，然后这是第二个痛点。然后这个被拒了之后，我就想，那好，那你既然不要我，我就自己努力，我自己琢磨，然后自己就是去参加自己的活动。但是有时候还是会觉得有点孤独，会觉得自己没有在一个组织里，会觉得自己有点独行侠的感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第三个愈痛，第三个太痛了，这么痛。第三个发生在上周，要不这今天周几？今天周六，这周还周二。就是我当时在转专业，我在转USC的专业，我现在的专业是行为经济学和心理学。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我想要转到一个叫做arts technology business of innovation的一个融合的学科，是一个创业学院。我真的好喜欢这个学院。因为它一届就只有差不多六七十个人，就很小，大家之间就都可以边玩边学。然后同时因为它是跨领域的，听起来就特别适合我。我一看到这个项目，我觉得一定是适合我的，然后我就去申递交了转学申请，但是我没有进。然后我也挺震惊，我没有进的，因为我以为就是我都做了这么多尝试了，我觉得我该进了。但是没有进我就很难过，主要就是没有料到，因为我感觉我很有把握。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>明白吧？那这个确实有点遗憾，因为我听起来感觉那个学院其实跟你的兴趣基本上是非常吻合。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，所以就还挺难过的那你。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>能去上他们的课吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我可我看情况可能可以，就可能有几节可以，然后不是所有的都可以。但是我觉得还是那句话，我想去那个学校是因为我想进到那个圈子里。我觉得就是我的学习方法是从人身上，我从每一个具体的人身上去看他们怎么看待这个世界，他们怎么去做他们现在手上的事情，以及他们的热爱是什么。我可以通过跟他们去聊天学习他们，我是在照亮我。所以我很想进入到一个大家都很passionate都很driven的圈子里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是如果就像你之前那个社团一样，如果你进不去的话，你可能就自己在外面加入一个或者自己在组。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得我现在就在三藩，我就无所。我甚至觉得说可能很多在那个学院里的人，他现在都就没有在三藩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>确实你作为一个在LA上学的同学，你在三藩的人脉就有点广。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，但是还挺可惜的。我可能看之后自己能不能做一个community。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>加油，相信你我我觉得肯定是可以的。到时候你不用作为学生加入这个学员，你可以直接作为讲师或者科学教授加入。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那也那挺帅的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好了，下面我们进入我们的快问快答环节。第一个问题，最近半年看的印象最深的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>书是一节我上的文学课的一本书，叫做Wendy emperor was divide。讲的是在二战期间，美国他把美国的在美的日本人都抓起来了，然后就是对他们进行一些比较非人的待遇，就是把他们关在集中营里，有点像纳粹当时干的事情。就是我觉得这本书对于让我觉得印象很深刻。因为我以前完全不知道这段历史，我只知道日本侵略中国，我不知道原来日本人在美国也有被被侵略的一个这种事件，我觉得非常震惊。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我我这历史我也不知道。他们是日军的战俘，但是在美国不是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>日军就是japanese american.</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是普通就是平民。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是美国人。但是他们的ethnicity是日本，但是他们就出生在美国，国籍也是美国。但是当时大家就歧视，就把他们抓到集中营里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个是美国官方的做的事情吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还是说是美国官方做事情？</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>美军做为什么从来没有人提过过历史。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>美国人都知道，我们不知道，美国人都知道。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>美国人都知道。OK好，第二个问题是最近你有没有听到过想安利给别人的歌手这样子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>安利一个我的同事，他叫delphi，他在网易云上面做歌做的非常火，就是有歌都是什么几百万播放量的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>怎么拼他的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>名字BDELPHIA.</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我会把这个歌手的名字和网页链接放在我们的节目详情里边。然后第三个问题是最近有没有用过什么APP产品觉得还不错。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>最近没有什么让我感觉特别喜欢的APP，但是我觉得overall我最喜欢的APP是小红书小红书。对，我很喜欢小红书。因为小红书它满足了很多很多我想要的点。就是我会把小红书当做我的搜索引擎，而不是百度。因为小红书上面就各种安利贴或者各种资讯都有。然后再一个就是小红书是一个很好的社交平台，是一个社群，真的是一个社群。就比如说微信我觉得就只是朋友之间的，然后抖音就只是看视频，没有社群的概念。然后instagram就也是更加是朋友，或者你就刷random视频。但是小红书是它UI做的很好，我很明显的就能看到每个封面。然后感兴趣我点进去，底下就大家都在互动，我还可以发私信各种，我就觉得这个做的很好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>小红书确实是，我知道很多亚裔，他们虽然可能不会中文，但他们都会用小红书。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，而且小红书它我觉得它并不是一个纯娱乐性的平台，它是一个很有成长性的一个平台。然后相比之下抖音就更娱乐性。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>确实。再问一个关于产品的问题，御三家cloud Jimmy，拆GPT你最喜欢哪个？</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我喜欢class我我喜欢class是因为我觉得它是我的OG我最开始的code就是coding方面，我最开始第一个用的就是class code。虽然大家都说最近code x变得更好了，但是我没有试过code x所以我不知道。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>确实我充的也是靠的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Open and sorry.</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>sorry sorry sorry，sorry.</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>下一个问题是理想型什么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我喜欢很聪明的人，你得有很强的思想内核，就灵魂上可以碰撞。因为我是一个成长性很强的人我当然会希望我的另一半他也成长性很强，我们就是可以去不同的不停的探索。大家会说很多情侣什么过了几年之后就没有话聊了。但是我觉得我的理想型跟我肯定不会没有话聊。因为我们永远在尝试新的东西，永远有话去聊。对我觉得肯定是要一个真诚的人，然后是要一个喜欢运动的人，然后还是得要一个有点帅的人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我感觉你这个要求真的不低，相当高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得就不是很低，所以我没怎么谈恋爱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最后一个问题就是我们有些听众，然后听众怎么样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以帮到你，怎么也可以帮到我。对，支持一下。我就是我觉得如果大家对我做的内容感兴趣，或者自己有一些有兴趣的内容的话，想做内容或者自己有有东西想要表达出来的话，可以跟我聊一聊。我们可以coffee，大家多关注我，然后有什么机会的话，我们可以互相分享。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>行，我会把CC莉娅的小红书跟instagram的账号都放在我们节目详情里边，然后希望大家去关注一下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后也可以跟他互动。可以，没问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，基本上就是本期节目，感谢大家收听。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>谢谢大家。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那我们。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就OK。</p>]]></content:encoded>
+            <pubDate>Tue, 16 Jun 2026 23:30:00 GMT</pubDate>
+            <guid>6a2c5bd84233e62bc548ec9c</guid>
+        </item>
+        <item>
+            <title>EP02 豆包访谈首秀：硅谷00后AI产品经理入行靠的竟是狗运</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6a065d601b7bd502952c7536</link>
+            <description>做一档播客对我来说和创业一样，需要愿景使命、价值观。而听众朋友就是我的天使投资人。
+所以想借着单人独麦的机会，和大家分享一下我是谁？我为什么要做这档播客？为什么值得你关注？
+但我不喜欢自言自语、感觉很尬，所以请到了豆包老师来访谈我（为了给豆包老师录音捣鼓了半天电脑）
+应该是中文播客首档豆包主持的节目
+为了表示对她的感谢，节目的最后给她点播了一首歌曲，希望你喜欢
+🎧话不多说，enjoy the show～
+【🖼️ 关于频道】
+这是一档分享全球科技前沿的年轻人的故事的播客。宗旨是找到有趣的人，聊聊对你有用的事儿。
+目前频道在起步阶段，欢迎大家多多反馈、评论、转发，对我会有很大帮助～
+【🦈 主播】
+豆包Dola，曾用名Cici，字节跳动旗下AI助手，日对话人数破亿
+【🏆 本期嘉宾】
+陈惑仔Harry，Plaud AI产品经理，OtherWise他山之玉主理人
+【📮 想找我聊聊～】
+邮箱：haonan.chen_666@outlook.com
+进微信听友群：1140428509
+即刻｜小红书：陈惑仔Harry
+【🤔 不确定会听到什么？】
+00:00:00 ｜纯走狗屎运？当会计生决定让AI“豆包”来客串播客播音员
+打破单口播客的常规！让豆包化身访谈者，拷打嘉宾
+00:01:27 ｜逃离金融圈：一个ENFJ的“产品经理之路”
+大二顿悟不喜欢金融后，在多个公司反复横跳？又遇到哪些贵人相助？美团创始人王慧文怎么改变了他的一生？
+00:05:02 ｜传统PM vs AI PM：“没有经验”==“没有历史包袱”
+面对模型输出的不确定性，小白如何利用 Claude Code 等 AI Native 方式高效搭 Demo
+00:07:14 ｜零基础手搓 AI Agent的初尝试
+完全依靠 Vibe Coding 和 OpenAI Agent SDK，从零到一实现动态Agentic功能
+00:08:51 ｜别怕，AI能教会你任何事！
+陌生领域如何快速上手？实用的 AI 学习流：理清脉络 ➡️ 获取核心资料 ➡️ 直觉化理解 ➡️ 让 Claude 出题
+00:09:48 ｜抵抗逆全球化：创立《Otherwise 他山之玉》的初心
+在文青底色下，希望搭建一座桥梁：把东方智慧带出去，把西方前沿科技青年的思考带回来
+00:12:14 ｜不只是一档播客：“多模态”科普图景
+未来的媒体矩阵：为什么复杂的底层科技逻辑必须要结合动画与可视化视频才能让人懂
+00:19:56 ｜节目彩蛋：给豆包老师点的治愈系歌曲
+基于这场“人机访谈”，送给豆包一首属于AI时代的音乐
+【📖 延伸阅读和相关术语】
+* Claude Code：Anthropic 面向开发者推出的命令行（CLI）原生 AI 编程智能体工具。可以直接“潜入”你的代码库，自主理解项目结构、编写代码甚至执行终端命令
+* Claude Desktop (Claude 桌面端)：Anthropic 官方推出的原生电脑桌面应用程序。相比于网页版，它与电脑系统的融合度更深，能够更丝滑地处理本地文件与日常任务（甚至支持前沿的“计算机控制”功能）
+* OpenAI Agent SDK：OpenAI提供的软件开发工具包，允许开发者构建能够自主执行多步复杂任务的AI Agent（智能体）。让Agent能够根据实际情况，自主决策并调用外部工具来解决非标准化的复杂需求
+* Biohacking (生物骇客)：一种通过数据监控、技术手段和生活方式干预（如营养代谢、睡眠优化、温度刺激等）来科学生活，从而实现自我修复、提升精力与抗衰老的健康管理理念
+* ENFJ (主人公型人格)：MBTI性格测试中的一种类型，代表外向、直觉、情感、判断。这类人通常充满激情、具有极强的同理心和人际交往能力，极其擅长察言观色与团队赋能
+* PRD (产品需求文档 / Product Requirements Document)：传统互联网产品经理的核心产出物。它是一份详尽的说明书，规定了产品“长什么样”以及“怎么交互”，通常需要确认所有逻辑后交给设计师和开发人员执行
+* BCI (脑机接口 / Brain-Computer Interface)：一种在人类大脑与外部设备（如计算机或机械臂）之间建立直接信息交互通路的前沿技术。不仅能治疗神经系统疾病，未来有望改变人类对认知、意识本质的理解</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>这是播客「otherwise他山之玉」第二期，主播Harry以单人独麦形式，用提示词让AI助手豆包扮演资深访谈者来访谈自己。节目核心是Harry讲述自己从会计学本硕"纯走狗屎运"转型为硅谷AI产品经理的职业路径——包括多次实习试错、投大厂产品经理全挂、靠贵人相助入行，以及他在AI产品开发中的实战经验（prompt、评测集、agent demo），最后介绍这档聚焦年轻人科技全球化的播客愿景与长期媒体规划。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>转型起点：从会计到产品经理的"不喜欢"驱动</strong>。Harry本硕均学会计，大一大二在中心实习时深刻意识到"不喜欢用excel打表或者去分析财报"，更感兴趣创作类内容。此后先后尝试债券固收、二级股票投研实习，均确认不喜欢，经好友推荐去VC做HR（其MBTI为EFG，很多人说HR是ENFJ最好的岗位）。</p>
+</li>
+<li>
+<p><strong>选择产品经理的逻辑链条</strong>：在VC实习后，他认为新人很难真正贡献insight、做得比别人好，"还是要先创业再做VC"；受王慧文"产品经理是CEO的摇篮"影响，把产品经理定为目标。</p>
+</li>
+<li>
+<p><strong>求职屡败与贵人相助的入行故事</strong>：研一暑期投大厂产品经理实习"杳无音信"，心灰意冷之际，钉钉一位很高频的领导面试后"非常强推"他去实习，并给了很多个人建议。研二毕业在美国没找到工作，前VC实习的mentor跳槽到创业公司当HR head，把他招去做出海产品；后因组织不适合，又收到一家AI公司邀请，与新公司mentor很聊得来，正式开启AI产品经理旅程。他评价三段产品经历"都很重要，不好说哪个更重要"。</p>
+</li>
+<li>
+<p><strong>AI产品与传统产品开发方式的根本差异</strong>：传统产品经理写好PRD、画原型图、找设计师出高保真、与研发评审补漏洞；AI产品因涉及模型，"输出有不稳定性、不确定性，你很难说写死一个输出的效果"，需要自己写prompt、自己搭评测集去评测。</p>
+</li>
+<li>
+<p><strong>没有传统产品经理包袱反而是优势</strong>："其实是我不太适应老方式。"他更敢于hands on尝试skill、cloud code、搭小agent实现小feature，"不是说最后这些feature都能到生产级的要求，但是我觉得这些尝试确实是让我对AI跟对模型更加了解"。</p>
+</li>
+<li>
+<p><strong>第一个agent feature demo的完整细节</strong>：为会议纪要增加动态图表功能，因纪要数据多样（柱形图、折线图、饼图、组合图）无法写死，他用开源图表工具逐个注册成工具，用OpenAI的Agent SDK写prompt、定义工具调用要求和input schema。"我之前也都不懂，我也不相信自己能做出来"，领导相信他的学习能力并给时间尝试，几天做出来"跑的还不错"。</p>
+</li>
+<li>
+<p><strong>AI学习方法论</strong>："不要害怕AI能教会你任何东西，只是需要的时间跟学习的一个方法。"具体流程：让AI先给脉络→每个节点给大致描述（他偏直觉思考，需先从直觉上了解）→每个节点给最核心学习资料（YouTube视频、论文、书、大神文章）→快速阅读→与AI对话深入→用Claude Desktop的提问工具让AI出题考自己，没学会再让它讲。</p>
+</li>
+<li>
+<p><strong>播客愿景与嘉宾定位</strong>：「otherwise他山之玉」聚焦年轻人科技全球化，针对逆全球化趋势，坚信"人类的智慧是在交流中得到1加1大于等于四的效果"，想把中国东方智慧带到西方、把西方知识通过访谈带回东方，做桥梁。两类目标嘉宾：西方科技前沿的年轻人（"如果你对科技感兴趣，然后你对中国不感兴趣，这个事情是不太可能的"）；在美国的华人和国内年轻人（相信年轻人利用AI这种高杠杆科技能做出很好的东西）。</p>
+</li>
+<li>
+<p><strong>长期媒体规划</strong>：不只做播客，希望做同时有视频、博客和文章的媒体，做专题系列（脑机接口、基因编辑、生物医药、量子计算、区块链、AI等），强调多模态输入更利于学习，"就跟你看完一部好的番剧一样"，希望专题之间有深层联系和脉络，而非用完即弃。</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ol>
+<li>
+<p><strong>"我说实话我是纯走狗屎运"</strong>——开场即自嘲，坦率承认入行靠运气而非规划。</p>
+</li>
+<li>
+<p><strong>钉钉领导的知遇之恩</strong>：在毫无产品经验的情况下，"他还是非常强推我去钉钉实习，然后还给了我很多个人的建议，我特别感谢他"——这段细节在公开履历中不会出现。</p>
+</li>
+<li>
+<p><strong>反直觉的自我评价</strong>："其实是是是我更适应新方式，其实是我不太适应老方式"——没有传统产品经理经验，反而成了AI native工作方式的优势。</p>
+</li>
+<li>
+<p><strong>第一期听众的真实反馈</strong>：一位还在上学的女生用第一期节目里讲bell hiking的技巧去尝试，"觉得都蛮好，对自己的生活确实有一个改善"，Harry说这正是他希望达到的效果。</p>
+</li>
+<li>
+<p><strong>被豆包建议学视频剪辑时的真实反应</strong>："笑死别骂了，再学了，再学了"——即兴、未经修饰的情绪表达，同时顺势在节目里招募视频制作人才。</p>
+</li>
+<li>
+<p><strong>节目结尾的彩蛋</strong>：Harry分享了一首基于豆包访谈留下的感受生成的歌曲（歌词片段："You forget his name by noon…"），把AI访谈的体验直接转化为创作输出。</p>
+</li>
+</ol>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我说实话我是纯走狗屎运，我的本科和硕士学的都是会计学。不要害怕AI能教会你任何东西。一类是西方的在科技前沿的年轻人。因为我觉得如果你对科技感兴趣，然后你对中国不感兴趣，这个事情是不太可能的。同学你好，欢迎收听。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Otherwise他山之玉是一档聚焦于年轻人科技全球化的博客。我们在世界范围内找到有趣的人，聊聊对你有用的事儿。今天这一期是我的单人独麦，我觉得做播客和做公司很像。听众朋友们就是我的投资人，我希望给各位投资人们介绍我自己的经历，这档节目的愿景以及使命。但自己介绍自己太无聊了，所以我给豆包写了个提示词，让他来访谈我。让我们来看看豆包和人能产生什么样的火花。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以听到，有什么想聊的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我会给你描述一个任务，请你记住这个任务好吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，你说，我会牢牢记住的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>需要你扮演一位资深访谈者，正在与一位人类嘉宾进行一对一对话。你的目标不是高效提取信息，而是挖掘出连你和听众都不知道的东西，并让这个过程像一场真实的对话，而不是一份问卷。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Harry, 你是怎么成为AI产品经理的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我说实话我是纯走狗屎运，我的本科和硕士学的都是会计学。我选择AI产品这条路的原因是我意识到自己其实不喜欢金融学会计的。大部分同学基本是去投行或者券商做分析师，或者自己会长期以成为一个基金经理为目标去努力。但是我在大一大二的时候，我在中心实习，那个时候我就深刻的意识到，我不喜欢用excel打表或者去分析财报这些事情。我可能更感兴趣的是偏创作类的内容。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那从会计学转到AI产品经理，这个跨度可不小，你是怎么迈出转型第一步的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>刚开始我做的实习是债券固收相关的，然后发现自己不喜欢。然后做了一段偏二级股票投研的，发现也不喜欢。我跟我的一个特别好的朋友交流了一下，他推荐我去VC看一看。我当时又想去HR，因为我的MBTI是EFG，很多人说HR是ENFJ最好的岗位。恰好有一个在VC做HR的一个机会，然后我就去了，很有意思。当时也是感谢我的mentor去hair，我因为我当时没有任何的经验，去了VC之后发现VC很有意思。但是我觉得作为一个刚毕业的新人，很难在VC里真正贡献自己的insight，真正做的比别人好。还是要先创业再做VC那作为一个商科生怎么创业呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>王慧文有一句话说，产品经理是CEO的摇篮，那产品经理就成为了我的这个目标。然后在我研一的暑期实习的时候，我就开始投产品经理的实习。当时也是因为之前没有产品经理的经验，杳无音信，投了大厂基本上全去了。当时基本上心灰意冷了已经，然后也是有贵人相助。我在钉钉的一个很高频的一个领导面试了我。虽然我没有这种产品经历，他还是非常强推我去钉钉实习，然后还给了我很多个人的建议，我特别感谢他。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>有了这段经历之后，我到了研二毕业，当时想在美国找工作，但是没有找到。我之前在VC实习的那个mentor跳到了一家创业公司当HR head。当时他那个公司正好要我做出海产品，就给我招过去了。去待了一段时间，觉得可能跟组织不是很适合，又收到了另外一家AI公司的邀请，也是跟我在新公司的mentor很聊得来。他也是贵人相助，很赏识我，让我来到这个公司。相当于说在我现在这家公司做的AI开启我的这个AI产品经理的第二段，可能也是更正式的一段旅程。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>听起来你一路上遇到了不少贵人，那在这些不同的工作经历里，哪段对你影响最大？</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为我的第二段产品经理的经历，就是在国内的一家AI创业公司，当时已经是AI产品经理了。其实但是就是不太知道说作为一个AI产品经理需要做什么。但是如果你说影响最大的肯定是第一段产品经理。虽然那个不是AI产品经理，就是普通的传统产品经理的岗位，但是是相当于让我入行。然后在proud AI这段相当于是完全作为一个AI产品经理，基本上做的也是AI产品相关的工作，所以确实三段都很重要，不好说哪个更重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>在从传统产品经理转向AI产品经理的过程中，你遇到过什么特别大的挑战吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得还是对于AI产品的开发方式，比如在传统的产品经理，我可能就是写好PRD，画好一个圆形图，然后去找设计师出高保真的原型图，然后再跟我的研发团队去评审，发现有什么漏洞我们再去补。但是AI产品完全不是这样。首先AI产品它因为涉及到模型，它输出有不稳定性、不确定性。你很难说写死一个输出的效果。你需要自己去写prompt，自己去搭评测集去评测，我觉得这是一点。另外一点就是这种AI native的工作方式，你像现在cloud code这么发达，其实我自己平常会搭很多的demo，包括甚至这种color code去做一个更好的，更轻偏向于高保真的叠，这样跟designer也能更好的去沟通我的意图。包括我可能平常会使用很多cover code或者cloud desktop去学习我不熟悉的知识点，这个效率是会提高很多的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>听起来AI产品开发确实复杂不少，那你是怎么适应这种新方式的呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得没什么适应的，可能就因为我没有包袱，因为没有长时间干过传统的产品经理，包括AI出来的时候还在上学，所以相当于说接触了很多AI产品和这种模型什么的，就没有什么。其实是是是我更适应新方式，其实是我不太适应老方式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那你觉得这种没有传统产品经理思维束缚的情况，对你在AI产品领域的发展有哪些独特的优势呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得第一个是更敢于尝试。比如说我特别喜欢hands on去上手一些新的东西。你比如说像skill，像cloud code，包括搭个小agent实现一点小feature什么的。它不是说最后这些feature都能到生产级的要求，但是我觉得这些尝试确实是让我对AI跟对模型更加了解。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那在尝试过程中，有没有哪次尝试给你带来了特别意想不到的收获？</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得其实有一个就是当时在调研的时候做过一个动态，给会议纪要增加图表的功能。这是一个类似于agent一个功能，它的增加什么样的图表不是写死的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个功能听起来很有意思，能详细讲讲他是怎么实现的，以及带来了什么收获吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，就是一个会议纪要里边可能涉及各种各样的数据，有的是比如说你拿柱形图更好呈现，有的可能是多年的一个趋势，你拿一种线性图更好呈现。有的可能是一个占比，你用饼图更好的呈现。然后有可能还有一些组合图什么的。所以他是没法写死的，因为你不知道会议纪要里会有什么样的东西，所以就是需要用一个类似于agent的方式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我当时是自己完全y coding，把这些图表的工具用开源的下来，每个都注册成一个工具。然后当时是用的是OpenAI的agent SDK做的这个功能，然后相当于说给这个agents在写prompt。然后每步调用工具的时候也都有一个调用工具的一个要求，包括这个工具本身的input function，input skimmer的一个定义。其实我之前也都不懂，我也不相信自己能做出来。但领导当时也是觉得说，相信我的学习能力，然后也给了我时间去尝试。然后尝试了几天，可能这个东西就做出来了，跑的还不错。这算是我第一个agent&#x27;s feature agented demo，我自己从头做的，然后我觉得体验还是很好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那通过做这个项目，你对AI产品开发又有了哪些新认识呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不要害怕AI能教会你任何东西，只是需要的时间跟学习的一个方法。我现在基本上遇到一个我不会的领域，我学习的方法是让AI先给我一个脉络，然后对于这个脉络里的每一个节点给一个大致的描述。因为我是一个偏直觉思考的人我需要从直觉上先了解这个东西是什么。然后对于每个节点让他再给一个最核心的学习资料。比如说它可能是一个youtube视频，或者是一个论文，或者是一本书，或者是一些网上的文章，大神的文章。然后我去做一个快速的阅读之后，大概就知道这个领域是怎么回事。然后对于我需要去深入了解的东西，我才会去跟AI进行对话。然后cloud desktop，它有问用户问题的那个工具那个功能。我就会说每次我过完一个节点，我就会让cloud出几道题考我一下，看我有没有学会，没学会的话让他再讲一下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们聊聊你在工作之余有什么兴趣爱好，有没有什么特别喜欢的活动来放松自己呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我是一个特别喜欢创作的人我在初中的时候会当时流行文青，会写一些诗文章什么的。然后高中时候开始做做歌，高中和大学做了很多歌。然后现在我是刚做了一档自己的播客，叫otherwise他山之域，然后做这档播客的初衷是我觉得现在有个逆全球化的趋势。但是我坚信说人类的智慧是在交流中得到1加1大于等于四的效果。就是两方都得到了对方的信息，然后又产生了新的想法，所以是一加一大于等于4。我是想推广这个事情，把中国的东方的智慧带到西方，然后再把西方的知识通过访谈西方经济的方法带回到东方，做这么一个类似于桥梁。然后我是最近刚在小宇宙上线这个事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你之后打算邀请哪些领域的嘉宾？</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我自己是希望邀请两位嘉宾，一类是西方的在科技前沿的年轻人。因为我觉得如果你对科技感兴趣，然后你对中国不感兴趣，这个事情是不太可能的。然后我希望利用我自己的中国的背景，把他们的声音传回国内，再把国内的反馈传给到他们，达到一种沟通的效果。另外一类就是在美国的华人和国内的年轻人，尤其是这种刚进入职场或者在学校里面的。因为我是相信年轻人利用AI这种特别高杠杆的科技，是能做出来很好的东西。就算不是AI未来有量子计算，有生物医药、基因编辑、脑机接口这些新的科技领域，我觉得都是会对社会产生非常大的影响。而年轻人是一定会在这中间有一个特别大的作用，所以我希望去访谈他们。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你有没有开始邀请这些嘉宾呢？有没有遇到什么有意思的反馈？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我刚刚做了第一期，我现在在尝试邀请其他嘉宾。如果我的听众朋友里有朋友觉得自己有很想分享的东西，欢迎发邮件给我或者小宇宙加我的听友群联系我也可以。我的联系方式是在小宇宙的详情里边都可以看到。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>宣传做的很到位，说不定很快就能收到很多听众的反馈和报名了。你对未来的节目内容有没有一些大致的规划方向？比如想聚焦哪些具体的科技话题之类的这。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是一个很好的问题。虽然我现在是从播客起家，但我长期是希望做一个媒体。这个媒体是同时有视频博客和文章。因为我不希望大家对我的东西是泛泛一听，我希望大家能在我的东西里边感受到娱乐，同时又获得一些启发。所以我想做一些类似于专题的事情。比如说我这个月所有的媒体的内容都是关于脑机接口，然后我访谈的嘉宾也是脑子接口这个领域一顶一的专家。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个规划很全面，多种形式结合能满足不同受众的需求，脑机接口这个专题就很吸引人。你有没有想好第一期专题节目先从哪个角度切入呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得这个是长期的事情，因为我现在还没有剪辑方面的团队，然后我自己对视频剪辑不是很擅长，所以我是希望先从博客开始，然后慢慢拓展到各个领域。然后这个专题也不一定是从脑机接口开始，可能脑机接口、基因编辑、生物医药、量子计算、区块链、AI这些都可以。但是我希望它是有一个脉络在的。就是对听众来讲，我不希望我的每期播客是或者每期媒体是用完几次的。而它是一个概念，它是一个系列，就跟你看完一部好的番剧一样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那样的感受从播客慢慢拓展，是个很踏实的做法。想好怎么给这些不同专题理出一个清晰的脉络了吗？比如按照科技发展的时间线或者应用场景之类的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还没有你能给我一些建议吗？你那么厉害。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以按技术的关联性来规划。比如先做AI，它和很多领域都有交叉，接着做和AI结合紧密的脑机接口，再到量子计算这种能为AI提供新算力的，或者从对生活影响的角度，从近到远来排像生物医药，先讲它和健康息息相关，然后是区块链这类对社会结构影响稍慢一些的，你更倾向哪种思路呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我感觉这些都是偏表层的联系，我希望是偏深层的联系。因为听我播客的听众是会很年轻，很全球化，很这种科技乐观。所以我是希望说这些科技怎么样能帮到他们，或者给到他们启发，或者这些科技背后的系统有什么关联性，从这个角度去进行一个节目的安排。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以从这些技术的底层逻辑入手，像他们都离不开数学算法和数据处理。先做一期关于这个的科普，然后讲讲不同技术在解决实际问题时思路上的共同点和差异，比如AI和量子计算在优化问题上的不同方法，再深入到他们对人类认知和思维方式的影响。像基因编辑可能改变我们对生命本质的认识，脑机接口则影响我们对意识和交互的理解。最后探讨这些技术融合后可能创造的全新未来，给听众描绘一些激动人心的愿景，也鼓励他们思考自己在其中的角色。这样的脉络你觉得怎么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得挺好的。然后你刚刚提醒了我一点，就是为什么我说要多个媒体而不是只播客？因为我觉得很多技术的讲解在教科书上是非常不利于人类去进行学习的。因为人类其实是对于视觉的理解会高于只有文字和音频。它应该是一个多模态的一个输入，就跟模型一样。然后像AI，量子计算、脑机接口这些东西。我觉得凭借现在的技术，我去进行一些动画的制作，包括使用一些可视化的方式，能更好帮听众去理解这些技术背后的一个逻辑。所以我觉得是一定要有的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>没错，视频能让抽象的内容变得直观，动画和可视化肯定能大大提升听众对技术的理解。你有没有想过自己学一些视频制作技巧，或者找一些擅长这方面的合作伙伴呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>笑死别骂了，再学了，再学了，但是我也想找一些专业的人我觉得可能大家一块儿合作更快。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你可以在相关的专业论坛、社交媒体群组找找，或者问问身边做创意工作的朋友有没有推荐，说不定很快就能找到合适的伙伴。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是的，如果你是这样的人才，然后你对我的节目很感兴趣，希望加入我的团队的话，欢迎在小宇宙的详情找到我的联系方式，来加到我，我会非常感谢。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>咱们聊聊你在播客里打算怎么和听众互动。像设置问答环节或者根据听众建议来确定某些专题内容之类的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我其实是很希望获得听众的反馈的。你像我在小宇宙的节目详情里有我的听友群，然后我有自己的即刻。然后我自己是经常在听友群里边跟大家互动，听大家的反馈。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为我觉得和听众互动能让节目更贴合他们的需求，对吧？那在互动过程中有没有收到过特别让你印象深刻的反馈呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实第一期节目有一个反馈，我的印象蛮深刻的，就是一个女生还在上学，然后我们第一期是讲bell hiking，他用第一期节目里的技巧去进行这些尝试，然后觉得都蛮好，对自己的生活确实有一个改善。那这个事情我觉得其实就是我希望达到的效果。我是希望通过自己的节目再让大家娱乐之余，听故事之余，也能获得一些有用的知识，然后确实让自己变得更开心更好。说到这个，你觉得我的博客有什么问题或者能怎么样做的更好吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以在节目里多设置一些互动环节，向邀请听众分享自己的故事，或者针对节目里提到的技巧展开讨论，还能定期做个总结，把听众的反馈和建议整理出来，让大家知道你很重视他们的声音。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>谢谢你我觉得都是很好的建议。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你有没有想过做一些线下活动，进一步拉近和听众的距离？</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得长期肯定是有的，但是短期不是为了这个节目本身，而是为了这些嘉宾和我们的听众朋友。我觉得播客他是一个很亲密的媒介，因为它是声音自带情感。这种嘉宾跟听众之间的面对面，大家去见面去交流，可能能更深让这个内容得到一个传播，然后让大家更了解对面真实的状态、心理和整个的一个氛围。我觉得这样能促进我的让思想交流的愿景得到实现。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个想法太赞了。线下活动能让大家更有参与感，那种面对面交流的氛围是线上没法比的。可以先从一些小型聚会开始，比如主题分享会，让嘉宾和听众能充分互动。你有没有设想过第一次线下活动的主题呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个太长远了，我暂时还没想过。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>接下来几期播客的内容方向，你有想法了吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实说有也有，说没有也没有，因为主要是看我能请到什么样的朋友来上我的节目，我肯定是有一些期望，但不能说都能实现。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你最希望邀请到哪些领域的专家？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>和人未来生活的领域息息相关的专家。比如说最近航空航天这个火箭，我想让专家给听众朋友介绍下这东西为什么重要。好，希望这次的多包队友的访谈能让大家对了解我做这个节目的初衷，这个节目我们想做的事情有一个帮助。我们下期再见。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>拜拜，期待你节目越做越好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>节目的最后，我想分享一首基于豆包我访谈留下的感受相关的一首歌曲。希望这首歌曲能要么帮你开启愉快的一天，要么帮你在结束愉快的一天开启舒适的一个睡眠。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>You forget his name by noon, and he solves the puzzle room time, any shoes on the hall floor, big thoughts hiding behind the door, he can count the right side and get lost and wear socks. Hide smart and wait. That sa bright past.</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:38]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>D, in ways that make you ask, he&#x27;s a little. Ark sy room. Takes the dark apart any on that.</p>]]></content:encoded>
+            <pubDate>Fri, 15 May 2026 00:03:21 GMT</pubDate>
+            <guid>6a065d601b7bd502952c7536</guid>
+        </item>
+        <item>
+            <title>EP01 张一鸣：真正的健康生活是不练肌肉、不吃早餐、正确呼吸</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/69f3db045390b7cc9286fc85</link>
+            <description>💰养生等于变富！巴菲特90%的钱都是80岁之后赚的
+有科学基础的养生，有一个专有名词叫“biohacking”，也即生物骇客。
+可能你听过“换血富豪”Bryan Johnson，他对于自己的一切身体指标都有专业团队监控、吃的东西严格到克为单位、甚至和自己的亲儿子换血……将biohacking做到了极致。
+但对于普通人，我们不需要这么硬核的操作。一些简单的、甚至是零成本的小技巧，都能让我们活得更健康。而AI，让这件事情更加简单。其中一些技巧甚至是反直觉的：不练肌肉、不吃早餐、如何呼吸…
+希望这些有用的知识能帮到大家，等大家的repo了。
+🎧话不多说，enjoy the show～
+【🖼️ 关于频道】
+这是一档相信年轻人、科技、全球化的播客。我们的做法是找到有趣的人，聊聊对你有用的事儿。
+目前频道在起步阶段，欢迎大家多多反馈、评论、转发，对我们会有很大帮助～
+【🦈 主播】
+陈惑仔Harry，Plaud AI产品经理，OtherWise他山之玉主理人
+【🏆 本期嘉宾】
+张一鸣Neo，Meta Machine Learning Engineer, 奥赛举重运动员，biohacking公司DaoBrew AI创始人
+DaoBrew AI官网 https://daobrew.app/
+【📮 想找我们聊聊～】
+邮箱：haonan.chen_666@outlook.com
+进微信听友群：1140428509
+即刻｜小红书：陈惑仔Harry
+【🤔 不确定会听到什么？】
+00:02:37 | 为什么大厂打工人总腰酸背痛？力量训练前，先练练「脚」
+地基歪了，房子怎么修都没用。一个只需一条毛巾的极简练脚法，找回正确的身体力线
+00:05:15 | 跳过早饭，让一天的精力更持久
+你可能不是饿，只是胰岛素在坐过山车。探讨 16:8 间歇性断食（Intermittent Fasting）背后的原理
+00:10:20 | 进食顺序的玄机
+蔬菜 ➡️ 蛋白质 ➡️ 碳水。为什么吃苹果千万别削皮？
+00:11:39 | 从身体到心理：裁员潮下的焦虑，用神经学来破解
+打工人总是焦虑？一个不经意的糟糕坐姿，让人陷入无意识的焦虑
+00:14:11 | 适合打工人体质的免费 Biohacking
+普通人最强大的抗压工具其实是——专注5分钟的呼吸
+00:17:36 | HRV（心率变异性）到底怎么看？
+心跳越“不稳”，说明越放松！读懂 HRV 这个关键指标，了解身体对压力的真实适应能力
+00:20:41 | 极简呼吸干预指南：应对「极度焦虑」vs「只想躺平」
+压力的形状各不相同，呼吸法也要对症下药：
+- 太焦虑/马上要开重要会议？ 试试延长呼气的 4-7-8 呼吸法
+- 周末感觉身体被掏空、毫无动力？ 借鉴喜马拉雅山上的「灼火瑜伽」，用气泵般的短促呼气瞬间提劲
+00:26:08 | 呼吸调节的底层生物学原理
+压力激素（皮质醇）并非绝对的坏。揭秘呼吸是如何直接作用于副交感神经，从而实现自我 Hack
+00:30:59 | 当中医把脉遇上 AI：用机器学习捕捉压力的形状
+中医把脉登上了《Nature》期刊。如何结合脉象数据与 AI，提供短至3分钟、千人千面的精准呼吸指导
+【📖 延伸阅读和相关术语】
+喜马拉雅“灼火瑜伽”体温调节研究 (1982)
+发表在《自然》（Nature）杂志上的经典论文，通过严谨的数据证实了冥想者确实能够通过特殊的“灼火呼吸法”，在极寒环境下大幅度提升自身的手指和脚趾体温
+计量中医学诊断文献综述 (2021)
+这篇医学综述总结了多年来的脉搏波谐波分析，并用数据证明：患有代谢/消化系统疾病（如糖尿病）的人群，其脉搏波中对应中医“脾经”的特定频率（第三谐波）会呈现明显的减弱，直接量化了脉象与脾胃的关联
+斯坦福大学 5分钟呼吸干预研究 (2023)
+神经科学家 Andrew Huberman 团队发表在《Cell Reports Medicine》上的研究证实，每天仅需5分钟的特定呼吸训练（尤其是强调长呼气的循环叹息法），比单纯的冥想更能显著降低压力并改善情绪
+* Intermittent Fasting (间歇性断食 / 16:8 断食法)： 一种将每天的所有进食压缩在一个固定时间窗口（如8小时内），剩余16小时只喝水或黑咖啡的饮食策略，目的是让肠胃休息并消耗身体储备脂肪
+* Autophagy (细胞自噬)： 人体在断食或饥饿状态下开启的“废品回收站”机制，细胞会自我吞噬并清理掉内部老旧或受损的垃圾，从而实现身体的自我修复与抗衰老
+* Insulin (胰岛素)： 身体中负责搬运血糖的激素，当我们吃下精细碳水（如奶茶、白米饭）时它会飙升，而它像过山车般的大幅波动，是我们饭后犯困、且很快又觉得饿的罪魁祸首
+* Sympathetic vs. Parasympathetic Nervous System (交感神经 vs. 副交感神经)： 人体神经系统的“油门”与“刹车”——交感神经负责让人兴奋、紧张；而副交感神经负责让人放松、休息和消化
+* HRV (心率变异性, Heart Rate Variability)： 衡量你心跳间隔时间变化规律的指标；这个数值越高，说明你的身体越有弹性，对不同压力的适应和恢复能力越强
+* Cortisol (皮质醇)： 俗称“压力激素”，它在早晨能帮你清醒，但如果因为长期工作高压导致它一直居高不下，就会引起失眠、暴饮暴食和免疫力下降
+* Vagus Nerve (迷走神经)： 人体最长的一组神经，是副交感神经系统的“高速公路”，我们只需要做几个深长缓慢的呼气，就能直接激活它，给大脑发送“我很安全、可以放松”的信号
+* Tummo Meditation (灼火瑜伽 / 灼火呼吸)： 一种结合了冥想与短促有力呼气的古老练习方法，能迅速拉满交感神经的活跃度，让你在萎靡不振或极寒时，瞬间像打了气泵一样充满能量</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>本期为《Otherwise他山之玉》第一期，主题是 biohacking（生物骇客）：用科学、低成本的方法改善身体与心理状态。嘉宾一鸣（new一名）是 meta 的机器学习工程师，工作之余参加奥林匹克举重比赛，并正在进行 biohacking 方面的创业。对话从久坐腰疼、举重受伤、足部功能训练，延伸到 16:8 断食、胰岛素与进食顺序、呼吸对交感/副交感神经的调节、HRV、中医脉象数据化，以及他正在做的短时针对性呼吸产品。</p>
+<h2>关键要点</h2>
+<ul>
+<li>
+<p><strong>身体问题先看力线与足部功能，而不是先练肌肉。</strong> 一鸣认为久坐人群的腰疼、头疼常被归因于“练背不够”，但更底层可能是力线问题：“你想象一个房子，如果它地基歪的话，你怎么去再弄来弄去的话，它都会感觉是歪的。”他给普通人的动作是：脱鞋、脚后跟抬起、大脚趾压地抓毛巾，左右脚各 1 分钟、做 3 组，重点是感受足底、臀、小腹连成一条线。</p>
+</li>
+<li>
+<p><strong>举重重伤与“去重量”后的反弹。</strong> 他 2021 年备赛时“只会加重量”，导致 L4L5 腰托，约 9 个月到一年完全无法训练，至今仍会偶尔复发。后来他不再一味加重量，只练基本身体功能，抓举反而涨了约 15 公斤。</p>
+</li>
+<li>
+<p><strong>不吃早餐/16:8 的个体实验。</strong> 他称自己试过后“一天的 energy 更 sustainable”，但不认为吃早饭一定不好，也不建议不吃早饭去 hiking。关键不是硬饿，而是在进食窗口吃得更健康、水喝够，并给身体适应期；非进食窗口吃东西反而可能“越吃越饿”，他举例早上训练前吃香蕉后立刻更饿。</p>
+</li>
+<li>
+<p><strong>胰岛素平稳比“吃几顿”更重要。</strong> 他提到蛋白质也会刺激胰岛素，蛋白粉后容易饿即是例子；目标不是让胰岛素不波动，而是避免奶茶式过山车。进食顺序上，先蔬菜、再蛋白质、再碳水有道理，膳食纤维可减缓糖吸收；吃水果比喝果汁好，苹果、梨不必削皮。</p>
+</li>
+<li>
+<p><strong>如果只选一个 biohacking 入口，他选呼吸。</strong> 理由是 3 到 5 分钟就能在会议间隙执行，“非要选的话可能选个呼吸”。放松型呼吸可拉长呼气，常见 4-7-8：吸 4 秒、停 7 秒、呼 8 秒；研究上每分钟 4.5 至 7 次完整呼吸 cycle 有利于放松。需要提神时则用短促有力的 fire breath，把注意力放在呼气上，吸气自动发生。</p>
+</li>
+<li>
+<p><strong>HRV 反直觉：不稳定反而可能是好。</strong> HRV 是心率变化率，高意味着心率能随环境实时 adapt，压力较小；但它不能替代本体感受。他更强调“压力它其实是一种感受，它是有形状的”：一种是晚上睡不着、交感过度兴奋的 overdrive；一种是有劲使不出、身体紧绷；一种是被掏空、什么都不想做。不同“形状”对应不同呼吸干预。</p>
+</li>
+<li>
+<p><strong>呼吸通过迷走神经调节状态。</strong> 他把迷走神经比作副交感神经的“执行公路”：副交感是功能性系统概念，迷走神经是解剖学称谓，约 75% 到 80% 的副交感纤维行走在迷走神经中。皮质醇也不是越低越好，而是需要在该高时高、该回落时回落；呼吸可激活副交感，让长期 coding、老板 PUA 造成的压力慢慢消散。</p>
+</li>
+<li>
+<p><strong>创业方向是“短时、针对性”的呼吸干预。</strong> 他认为传统冥想半小时不现实，而呼吸应随身体压力感受实时变化，调整呼吸时长比、深度和形态。他正在做 AI 呼吸产品 WWAI，并与国内做脉象的公司合作，称有约 20 万例已标注数据，合作方包括省中医医院专家。</p>
+</li>
+<li>
+<p><strong>中医脉象正在被机器学习和论文验证。</strong> 他提到中医寸关尺、九种按压力对应的脉象知识难以传承，但 2022 年及之后 Nature 上有三四篇脉象论文，其中一项把脾经脉象与消化系统关联。他认为脉象比 HRV 单一数字更能对应身体当前状态，这也是其产品数据基础。</p>
+</li>
+<li>
+<p><strong>biohacking 不必神化。</strong> 对 brian Johnson 式每年数百万美元投入，他认为很多是“nice to have”，普通人不需要；“你本身就很厉害，只不过你需要把这种状态调用出来。”呼吸、体态、进食窗口这些低成本手段，已足以让人回到该做的 track 上。</p>
+</li>
+</ul>
+<h2>独家细节</h2>
+<ul>
+<li>
+<p><strong>录节目前的 30 秒呼吸。</strong> 一鸣说上台前会紧张，录播客前“去洗把脸，让自己静下来”，做了约 30 秒的呼吸，感受是“我有点紧，我怕我说错什么的”，并用“It's OK to have”来描述接纳这种压力。</p>
+</li>
+<li>
+<p><strong>投资人 pitch 前只有 2 到 3 分钟。</strong> 他回忆公司刚做重大 pivot、东西很新时去见投资人，非常紧张，而可用时间只有 2 到 3 分钟；他用呼吸在极短时间内把自己调到可执行状态，认为这种“很安全的 hacking 方式”非常 powerful。</p>
+</li>
+<li>
+<p><strong>meta 裁员潮的内部信息。</strong> 他提到“5 月 20 号这个裁员的事情”，称“mac 内部已经宣称了要裁 10% 的人”，并明显感受到周围压力变大；他强调裁员不是一家公司的事，而是裁员潮，尤其在美华人还叠加身份问题。</p>
+</li>
+<li>
+<p><strong>20 万例标注脉象数据与合作网络。</strong> 他透露创业项目已积累约 20 万例标注数据，合作方包括国内专门做脉象的公司，以及省中医医院专家；这些数据使用“in nature 验证过”的方式标注，用于更精准判断身体状态并做短时呼吸干预。</p>
+</li>
+<li>
+<p><strong>亲测 bulletproof coffee 风潮。</strong> 2018 到 2020 年硅谷兴起 bulletproof coffee（咖啡加黄油和椰子油，类似酥油茶），他出于好奇尝试，初期有身体不适，但之后感觉“有很多 sustainable energy”；这也是他接触不吃早餐/断食的起点之一。</p>
+</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>很多大厂商的人可能年纪很轻，他会有很多身体的问题，我也有腰疼头疼，对，可能是你的绞肉问题。或许不吃早饭能让你的，比如说你是个工程师，你的一天的energy更sustainable。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个好像有点神奇。不稳定反而是好。就比如说我跳的心跳的不稳，反而是说明我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>放松对它是你心跳的变化率。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我可能时间精力就够我好好做一个，你觉得我做哪个这个收获是最大的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>三个都很好，非要选的话可能选个呼吸。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>同学你好，欢迎收听。Otherwise他山之玉。他山之玉是一档聚焦于年轻人科技全球化的博客。我们在世界范围内找到有趣的人，聊聊对你有用的事儿。今天我们的主题是biohacking生物骇客l hacking，是指在日常生活中用科学的、低成本的方法生活，让身体和心理都更加健康。今天我们请到的嘉宾是张一鸣new一名是meta的机器学习工程师，工作之余他也是一名奥林匹克举重比赛的选手，参加过美国洲际的举重比赛，目前他在进行biohacking方面的创业。让我们来听听他分享了哪些养生小技巧吧。Otherwise他山之御第一期三二一开拍。然后今天我们请到了请到的嘉宾是一鸣，一鸣非常厉害，是啊即使meta的工程师，自己平时也是一个运动员，然后在这个bell hiking这方面有很深的一个经验。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一鸣可以简单介绍一下自己。好。对我其实我副业在卖它，我是一个兴趣还有很多，做的事很多的人，然后感觉别人看来可能事情太多太杂，也不知道我怎么survive的。其实秘诀就是by hiking。运动员这一块的话，其实我是对我是对奥林匹克举重的参加过一些一些这种state competition。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你的最好成绩是多少？最好成绩的话，我应该是79公斤级的时候，93公斤的差距，然后117的挺举。对，大家可能一想到，如果是运动的话，可能大家需要先去练肌肉，把自己练得很好。然后我的很多工程师朋友们，大家可以知道像大很多大厂上班人可能年纪很轻，他会有很多一些身体的问题，我也有腰疼头疼。对对对，然后这些其实大家都会忽略一点说，可能我是不好去练一下背部肌肉或者让自己更挺拔。但是大家很多忽略一点是，其实可能是你的绞肉问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个能不能详细讲一下？因为我自己也上班也久坐。对，然后我这有时候也腰疼，肩颈不舒服。我一般就是跟一些B站的一些跟练视频，我可能跟练一下我感觉会好一点。那可能过一两天他又会又疼又得练。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:51]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对这个身体的不适，其实是你可以认为是身体它的stacking，它的ligament出了问题。对，然后人的立线是起于脚的，如果找到跨这边危险不对的话，就容易让人歪斜。你想象一个房子，如果它地基歪的话，你怎么去再弄来弄去的话，它都会感觉是歪的。这样身体也会一直在传，会出现各种各样的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个时候人去如果说我去练一些力量训练，我不说力量训练不好，因为我自己就是练力量训练。但是如果你在一个本身可能pass就不太好，体态不太好的情况下去练一些东西的话，可能会加剧这种不良的体态。明白一个简单的例子是我以前练举重，我好像是21年那会儿大伤过一次。我记得我当时就是只会加重量，去我心想说肌肉练多一点，然后这样会让我这个更好，在我重量级里面更更competitive。对，然后发现我的我的整个我的腰L4L5那块，他直接腰托。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是腰椎吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还是腰椎？对，大概有九个月到一年的时间。对，就完全没有办法训练。然后包括到现在的话，它甚至还会经常有段时间会复发一次，但是没有那么严重了。然后我当时就想着可能我再也没法去用了，结果后来我去关注到你的身体的一个最基本的就是脚这个地方用，包括我不仅就是在那个之后的话，我可能没有说再去练，但是我只是通过练一些这些基本身体功能，没有加重量，我的抓举长了大概有15公斤左右。明白。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得你这个非常专业。但就是对于比如说普通人，然后他现在可能有一个需求，就是说我在大厂上班或者我上学上课，这个做很久，我不舒服，我想运动，然后运动来帮大家帮我更健康的生活或者学习。你说练脚的话，有没有什么普通人可以实操，然后你立马能见到效果的这种练法或者这种技巧。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得特别简单的是你找一块毛巾，你把鞋子脱掉，把脚后跟抬起来，用你的大脚趾一定要压住地，这样去抓它。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是相当我把我的脚变成一个拢起来，中间拢起来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，然后用大脚趾去把这个毛巾勾回来，然后这样给它直接release，这个会让你的脚的跨离线。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>变得越来越比如说普通人每天一组多少个，练几组，然后多长时间能见到效果。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>要特别focus。比如说一分钟的话，你就不用数数，左右脚各一分钟，这样子算一组。我们可以左右脚变三组。对，一定要focus去想他身体的一种感受。对，感受到你的足底、你的臀、你的小腹这边有一个线连起来。对它这个效果就基本就有了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家注意听这个知识点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且很容易操作。然后另外一点的话，我觉得特别controversial一个事情，就是我们从小被教育你一定要早饭。对，但其实我想说一个，或许不吃早饭能让你的，比如说你是个工程师，你的一天的energy更sustainable。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个好像有点神奇。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个是我发现一点，就是很多朋友们他们吃早饭，早上吃一些东西碳水之类的，或者他可能更容易饿，或者说他会觉得有的时候自己需要去吃点高糖的东西。对我不是说吃早饭一定不好，但是不吃早饭有一个好处是我们都听说过这个international investing。一个一六八的断食法，16 16 8断68断食法。就是说你吃东西的window限制在8小时之内，然后其他的时间你只喝比如说水咖啡茶这种零卡的东西。对它的好处是拿我自己来说，我就是我觉得我特别的energetic。大家可能觉得我因为我是有练一些这个专业的sports，但其实不是像我在练这个之前的话，我有试过。就是我跟大家一起出去hiking的时候，我早上不吃东西走气脉的话，感觉不是任何问题。当然这是我不建议大家不吃早饭去hiking了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>相当于说你不吃早饭，你可以走个10公里.</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>十多公里差不多。它其实是开启了你身体消耗脂肪的一个通道。说起这个，如果大家在减脂的话，如果你可以试试这样的一种方式，对，可以让你减脂的时候，你也不用去拒绝一些就是你觉得很有诱惑的东西。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个能不能讲一下你刚开始是怎么接触到这个断食的，当时是有什么？比如说权威的一些数据，或者你听到身边人的例子，然后你让你觉得这个东西行。因为这个感觉好像跟我们知道的这个吃，因为我们一般都说是三餐一定要吃，对吧？早餐不能少，对不对？这个还是蛮不一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，这个应该是2018到2020年那会儿，就是兴起过一个也是硅谷这边有一个浪潮，叫做bulletproof coffee。发糖咖啡就是咖啡里面加的这个黄油和椰子油，有点像我们的酥油茶。OK他就是说你早上他但他那个就是相当于一个简化版，不吃早饭，你把一个高脂东西加上咖啡因摄入进去，这样你可能会更充足，你可以消耗你的脂肪。当时是有一波这样的所谓的风潮的，我当时很好奇，我就试了一下。然后没想到一开始的话确实会有一些身体上的不适，但试用之后的话，我会觉得我身体就是我我有很多sustainable energy这样。大家作为一个工程师的话，你一天比如说写代码或者怎么样的话，你觉得你精力就会更更持续更充沛。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以其实不吃早饭的话完全不会饿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不吃早饭你得习惯，并且你在你的不是饿你自己，而是说你在你的这个进食的窗口，你的午餐和晚餐你吃的比较健康一些。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>像普通人来讲，如果他是比如说需要一个适应的话，这个大概怎么适应比较好。比如说是逐步的减少，还是我吃点什么别的，还是我怎么来来操作这个东西。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一定不能在这个非进食window里面吃东西，这样的话其实越吃你会觉得越饿，很有意思。比如说有的时候早上11点，我觉得还能再坚持一会儿，12点吃饭。然后这个时候我说我要去训练我吃个香蕉，然后吃完香蕉的话我觉得我特别饿。我现在需要吃顿饭才能练，不然的话我可以直接去框框举个对举举几下。然后其次的话就是一开始的话给自己一个适应期。如果你不吃早饭的话，你需要保证你的你吃的饭的东西质量比较高。对，然后水要喝够，其实别的我觉得就还好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以其实就是说我一天需要的营养还是那么多，但是我可能把这个营养从分到3顿变成分到两顿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，给自己一个不现实的窗口。这个就像是他们说叫细胞自噬，一种88 hiking的说法。对，让他自己去把自己一些已经损伤过的修复掉，这样的话对你身体会有会会更sustainable。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那那我我我有一个这个操作上的一个小问题，你看8小时进食，16小时断食对吧？那我如果把早饭放在早上十点，晚饭放在晚上六点，好像8小时内也能吃三餐，这种可以吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>也没问题。但是这个区别就是只要你吃饭的话，胰岛素就会有一个波动。就是对大部分来说，我们吃这种东西，它胰岛素波动之后的话，它相当于会刺激你的你这个身体的吸收代谢，它就会停止细胞自噬。所以我说的所谓的不吃早饭，就是你吃东西的这个点越少越好。对你让更多的是让身体处于一个自我的修复的这明白。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我理解一下，就是说细胞自噬是细胞自己的一种功能。但是如果你吃饭的话，吃碳水就会有胰岛素，胰岛素会阻断这个功能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实吃蛋白质也会有胰岛素，吃蛋白质会有胰岛素，对，这个也挺有意思的一个事情。大家会不会觉得有健身的朋友喝蛋白粉，然后突然感觉我好饿。这个就是越精细蛋白质它会有促进胰岛素的生成，这也不是一不一定是个坏事，它会让你身体吸收这些营养。对，但是我们不希望它一直在这个波动中。比如大家点杯奶茶可能觉得这个很满足，但是喝完之后过两小时就饿了。因为你一早就像过山车一样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以其实最好的状态是说就是有胰岛素来促进营养的吸收，但是它不能波动太剧烈，就得尽量平稳，是这个意思吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，如果说你的目标是比你的工作是一个倒地工作者，对，然后你是一个做一个安engineer这样子的话，你可能希望你一天的这个精力更sustainable。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以就是普通人的话，其实胰岛素是比较平稳比较平稳。是的，这个其实我自己还看过一个说法，不知道对不对。就是说吃饭的时候好像是建议先吃蔬菜，再吃蛋白质，再吃碳水。这样说是蔬菜先吃的话，它不是有膳食纤维吗？能在这个肠道肠胃里面形成一个种类类似于膳食纤维的网。这样你在吸收蛋白质跟吸收碳水的时候就比较平缓，相对于说有一个类似于漏勺这种感觉。对，我不知道这是不是是这个说法。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个是很有道理的。就比如说大家如果想吃水果的话，水果里面糖分很高。其实对，但是你吃整体的水果比单独我这要强很多。就是因为膳食纤维它能够让让你减缓你对这个糖的吸收，把你的smooth的胰岛素曲线。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个是不是比如说我吃苹果，我也不应该削皮儿，因为它皮儿里面有什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是是是吧？可以对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家记住，吃这种苹就是苹果水梨这种不要削皮。然后我们说回来就是嗯你看我们刚刚说的这个健身的话，其实应该先练这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>身体的功能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>先练脚是吧？先练身体功能，然后早餐的时候不应该吃早餐，或者说早餐应该吃的更更晚或者更更健康，对吧？那你觉得能不能给大家直观的说一下，这两个对你的生活都带来了什么样的一个效果？就是一种比较显著的，然后是大概多久能见效？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这样IC其实我觉得它最短可能一个月就会见效这么快。至于身体的功能，可能你练1两三天就会见效。OK他对你的整体提升的话，就是大家可能觉得biohacking是by hacking。我个人感觉就是说你通过身体的一系列骚操作，让你的整个人的状态整体是有一个拔起来的感觉。对，那其实对应到我们的生活，因为最近也在裁员，大家可能会比较焦虑。对对对，我想的就是你通过自己的一些调整，然后让你的这个心态会更稳更好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个我觉得有个特别有意思的一个转变，是说我们从深身体的健康转到了心理的健康。可能我们好像之前没有太多的，反正我自己没没有没有太多这方面的知识，就是说身体跟心理的一个对应的一个关系。所以这个你们就讲一下，比如说你是怎么去把身体跟心理对应起来的。然后比如说你刚刚讲的这两个他对身体的影响，我们可能已经讲到他对心理的影响大概是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实大家应该都知道这个交感神经和副交感神经。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可能有同学不知道，你稍微介绍一下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>稍微大概就是说如果大家知道这个，你会有一个坏到fleet粘火烧的状态，我们非常兴奋。比如说你要升职加薪了，这种情况下可能交感神经会特别激活。大家晚上睡不着觉，刷手机的时候，也是交感神经过度兴奋了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>副交感神经是会让你整个人放松舒缓下来。那这个状态的时候，其实就是很多人现在人缺少的，因为它的交感会过度激活，那这个和身体怎么对应起来呢？其实比如大家看到假设你给我写大牌一天，然后我是这样的一个体态姿势，它会导致我的其实我的呼吸是被我的胸廓这样是压缩的对，然后整个人我的part也不对它就导致我会一直刺激我的交感神经。副交感神经在你的背后，如果你的呼吸不到位的话，它没法激活你的副交感神经。可能一个很小的姿势的一个改正，就能让你的一个神经激活，或者一次呼吸的变长，就会让你觉得我我我我有anker我能静下来了。这个时候其实你就会没有那么焦虑，没有那么去想到一些如果裁员的话我会有什么样。而且而是可能更能关注到当下的这一秒。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白，我理解一下，首先负责可能身体跟心理的连接的是我们的交感神经和副交感神经。交感神经是这种让人保持兴奋，保持激活。然后副交感神经是让人保持放松，保持轻松。然后我们如果是在比如说我们有一些离职，或者工作中的压力，或者是学业上的升学的压力，考试的压力。其实需要的不是激活交感神经，而是我们要激活副交感神经来减轻这个压力是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，说到减轻压力，其实大家怎么看这个压力本身这个东西我就觉得压力它其实是不可避免，一定会存在的。但是我们要学会与它共处，对，而且所谓减轻压力也没有那么困难。我觉得其实大家对bio hiking这个词可能会有一个觉得这很高大上。是的，就brian Johnson.</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家知道他，就是那个换血富豪就花了跟儿子自己儿子换血是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他好像每年three million的钱花在biohacking上。面对我们300万美金，三百美金我们我们学不了这个。但是其实的你并不难，可能你专注自己的体态，专注自己的呼吸就行。我觉得呼吸是一个很神奇的通道。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为它我觉得不然招的这块我想补一句，因为我最近在微信的视频号老刷到博爱Johnson，他在卖他自己的东西，你知道吧？对，就是你你这方面其实你很专家，你能给大家科普就是说Johnson其实有哪些是花了冤枉钱的，或者说他这东西其实没啥用。我其实就比如说他换血这个事儿，我就有点奇怪，就是因为人自己本身也有造血能力，他为什么需要去换换血？</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得可能是他造血的功能比较差，干细胞他做的这个事情，我觉得是nice to have，相当于是一个你很有钱的话，你可以做这些事儿。明白。但是我更想说的是，我们其实每个人都有自己去保证你自己的能力。OK就是去注意你的呼吸，注意呼吸。对，而且呼吸可能大家也听过，所谓冥想瑜伽，就是这个呼吸法，你可能要练很久，但是呼吸可能并没有大家想象那么难。我斯坦福有篇研究，2023年的，就是说你五分钟的一个guided breath，你按照他的这个呼吸法去专注你的呼吸，其实就能去对你的压力。比如说看你的biometric data，就会有一个很很好的提高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白，对，就是他这个呼吸怎么怎么定义说他是一个好的呼吸？包括就比如说我做了这个事儿之后，我看到我指标出现了什么样的变化，然后是哪些指标可能是证明我这个事儿做对了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实对说到这个的话，我还想说一件事情，你说我觉得很多指标我们看这个，大家看手表orring什么的，这些指标它其实不能替代你的一个本体感受，它是它确实是indicated的。但是我们如果太过过多依赖指标的话，就是有可能会阻断我们的本体感受。那什么样的是一种比较好的？比如说有研究表明你的呼气的时间越长，其实越容易去激活你的副交感神经，就是呼气时间越长。对，比如说一个长呼，一般的话大家应该听说过这个什么就是four second a second的，然后甚至加了一个什么seven second hold。你这样吸4秒，然后停用7秒，再呼气8秒。这样你可能持续一个几个cycle 3到5分钟的话，你就明显能感觉到身体有一个不错的感受。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个知识点我我我再重复一下。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是吸4秒，吸4秒停7秒。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>hold up然后呼8秒。是的，那我就假设我因为我自己确实肺活量都比较小，我感觉这个好像对我来说已经有点长了，或者我做不到，这个是应该怎么办？比如说我是应该逐步去增加，还是说我就在我现有的这个能做的做到。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得现在我觉得可以，因为它这个本质上它是一个等长的这样一个东西。比如说我们可以吸的时间短一点，呼的时间长一点，尽量延长你的呼吸时间。然后你的气变深，对它是这样的一种效果。至于我们说刚刚就是讲这个，他怎么怎么能感受到我们的压力。对，压力的话大家比较清楚的。现在这个bio matrix，大家如果带这个variable智能这种穿戴设备的话，大家都会知道HRV这个叫做Harry variability。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个中文是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>怎么翻译心率的一个心率的变化率心率变心率的变化率变化率就比如说看你的心率是变得快还是慢。一般来说的话，认为如果它这个数据比较高的话，证明你的心率它是能根据你的身体环境实时变化的，实时adapt，这样会证明你的压力比较小，对，otherwise比较大。这是一个目前我们看很多bio matrix他们的这个variable的厂商他们宣传的。但实际上这个并不低的整体感受。而且人的压力它其实不能被量化，它是一种形状，一种感受的东西。明白。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是这个指标我觉得有点反直觉，就是说它其实不稳定，反而是好。就比如说我跳的心跳的不稳，反而是说明我放松。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对它是你心跳的变化率，对它这个放松其实是有一定的假设的。比如说你现在是刚从一个静息状态，你先去跑个步，去你的心率能一下子拉起来。然后你跑完步之后的话，你又想回到一个安静状态，心率一下就能下来。这个是指它的变化率，这个越高的话说明你越adaptable。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是说我的心率在不同的情境之下，能随着这个情境去调整。是的，然后这个东西是好的，是说明你很放松。对，就比如说其实健身的健康应该是，比如说我上班的时候我就很，然后到下班之后我就立马就不紧张了。就是最好上班也不用那么早。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>上班也不紧张。笑死。但是对这个大家也知道，就是5月20号这个裁员的事情。对mac内部已经宣称了要裁10%的人我我就在骂他们是其实最近我明显能感觉到大家这个压力比较大，并且这个裁员的话一定不是一家公司的事，它是一个裁员潮。大家如果感受到各种各样的压力袭来，就是我工作怎么办，身份怎么办？尤其是我们在美的一些华人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对在美国我遇到这个身份的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，这个问题他一定是要解决的。但是如果你为了一个问，一直就想着他担忧的后果，而不能放在解决问题本身上，其实这个对你来说并没有什么太大的收益，这是一个没有必要的困扰。了解大家都知道这个东西，但是我来这儿不是讲鸡汤的。我想说的是其实你可以通过biohacking让自己回到你该做的这个track上。而且它不需要很难，它可能只需要五分钟的呼吸就行。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，我举几个例子，比如说我刚刚才我们提到就是压力，它其实是一种感受，它是有形状的。你比如说你会三点睡不着，我管这个是一种光管，我管它叫一个overdrive。压力就可能太兴奋了，你的交感一直拉起来，然后你不管是焦虑还是兴奋，你晚上睡不着觉。另外一种的话就有点像就是你觉得有劲儿使不出，对，身体是一个紧绷的状态，想去做一些事情，但是感觉自己很缓慢，跟不上状态。第一个可能我们用现在的bell marker解释的话，它是心率。第二个可能它就是你的心率的变化率，但是实际上这样一种解释系统，我觉得它并不能解释你身体本身的感受以及你的压力的这种。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我理解一下就是说虽然我们有这些指标，它可能能反一部分，但还是要看自己真正的一个感受。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，是的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以然后你刚刚提到很多次这个五分钟呼吸，但是呼吸是一个很很简单，大家好天生就会的事儿。就是这个用于biohacking的呼吸跟普通的呼吸有什么不一样呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>咱们就说一个实际一点的，比如说大家很正常，如果你在一个倾向很焦虑，我上台之前可能录录夸克之前，我可能在想我要说什么。然后我刚刚去洗把脸，我让自己静下来。其实我做了大概30秒的一个带seco的呼吸。我当时的感受我是有一种stressed这种感受像是我要去说一些东西，但是我现在感觉我有点紧，我怕我说错什么的这种感受。It&#x27;s OK to have.</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，那你做的呼吸方式就是说我需要先把我的呼吸去这个一般研究表明的话，你每分钟做4.5至7次的完整的呼吸的cycle。完整指的是C加呼，对，这个是比较利于我们放松下来的对，像我这种情况的话，我是需要去把我的这个cycle，我的呼吸时间拉长。对，这个时候我的副交感激活和我的我脚感已经很分了。我让他们平衡起来的话，这样的话我会觉得对我说东西会比较自信，比较放松。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>每分钟4.5到7次，相当于说平均一次呼吸的这个完整的流程是15，就9到15次，大概8到15次.</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>15秒呼和吸的比例是有一个大家可以想象一下，这有个参数空间里面有你呼吸的深度，有你呼吸的比例，呼和吸时间占比的比例以及每分钟呼多少次。对那像这些东西，其实我最近有在做一个我在做这个东西，它也是我创业项目的一部分。对，就是说我想去让大家针对自己身体的一种压力感受去做针对性的。因为呼吸它其实是要它要更specific，可能针对到你现在的问题，并且在一个大家都很忙的情况下，我觉得你去冥想个半小时，这个是可能不太现实的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>什么叫针对性的呼吸？是说我通过不同的呼吸方式应对不同。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>的压力感受。第一个就是说我很紧张，我使不出。第二个是晚上你睡不着，但是你很兴奋或者你很焦虑。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我感觉这两种好像都是我们年轻人经常遇到的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>越是这种偏兴奋的它越有用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为它是呼吸上放松是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，让你放松。对。第三种的话就是举个例子，比如说像你开始问我什么都不想做，或者说周末起来，感觉这个周中他压力太大了，被掏空了，感觉被掏空了，我就想躺。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我不想睡觉，我就打开抖音说话，美女。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>差不多就是你比如说你啥都不想做对我饭也不想做，楼也不想下，我点个外卖在那儿吃着，躺床上躺也真实了。对我觉得我觉得这个其实不是大家所谓什么惰性的问题，其实就是说不可能你you&#x27;re not on track。这个东西是可以通过一个五分钟的呼吸让你去缓解的。不能说你去一次就把这个东西改过来，但是能让你知道，我现在其实是有目的位置做事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实就是这种情况，不是说我们累，就我们其实有劲儿。你可能我其实应该是理论上是有劲儿的，但我就不想去使劲儿或者分情况。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是你当下感觉没劲儿。但是这个劲儿其实它也是一种感受，你可以去通过呼吸把它调出来，来咱讲讲这个怎么调出来。对对对，这个如果你是在一个比如说很low的状态下你呼吸的话，我举一个例子，比如说你可以让你的呼气变得更短促有力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>举一个很好玩的例子，就是大家不知道有没有听过主火渔家于着火于家着火瑜伽瑜伽是他也是被nature这个论文的一些记者团队跟他验证过的。就是在应该是喜马拉雅山上有一些monk。对，他们在雪地里面大概零下十度这样的一个样子。他们就是赤裸着上身，然后穿着背水打湿的这个被单披在身上。大家觉得他们是不是要冻死，要自杀？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实不是，他们的身体其实很热的，他们一种着火呼吸，就是说在这种极端寒冷情况下，让你把身体里的这种怎么说呢？比如说让你足够的兴奋，但是又不是说让你去overkill yourself，它需要和外部环境去对抗的一种东西。同样的这个寒冷环境下人可能会觉得很困倦。你像我们在家里睡觉，它是一个更加深。真的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说我现在不想动一个版本，这帮人他怎么呼吸呢？他会做一个非常短促有力的呼气，对，就是说他的呼吸会变得这样子一种就是像泵打气一样，它通过这种快速的firebreak这种呼吸法，让自己有一种怎么说呢？其实它是拉高你的这个副交感神经，说错了，拉高你交感神经就是跟。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们刚刚那个是反的。我们刚刚是说对短吸长呼是提高这个副脚本。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>让你放松下来，让我放松，这很快。其实这个所谓的fire breath，它也很快让你在一个很就是你很棒的那种态下，让你瞬间有精神。明白这个我试过，可能一分钟的话你就不要再继续了，因为你已经很爽了。你比如说你已经很有劲儿了，你再继续的话，可能你头会晕，闭眼睛呆呆一小会儿的话，然后你就觉得我现在就有一些动力做事情了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白，那这种呼吸就是让我们有劲儿的这种呼吸。它的一个刚刚我们是说放松的呼吸是吸4秒停7秒，呼8秒。那这个大概是什么样一个吸呼吸停呼的一个比例。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Generally的话其实在这种breath里面，大家甚至可以不太去感受你的吸气，你只需要去感受你的短粗有力的呼气一样。你就假设你是一个气泵，你再往外打气。如果你呼气足够有力的话，吸气会被automatic taken。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我还是注意力放在这个呼气上，然后吸气就是自动的这种反头像反射这种就可以。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，大家再举个例子，比如说群体的朋友们，就是大重量的身份用来执行的话，你要憋口气。对，就是你不吐，你把这个气憋着，其实也是把你的什么皮质醇，把你的这个压力激素全都给你达到很高。这个时候你身体就是为了那一下，对，本质上也是一个很类似的，它尽量让呼吸的时间变短，或者我暂时先不呼气。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白。你刚刚提到这个压力激素，我觉得这个可能对于我们的普通听众朋友可能也是一个新的名词。对，就是他的他这个压力他的来源的生物的本质是什么？然后这个呼吸是怎么样？就是影响到这个生物本质，因为它好像还隔着，比如说呼吸是我的串起来，对，怎么串起来？比如因为这个东西可能是全身都有，比如说这个什么皮脂醇是全身都血液里流动。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它是怎么串起来？是的，这个皮质醇是一种激素的，是一种一般是我们可以去去用它去indicate你的压力。对，但是皮质醇的话并不是说越高越好，或越越高越不好，它没有一个二元对立的关系。比如说你在我需要去发一道福利的时候，我希望我的皮脂唇齿能拉高。并且你早上刚起床的时候，你不希望自己在睡，对吧？这个时候你需要清醒，然后你的皮脂醇再一个pick你晒个太阳，可能你就人完全就醒了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，它是这样的一种东西，它怎么去通过你的呼吸调节呢？其实皮脂醇你可以想象一下，如果你什么都不做，你只是去coding一天，你的好不好？然后你的老板POA，你的可能你这个皮脂醇会一直升高，你晚上睡不好觉，对它会主导这样一个位置。但是通过呼吸我们提高激活我们的副交感神经的话，你身体会慢慢的让它往上消散掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>有一个这样的调节的通道，所以是相当于说我呼吸调节自己的神经和大脑，然后神经和大脑再来调节这个皮质醇的分泌。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，呼吸的话它激活的这个叫做迷走神经。对，然后它是可以让你能调节你的状态的，而且它很很有意思的一点，我为什么说呼吸它是最简单，每个人都可以做得到。还跟你可以甚至在通过这种训练之后，你无意识情况下，你只要这么呼吸，你都不用去想别的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>身体会自己的调整。刚刚咱说的这个迷走神经是副交感神经的一部分吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还是它应该是一个更整体的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个我也得可以，我现在大家稍等一下，我们查一下资料。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后补录一段，我像开直播一样。说副交感神经是一个功能性系统的概念，而mida神经的话它是一个解剖学上的称谓。对，你可以认为是它迷走神经是副交感的一个募集。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以相对来说副交感神经是其实不归属于迷走神经的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是的，是一部分副交感神经。大概75%到80%的纤维都行走在迷走神经之中。它像是一个公路一样，迷走神经是副交感神经的一个执行的过。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>迷走神经是副交感神经一个直行的公路，但是这个公路更长，非短神经只是其中一部分。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对呼吸可以直接作用于这个迷走神经。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以长知识了，今天跟大家一块涨知识。对，然后我你看我们刚刚其实说了很多种，我们说了这个锻炼不要练死肌肉，要从练这个脚。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>练这个功能开始。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们说了这个不吃早餐，我们说的这个呼吸对吧？就是这三个里边你觉得你自己使用下来哪个是体会比较深。比如说我现在是一个学生党，或者我是一个刚上班的这种年轻的职场人我可能时间精力就够我好好做一个，你觉得我做哪个这个收获是最大的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得可能是三个都很好。非要选的话可能选个呼吸，选呼吸OK呼吸。因为大家可能觉得这次里面呼吸是最需要团队训练的，但是我觉得它是一个慢慢从这种你知道你该怎么呼吸，你跟着去练，慢慢的话你会形成这种一种习惯。假如说现在大概只有五分钟的时间，那可能你没法说做一个不吃早饭的决定，你也没法说我在练一组什么东西。现在和下一个会时间只有五分钟，3到5分钟。但是我能做的事情是说让我在下一个会的这个准备的时候我没有那么紧张。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个感觉对就反正对我们在职场的是很有用的。我可能我经常比如说一天下午就都是排的会，甚至有的都中间都没有五分钟，就一分钟对吧？是的，但这种就是呼吸也能起到作用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>能起到作用就是我自己的话，我自己经历的话，比如说有一次我去跟投资人配置的K，对我我因为因为我当时是我我们刚做了一个重大的pivot，然后东西很新，然后我就觉得我我我真的很紧张。然后当时的时间大概就是2至3分钟，还或者说Harry这种情况，对，可能会之间只有一两分钟的时间。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个呼吸的话它确实是可以的。我觉得一个比较实用的方式是说你得先知道身体的感受是什么，你有什么样的一种stress。比如说你是你是特别兴奋的停不下来，还是说我现在什么都不想动，我觉得就是我不想干这个事情，但是我就是我还是要去对你。不同的方式的话，我们可以用不同的呼吸去让你把你的身体给你艾特一下，你激活出来。对它不能说是一个永久的解法，但是如果你掌握这种hacking的方式的话，你可以很安全的让你在相应的时间内做你想要做的事情。其实这个就我觉得非常powerful，时间很短的时候就可以做这件事情。对，我们最近就在做一个这样的东西。其实我对对对，然后至于身体这个感受的话，我们一直说压力它是有形状的对，这个形状它如果只是用HRV这样的一种东西，它是我觉得看不出来hr.</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我们的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>心率。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>率波动的变化。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你只能看到它是更高或者更低。但其实我们刚才说了，你身体感受有好多种，这个要怎么看呢？很有意思。我想跟大家说一个，你想我们我们的HRV其实就是一个数字。但是古时候中医给人把脉这个脉象的话，它是寸关指三个位置，然后又轻问重问，这是一共有九个不同的通过不同的按的压力，其实就能感受到你的麦的一些不同的变化，这个在中医也叫麦象。但是这个东西很悬，因为每个人他感受到的不一样。像中医2000年他需要这种，它是一个长期收集的这样的一个机器学习系统，很多东西他们会很厉害的，他确实懂，他可能听了一辈子，但是他这个知识不太好去Carry out.</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不太好传承。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是的，但是好处是什么呢？我看到从2到25年的话，nature它上面有三四篇的论文都是讲脉象的。举个例子，比如说22年的话，大家去他们去按某一个脉，他们是对应到脾经的一个脉，脾经的脉。然后去看他这个所谓的脉象跟人的一些消化系统的关系说到那个脾经的话，大家可以认为脾是你的，就是你的脾和胃，你的消化的部分。对他们做这个实验，相当于是通过你的脉象去直接对应到你实际的器官的消化能力。以前大家都会认为说这个很玄学，但是他上了nature，他被验证了，他可以通过只去听你相应的一个脉的波形，去判断你的脾胃是不是有一些消化系统的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>中医能通过把我的把就把我的脉，对，然后能感觉出来说这个脉象跟正常有什么区别，然后来看我是不是这个内脏有问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对内脏有问题，或者说这个论它是这么验证的。但实际上我觉得它是比这个还要强。对它其实是可以去诊断你身体的一个当前的状态的。对它能它能更其实比我们说的hrb有单纯的数字更能去体会到你的感受。这种感受的话其实就是我身体当前的感受。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它被验证之后的话，我们现在是用这样的一个数据。我们大概有20万例已经标注过的数据这么多。对，因为我们其实已经和国内的一个专门做卖相的公司合作。他们那边有很多省中医医院的专家，他们在这个数据，并且他们用也是in nature验证过的这种方式。对，拿这个数据其实我们能更精准的看到你身体的状态。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后通过不同的状态的话，我们可以做一个短时间的呼吸干预。呼吸其实我们就刚才也提提过，有一个就是讲呼吸他能干预压力的，这个东西已经老生常谈了。但是短时间干预压力的话，这个我觉得是一个比较新的领域。二三年一个斯坦福教授，他也是做了一个斯坦福的团队。他做了一个这样的东西，是说其实五分钟的这样的呼吸训练就能有效的缓解了一些身体的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以这个是比较权威的一个研究。就是确实是你没有太多时间，你只有五分钟，其实这个呼吸训练也能帮到你是的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>根据你身体的一种感受状态，压力的形状，其实你的呼吸可以更精确化，它应该是能随着你的感受实时变化的。那么在一个3到5分钟的呼吸训练里面的话，我们会希望我在什么？我现在的这个身体状态是什么样的话，我的呼吸像这个参数会变。这里面有比如说呼吸的时长比，然后呼吸的深度，以及我们这个呼吸的一种大概的样子是急促的还是什么样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个就是大家都可以根据呼吸过程中的这个感受的调整，感受的变化去实时调整。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对的，这就是我们在做的一个东西。它是短时间内的话，我觉得我自己用我会觉得很好用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我感觉这呼吸这个方法跟前两个方法的区别在于说，它更像是我依靠我自己内生的一些能力。比如说第一个你可能是跟你吃的东西有关对吧？然后你第二个可能是你要去练一些东西，但是呼吸这个感觉是说更给我的感觉是更柔和，然后更内生的对，我我我自己是这个感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对其实bell hacking大家会对again，就是那个brand Johnson，他做了很多很厉害的东西。但是其实我们没有那么多的资，我们不需要，我们只需要把自己taking care of，然后它自然就会更head到。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我记得有一句中国古话是说什么人本自足。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>本对本居自足的一种感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>本居自足。对这个往里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>去找自己的一些东西，其实会发现你本身就很厉害，只不过你需要把这种状态调用出来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>明白OK我觉得我们可以总结一下我们今天这个知识点给听众朋友们。就说我们具体日常生活中可以去做一些by hiking的方式。然后我们先讲的是这个锻炼对吧？我们要从练自己的身体的这个功能，从这个练脚开始。然后第二个是我们可以用一个16小时不进食，8小时进食的方式。然后可能我们不吃早饭，然后我们吃的时候可能是我们先吃蔬菜，再吃蛋白质，再吃碳水，这是第二个。然后第三个就是一鸣着重讲的这个呼吸的一个方法，就是它有两种不同的方法对应是激活交感神经还是副交感神经。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实可以说是更多两种最基本的。一个是短时间内你就可以做到，其次是真跟根据你身体不同的这种感受，我们可以去model的呼吸的方式。对，可能大家觉得这很难。但是你们用一下WWAI这个产品，这就是我们怎么通过AI去教大家在短时间内去做一个这种呼吸的方式。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可以，我把那我等会把这个产品链接放在播客的这个评论，但我们这也不是不是广告对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>直接广告对去尝试。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们可以实验一下，刚刚说到两种基本的呼吸方式。如果是激活附交感神经就是要长呼，如果要激活交感时间就是要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>短乎杜维式的OK。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我感觉好像我们这期的知识点差不多这么多。好，我们就先到这儿感谢一鸣的这个分享。然后大家也可以按照我们的分享去自己尝试一下。如果有任何的反馈或者体验，欢迎大家直接抛在博客的评论区，或者给我的邮箱发邮件。我的邮箱也会在我们的这个节目的详情里边。好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那么就谢谢大家谢谢大家，谢谢大家。</p>]]></content:encoded>
+            <pubDate>Thu, 30 Apr 2026 23:14:17 GMT</pubDate>
+            <guid>69f3db045390b7cc9286fc85</guid>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,915 @@
+{
+  "pid": "6569e723d2d3c7edb6ec43f8",
+  "eid": "680dc27e8aed253fa3c08fc9",
+  "title": "EP09 全英文专访Xue Bin(Jason) Peng：人形机器人全身运控的探索",
+  "task_id": "47z39v8ry5wenedg",
+  "transcription": [
+    {
+      "time": "00:00:02",
+      "text": "欢迎来到race mark。我们今天的访谈对象是SFU的助理教授Jason彭，他的中文名叫彭学斌。做人形机器人运动控制的朋友，对彭学斌的工作一定非常熟悉。去年开始我们看到人形机器人很多拟人的高质量的视频，这些人形机器人的demo很多都是基于Jason早年的一些工作，包括deep mimic、AMP、ASE等。这些方法极大降低了人形机器人模仿学习的技术门槛。可以说，Jason的研究奠定了现代人形机器人灵活、自然、运动、学习的重要基础。值得一提的是，Jason的学术道路融合了角色动画、character animation和强化学习两大方向的深厚积累。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:00:48",
+      "text": "因为Jason的日常交流语言是英文，所以本期播客是全英文对话。也欢迎订阅微信公众号时马笔记或者我的sub stack账号查看文字稿。这次访谈我也邀请了国际共建聚生智能机器人创新中心学术委员会主任张强博士来一起主持。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:01:08",
+      "text": "Could you please introduce yourselves, including the main research background and areas of interest?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:01:16",
+      "text": "right? So my name is some shopping point. I know assistance first, some first universe also I will on put our research scientists and video um I got my peach du from moto and my research focuses are rarely on mulder, controlled with applications for on the applications to on computer animation and robotics. And most of my book has been focused on the working machine learning techniques that allow on both stimulator and real world agents to replicate on life like.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:02:02",
+      "text": "Okay, so II notice that you worked with Michael，one of the most influential professor in character animation, and Peter l, the pioneer in R. L. robotics. So how did this? Did this two mentors influence your research and thinking?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:02:22",
+      "text": "Oh yeah. So starting with Michael, he was my advice during my undergrad h announcers, the university就是come and I think if IT wasn't for Michael，I probably won't be doing the word time doing now. So um or Richard, how I started working with Michael was the on as some underground.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:02:45",
+      "text": "I was interested in computer graphs and I wanted to try to um do some research in a computer graphic related field. And Michael was a professor of um so Michael a is a professor UPCA specializing character animation. So I start so I really to have to to try and get some experienced um doing some research in and making and that's how I is.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:03:14",
+      "text": "And so at the time, I wasn't really thinking much about the basics and all I was made just hope into on due research in some graphics related area and at the time, animation turned down on whether we started booking animation that wasn't II think there wasn't that much machine learning yet. IT was still mainly just come on traditional MPC techniques and cafe manually design controllers. But this was roughly the time when the mine came out with um with the DQM with the tory in nature paper and when he saw w that people we started dargan more into the reinforcement learning，a deep reinforcement learning techniques as a way of the working controllers for simulated characters.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:04:06",
+      "text": "And that's how of me and i'm starting to focus more and more time, machine learning and reform ment learning, technic for care notion. During most of the underground, nasser, I was working primarily on computer animation. And then I start my P, H.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:04:21",
+      "text": "D. Booking and started working with my second. And Peter, and that's when I started expLoring law on calf and appliances of these techniques to develop controls for robots as well. So so I think all of these mentors have been extremely influential or on on form on for my career. So for and if I if I wasn't lucky enough to beat them, people will be doing something different.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:04:46",
+      "text": "Your research has gone through a shift from virtual character skill learning in graphics to reward robot um a kind of seem to real transition. So what do you see as the biggest difference between these two?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:04:59",
+      "text": "辛苦。Maybe one of the things come me a bit by surprise. When I started working in for people, a very simple things that I took for granted in simulation turned out to be really half and looking with your robots. So one example, wasn are state estimation is much harder in robotics.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:05:21",
+      "text": "And I expected since when last weekend simulation, I was used to having four of on observably of everything in the simulation, I can easily access pretty much any piece of information I want, like positions and velocities the full state of the agent. And when I saw a looking robotics trying to get access to your very simple things, like a lindy of velocity, turned out to be really hold and requires a lot of machinery to to you get some very noisy estimates. So I think posh, absolutely, he was one of the things that are, call me a big by surprise when I started working in report said I think is still a chAllenge, you would know. So when working .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:06:04",
+      "text": "with real robots, the what left .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:06:09",
+      "text": "deepest impression. So I think another factor was just a long stationary the dynamic. So um when you went on working simulation, the dynamics pretty much never change, is very easy to do reproduce experiments.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:06:31",
+      "text": "If I run a control and he works, that I can just run as many times as are one and photo, most part the behavior will be pretty sisters. But on the real robots, the dynamics are constantly changing all the time. I can run a controller in my work one day, but then maybe after a while, uh, the control's behavior might end up becoming very different.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:06:52",
+      "text": "And unless unless I run the robot for longer, longer, as the modest seat up dynamics also changes as well. So I controller ten minutes ago may not book a given if you run up later. I think some main chAllenges into real transfers, posh PS of.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:07:13",
+      "text": "And I think the way the what what are generally the weather will approach, trying to tackle some these chAllenges with central transfer has been relying mainly on the member of maza. And most of our work, we train controllers, primarily simulation, and then we try to then we depend those controls on the real. And the way that we try to push up reality gap has been to just try to train will bust adaptive controls and simulation by bRandy zing, the dynamics and what. So hopefully that the controller will learn robust enough strategies that can also be the problem rober to say on the main ramification is probably all are very cool for certain transfer the moment OK.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:07:58",
+      "text": "So uh, many have mentioned that your work laid foundation for nowadays football control and uh for example, in respective of RL algorithms, your work on AWR is both foundational and influential and has been widely adopted in offline RL and in respective an animation domain. Your projects like deep may, AMP and ASE are consider as the essential component humanoid MC, uh, ignition. You focused on uh a lot of applying area to look motion in, including the cheese，a boxy learning and the RSS best paper with终于。So could you give us uh systematic overview of all this key research topics and projects and what are the core ideas behind each of this work and what are .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:08:57",
+      "text": "the key problem the address oh sure um what maybe I can start with some of the some review a work oh so on the的故事probably maybe one of our earlier works on trying to on the world controls for on for similar care h and the key idea behind the most simple is just deep reinforcement learning and motion track and so one of those so maybe as a history of all that to deep manic um so demand was primarily motivated by trying to build，simulate characters for animation that can reproduce different motive skills that humans can perform.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:09:40",
+      "text": "And I to die. Um we have a few um we have the on private nmc a of the working career. Animation has kind of mirrored the trends c robotics.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:09:52",
+      "text": "So um researchers animation will build controls for characters using a lot techniques to our original bring such trajectory optimization, optimal control, finance c machines and the and the problem with all those method ist that not very general, just love a manual engineering the data to design controllers for different times of behavior. So like there are lots of papers written about how to design good controllers for walking. And then you might have a lot of other people design controls for the city jumping or running, or maybe you want some more complex skills like acrobatic.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:10:31",
+      "text": "But after that, the control, you would need a lot of time and effort to try to design controls for the specific skill that you want, the agenda. And often times the controls the design for one skill, like the said walking might not work for a different skill. I jump in and you have to like design and spend a long time designing another control of for new skill.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:10:54",
+      "text": "And so that approach wasn't wasn't very scalable in the long run. And because of the a lot prior on cover, animation papers were very focus on just tackling very specific behaviors. And so they were not very general as so what we wanted to do with dimming s is that we we wanted try to design a general framework that can pretty much we produce any skills at the human can perform.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:11:24",
+      "text": "And the way that we went about IT was by leveraging some recent advances in deeply inforcements laying at the type, which was on using reinforcement learning methods to train their another controllers. And the way that that adjusts the limitations from the prime and the psychology gy for designing control is this step. Um when you model the controllers and with the on that book you have a very flexible and expressive function approximate or that can eating much approximate any function that you might be interested in.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:11:58",
+      "text": "So that alley, a lot of the chAllenges having to decide kind of on skill specific control structures, like final state machines that are like very carefully tail for particular skill. So by replacing the control, by represent in the control of number, we can pretty much use the same control structure for any skills that we might be interested. And so on.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:12:23",
+      "text": "The other component, the other component fifty members on is on motion, motion tracking. So once you have this neural level controller, how do you actually change this controller to perform all these different skills that you might be interested and so have traditionally with a lesser optimization based methods or reinforce究。Um you might spend a lot of time designing risk specific reward functions in order to create the controller you one.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:12:55",
+      "text": "So for projective optimization techniques, you might have to spend a long time in a particular optimization objective for to get the same of walking motion or running motion. So that approach is also not very scalable because you shifted a lot of the effort spent designing controls to designing these skill specific real functions. And kind of on, I guess, the on the way that we went about, the way way that we went about trying to address that is should did.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:13:26",
+      "text": "Rather than designing skill specific real functions, we just have one general world function, which was to imitate a reference motion. And by kind of any decade is on our world function was on you given a reference motion, you try to train the control to just try to track our reference motion frame by frame. And and I think the key finding that we have with the man was that if you take the stacking objective, when you use that to train in your newer controller with policy gradient methods, that this gives you a very general framework that can pretty much to learn almost any more of skills that you might want to control to before.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:14:07",
+      "text": "So rather than they having to design controls for every skills that you want an agent to perform, you can just show different reference motions, and they can just optimize this tracking objective in order to get the control than reproduce the scale. So oh, I think that's how careful some way of deep. So maybe the next few we can talk a about is going to be up on over several motion priors.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:14:31",
+      "text": "So this was a follow up to deep magic. And the have the key problem that this work was trying to address is to try to develop more flexible objective for training controllers that emitted reference motion data so on without without working them, like we have this regenerate framework for training controls to perform different skills by imitating reference motions. But the key limitation with deep that the way that we end the tables reference motions is by using a motion tracking objective where we train control that just tries to track a sequence of target states from the reference motion from my friend.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:15:12",
+      "text": "So this is this is um this is very good at limitation, the behavior of a reference motion very closely, and that's what's using a lot of human void time. So most most of those controllers that we see on human noise um that performs some very impressive behaviors. Those are modest changes in motion tracking techniques um but the tools for motion tracking can let you imitate a lot different reference motions.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:15:40",
+      "text": "But the limitation is that the control that you get is not very flexible. The the true of the motion tracking control that you get at the end of a system like demotic, it's kind of more less limited to tracking a given reference motion is more less restricted to just playing back the same behavior, the same motion or one over again. And it's not really able to do anything else like a can DVA from the reference role motion very much in order to perform all the tasks.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:16:13",
+      "text": "Uh so in um in amp, we wanted to try to develop a more flexible invitation learning objectives that's not so restrictive whether controller is not just limited to invitation, just limited to tracking a reference motion. So come on。The key inside to be had in um in alm was that you can develop this more flexible invitation learning objective by replacing the tracking objective with a more general distribution matching objective.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:16:45",
+      "text": "Well instead of um requiring that the controller tracks a reference motion frame by frame, you we can bring a controller to imitate a motion data by trying to mash award distribution of the data. So one way that you can cut implement discount distribution matching objective is by using a serial immortality learning. Well, where you was you is similar to again when you train or discriminatory that that that given a motion will try to on different will try to determine if that motion is from your motion.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:17:22",
+      "text": "Does that always produced by your simulator character? So that kind of the although the similar characters job is that is to try to produce behaviors that fall the discriminatory into thinking that this its motions from the data set and what is um have a zero objective allows you to do as they lows to simulate character to emetic behavior, stronger motion data in a more flexible boy. So you can try to just produce motions that look like the data but doesn't have to exactly follow any particular motion, include us in the data on this idea objectives allows the control, say, combine different transitions or different motions together in order to produce potential new behavior, does not in da.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:18:09",
+      "text": "And so this more flexible imitation learning objective allows you to that kind of training character to imitate da set, while also producing new behaviors that can be used to perform different tasks that might not be depicted in your original emotion. Down to. So we put IT just provided a more flexible invitation .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:18:28",
+      "text": "objectives in terms of AMP. For someone tried to reproduce this product, uh, they often mentioned that they encounter a common issue. The policy learns only a single frame transition ends up traveling in place. And have you experience similar behavior during your experiments? And do you think its limitation of this method itself?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:18:53",
+      "text": "yeah。So II think depending on how you design some, depending on some your design decisions, you get some local you can get some local option or whether character might just be stuck at a frame or couple of frames. But usually the way that we try to fix that is that you provided discriminate or with a longer with a with a longer window of friends. So rather than training the discriminatory or just say, two frames, you may train the discriminatory on ten frames and student. So in dark is kind of just the behavior of getting stuck into in a particular state transition, no longer a lot realistic if if the discrete has to look over a window a largest number of times.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:19:38",
+      "text": "In the training of motor skills for robots, many methods make use of latent spaces to represent various features. However, this latent space are often not human interpretation right in your research, uh, how do you ensure the safety of rope or a business of the policy with respect to animals in the latent space, for example, preventing unexpected behaviors called by abNormal latent values.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:20:09",
+      "text": "So I think one method account addresses that issue is um all follow work on on other serious skin betting so as so yeah i'm less for a love models, the train um using less AVAE time models. While the common issues with those is that there tends to be holes in the latent space where you can stumble some points in the latent space that get mad to some behaviors that doesn't look like the data. Um so uh, I don't think there's a perfect solution to the step. But then on somehow working as does try to medicate some of those issues by you using essentially a gun like framework to train the late and spill on to train these little variable models.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:20:56",
+      "text": "Um so without working is on the ideas that the model controller centuries again that givens are some later on, are some later code as input IT will try to decode map that into a behavior that looks like the motion data。And unlike how you train any other, again, the whether you train this controller is that you train them with a discriminate the try to figure if the behavior is coming from your controller or was something that you observe rationally that said, and what advantages of the way of this, our service training procedures that um the model is explicit trained to try to map every single point in the latent space to some behavior that first the discrimination that looks like the motion data. So so we have helps to program these holes in the latent space that might be not to behave or start more different from the motion that um but the caviar is that on I mean this doesn't guarantee that they don't get any strange behaviors is still possible. Some points in the linens space will produce ce some natural .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:22:05",
+      "text": "behaviors and there is also a question related to must make um so how how large is the gap between the simulation based to work such as mass may make and the deployment on real robots?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:22:20",
+      "text": "I think that's still a very large now. So i'm in simulation. We can train controllers that can reproduce maybe thousands of motion climbs. And right now, I think the state of them are controls on the real robot.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:22:34",
+      "text": "We are still at this time, III guess right now, a lot of of working robots might still be at the deep mix stage where we have individual controllers that more less we produce the individual motion club or individual skills well um I the current day of the all in animation is that we now have controllers that can reproduce thousands of skills but the problem that we still can relive ably transfer those controllers to a real robot. Because right now, if this seem to real transfer pipeline ce, you've try and control and simulation. When you appoint up to a real robot, you still need minded to do some tuning on the real robot or to to get that control to be successfully. The point. But now if you try to transfer a control that can reproduce thousands of skills, IT is hard to do, like two things on the real robot to make sure them, like all those skills, will be successful.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:23:29",
+      "text": "So so like a motion tracking methods like uh the may mag amp and ASCR essential form of learning, but unlike the supervise the invitation learning uh commonly use the medium lation task. This type of imitation learning is based on a more cap data right so uh which only provide states uh information not actions or talk. So as a result in ARL is required to infer the appropriate actions from this motion um so in your view what are the pros and cons of imitation learning and RL in terms of motor skill learning，and which one do you think gets more long term potential?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:24:13",
+      "text": "AA lot of invitation learning and enforcement learning and necessary directions parable, because they are kind of fog on paradise. So on. Imitation learning can be implemented using supervised learning or reinforcement learning depending on the that you have access to and enforcement and so reinforcement learning one a employing ting invitation invitation learning uh but also on reinforcement learning also doesn't necessary have to be inviting learning since you can also use or to train controller before any demonstration data so um II don't think the directly comparable but I say if I want to compare less invitation learning with with all or to just pure or with all any demonstration data on the vantage will from pure reinless small learning instead so when you don't have to rely on any demonstrations, you usually just try to directly train the control to optimize particular objectives.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:25:15",
+      "text": "And the object might be designed by human oh um the advantage of this that um you can potentially discover interesting and more optimal behavior the humans might not might not have to discover. Or so for example, our systems like alco um ability to discover strategies that humans might not have fought off before. And I think that's the power of reinforcement of ending. But the drawback with pure enforcement learning is that IT tends to require a lot of reward hacking to get the behavior that you what. So if you want to train in asia to perform a particular behavior, you might have to decide a pretty complex real function to ensure that the age actually learns what you want you to look yeah um so does some vantages maybe drawbacks of period for school learning um but now in the case of a meeting learning, I guess you can help the opposite the opposite advantages and the vantages the invitation learning.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:26:13",
+      "text": "You kind of have an easier way of shaping the behavior of the agent by introducing demonstrations since you are training the controller to imitate behaves from your so you can kind of try to ensure that at least try to produce something that maybe would be more human like a more natural um but the drawback of immortal arn is still so one collected the data is not always easy depending on the task you have in mind that might not be a lot of humans that can perform that task. And the drawbacks is that on meeting on the controller will will also be a bit more restricted to the kinds of behaviors that might be able to discover. So you might be more less than me to just try to solve a task using behaviors that humans humans are utilizing the past and you might not be able to discover some of them, maybe more novel behaviors that humans may not have .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:27:08",
+      "text": "think of so uh, for reinforcement learning in local motion, we see a lot of like progress and uh IT comes out that IT could be applied in reward and for example, saw some like reward problem currently. But in terms of manipulation, there is a long way to go.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:27:28",
+      "text": "So what's your real point on the potential RL in population? Uh because uh IT seems that invitation learning manipulation um a lot of people focus on this uh like VRA and population a immortal learning kind that but uh for the potential of RL in manipulation, like not there are not so many people focus on this area, right? So i'm curious about your will point on this problem.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:28:00",
+      "text": "I think maybe want to reason why the enforcement learning hasn't been used as much manipulation at the meeting. Um I think perfect might just be um because maybe just lower hanging in food when comes to just behavior going and supervise information lation just because like you, you can build the total Operation system, fall of the body to collect a pretty large amount that and then just try the controller using supervise learning worst does not really an option for local motion at the moment.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:28:30",
+      "text": "So cafe in local motion with being kind of being forced to use reinforcement learning from the start with manipulation, they can still benefit from able to collect a few large amount of few da. So just are most of the work on training particulates controls right now, primarily behavior calling a supervise study. But I think both kind of form VOA models, they will eventually follow similar trend as large language models as well.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:28:56",
+      "text": "So in large language models, we have a supervise learning. We have a supervise learning face where we are just train the model with a lot of human data. But in order to actually get a Better on to get Better performance on a specific task, in order to i'm specialized the model for particular task we may have we must you still perform some fine tuning or tasks perfect, forceful for the cul for the particular task we want.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:29:25",
+      "text": "And I imagine that that's abbe going to be similar trend and pulau models to follow in the future law. So right now, so they may find to a large amount of time Operation data or supervise learning. Now when you actually want to kind of on um um when you want to try to read maxim performance on particular manipulation task, I think that that's where some of the reinforce will come.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:29:47",
+      "text": "So in terms of large modeling in robotics, recently, we are there is a growing interest in applying for is to robotics, right? So what's your take on the role of large scale architectures in scale learning for robots? Do you think IT works? Oh.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:30:05",
+      "text": "so I think this kinds of large motive model models are promising. Yeah, yeah. nothing. We see some really interesting emergent properties from this march. So emergent behavior from this march models. Um I think the primary bottom like right now is kind of inference speed with most of these models are I think the influence time probably prevent them from really been effective for like real time low level control. Um so um so it's kind of like the difference between slow thinking and fast thinking. Um II think I see a northeast large theory models that probably going to act primarily as kind of high level plan is that Operate very frequently and then there was and kind of too maybe specified plans that will ultimately be executed by a much smaller responsible low level controller. So I think this VL is on the very promising, but I think the missing components, special level control, missing the that can trust that those high, low and mass into low the luxuries without .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:31:18",
+      "text": "that low level controller will is um seems like um cannot be applied in real world in the near future, right?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:31:27",
+      "text": "No, no. I think they can be apply for things for lower, less dynamic behaviors like maybe manipulation, some simple picking placed, I think those having a small Operating models ably find. But if you want to do like full body edge or mother control and like am, you need a control that can run a much high frequency. And I think we um we we don't have the computer do that get with these large via models yeah所以the .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:31:57",
+      "text": "field of low commotion do you think uh，industry has some has in some cases a outpace examine uh, what are the current research priorities in a um yeah .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:32:11",
+      "text": "so I think in some ways on industry has become much Better a kind of getting very a human like behaviors from these robots because of morning. If you if you if you are the manufacturing of what you have very deep understanding of how the hobby was, how you can get the best performance you come from particular robot.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:32:34",
+      "text": "And I think that's often the type of insight people like being active in luck because we don't go the robot ourselves, just spite the robots from the manufacturer. So I think that comes to car producing really impressive argile demos for humane robots. Yeah, I think industries definitely have a major finance competing on. But I think maybe you right now, the advantage ed I seeing academy compared to maybe the work I see from industry right now is developing on this more general control models and not limited to just reproducing individual behavior, hopefully kind of moving towards from what general proposed maybe foundation control models that can we produce maybe any behavior or on the human camp form. Um so I thinking I email um might be a little bit more head on some this general models, but again on the quality of the motions will probably not look as good as what you might .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:33:35",
+      "text": "see from industry at the more yeah so oh what are the future like uh research topics do you think you are interested in or you think promising？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:33:48",
+      "text": "Yeah so I think the direction are interesting at the moment is trying to develop these more general control models. So rather than that, just specialize for a very specific skill over we can try to create these general models that can reproduce any model skeleton that humans can perform.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:34:05",
+      "text": "I think we've seen some great promising work on out from like less AKHC from CMU um but I think right now want the things just missing for logic control system um how do actually get controls that getting tea to produce behaviour devil look natural? And once you have this general controller, what's an affective foto logy for reducing tasks? And I think right now, a lot of um a lot of reusable controls that we have right now are still very limited to free to very simple tasks, very simple navigation tasks. So I think about the direction that we want to push on us, how to develop these more general models and how to be able to reuse them form more complex behaviors.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:34:51",
+      "text": "Joy, do you have some other questions?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:34:56",
+      "text": "Yeah just yeah for uh, general controller professor Jason, I think your work has has been leading the development of human bot, like just said so um now of this we can observe h various demands from human robot just like a unit, both dynamics, dancing, running, OK. So most of them, just like you said, are actually using the dynamic which we think is AA behavior close my third in reform ment learning right.",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:35:30",
+      "text": "So um however IT seems that uh most of current demons are struggle to a certain fixed actions, I mean a in certain fix for uh uh inforcements motion tracking。So uh which is quite similar to a behavior clone in generative more models like we uh before we use a variable auto encoder, we use AA behavior column. You are networks.",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:35:59",
+      "text": "So like like some work like VMP and some works the UZA later motion space。Uh all you like APHC, uh some some works. So are doing my particular udo mah practical experiments.",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:36:17",
+      "text": "I think I have found some uh long ism like AAMP has some嗯has some has some problems in scaling up。So when you have uh one ands more captain and when you have one hundred millions date is is quite different. So yeah so I think the ASEA quite uh quite a promising way。So uh do my questions.",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:36:45",
+      "text": "So my question is what do you think of future universal controller for human robot to be like? And what what we can learn from a generation model? I think II have found some works like using AVAE1 are some of them using a few models。So when we go up well, I think maybe we will have more, more captain tes like one hundred million or or more. So we use your state.",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:37:14",
+      "text": "So I think in the future, these more general models controller, II think for me, my belief is that in the future, like controllers will just be just just be generate models as well. So rather than maybe generating images or test, will just generate model comes. So I so I think the future of the of the um there will not be more more use of general models as the as come the architecture for the control itself.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:37:44",
+      "text": "And then the question post down you like, what is a scalable report for training these genetic controllers that can scale to a large amount of more large amount of data? Yeah II think if you have actions in your data done, supervised seems like the most scalable approach now in a lot of different veins. If you don't have actions that in the case of reinforcement learning and all experience has been that on motion tracking as he seems to be the most scalable method when you're training with a large more so so on with our series methods like urban is you you're right.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:38:19",
+      "text": "So when you try to scale the data set, you start suffering from horrible ball clubs with a model we are just like collapse to a small subset of behavior without us. Um but this is we thought that this is cover less of the problem if you train the model with emotion tracking objective. So so it's kind of like the difference between supervised learning or like a little learning time and like gas. So and so I think in most of our reason, but things like mass magic with kind of m fAllen back on using a tracking based method to track of these gentle models or controllers.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:38:55",
+      "text": "yes, do you think we need a uh, I mean latent space to, we will。Uh, do you do do you think we need to design a latent space that maybe use golan, maybe use for a so um do you think we need late space?",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:39:11",
+      "text": "So I don't think the latent space is necessarily imperative, is not less half like a latest spaces. We just on mechanism for general models to model comes distribution. But it's possible to like to create a good juna model with all the latin space as well, right?",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:39:31",
+      "text": "So for large language models was a very powerful general model that doesn't make yourself for late space. And I think you can provide do something someone with on control as well. Um i'm put up inside most of the gentle models now that we have, do you use some kind of latest space?",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:39:49",
+      "text": "So like the best different models, like the fusion models, uses a latent space and that my bear the most affected model that we can use for these controls at the moment. But I don't think a latent spaces necessary, something we have to have, I think, love in this, just a very flexible and kind of powerful drink model. They can come model very multimodal behaviors, and that we probably need to experiment with and verify and peral.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:40:15",
+      "text": "III don't I don't know if that's right. So maybe in the general controller, you will use some mix of experts, do you think so?",
+      "speaker": "发言人4"
+    },
+    {
+      "time": "00:40:25",
+      "text": "Um so i'm generally not a big fan of mixture of experts models because if you train separate controls on different skills and try to combine them to get a later, that's no guarantee that the individual experts who actually work well together, like for example, there's no guarantee that the individual experts can actually transition will best day between different experts.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:40:47",
+      "text": "So I think kind of that approach of training separate export and trying to combine them together, I think it's a very it's a very brittle approach and you pri won't get the best performance from that. So so many experts all use in large models, like language models nowadays. But then then not.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:41:06",
+      "text": "But then you should you should train in the end. And well, like the make is the mixture of experts is not separate come separate models that are composing together is a mix of experts layer that's part of your architecture. And then everything's trained. Enter n so I think that approach might be a bit more promising. And training export as a general philosophy, I prefer to train things and and this train to train don't my .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:41:37",
+      "text": "last question is, uh, what's your suggestions for the hardware for humanoid? What's the direction for improvements on the current hardware?",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:41:50",
+      "text": "Yeah I think II think for me because most of my voice leverages seem to real transfer, I guess my biggest request for how designers to try to create robot that is to simula. So I try or like on try to make sure that your mother can behave as close to a less in ADOPT controller as possible. Try to try to make sure that, like in the matic structure of your robot can be easily simulating a physics simulation so as to try to mize seem to work as much as possible.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:42:23",
+      "text": "Okay, so there's a big chAllenges for these motors.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:42:27",
+      "text": "Yeah yes yeah and III think more the dynamics of dest is Polly the biggest are seem to real be often encounter in our book.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:42:37",
+      "text": "Yeah so do you have some uh, questions for me and for like journey or for uh for maybe for something that II may know yeah .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:42:48",
+      "text": "come curious in terms of back from the from capture from the VC point of view. Like what do you think I have exciting opportunity like like a commotion at the moment. I got like particular applications that would be on that might be very impact for the medium to short medium like to short to medium time free.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:43:13",
+      "text": "Yeah I can't tly. I'm quite interested in a small humanoid, for example, like a fifty to sixty centimeters high harmonic uh yeah .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:43:28",
+      "text": "for that size because .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:43:31",
+      "text": "I have a daughter, uh like four years old. Uh II took her to some like robotics uh conference and a SHE saw each one from unitary and saw the dogs from a unity and deep, deep robotics um and he cried so .",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:43:55",
+      "text": "yeah and and .",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:43:56",
+      "text": "that kind that side of a robot is kind of dangerous for babies so a if this kind of robbers come to our home, IT should be very small, but too small. I think I will limit the dynamics, right? If if the size is too small, the dynamics will not be good.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:44:20",
+      "text": "So I think like maybe fifty to sixty is lower than my daughter, but I can come to home and can perform like, uh, some kind of that namic. I like, yeah, it's like, uh, uh, yeah, it's safe and people can, uh, do something on this kind of robots. It's cheap maybe, uh, in the future. But now like small size motor is also very expensive and kind of like blank k market.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:44:55",
+      "text": "是不是不是。Yeah yeah, I guess that would be would be less thing.",
+      "speaker": "发言人3"
+    },
+    {
+      "time": "00:45:02",
+      "text": "yeah. I think that's the only way that uh, in the near future, we can see kind of humanize coming to our home.",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:45:10",
+      "text": "不行。Yeah no thanks.",
+      "speaker": "发言人3"
+    }
+  ],
+  "lab_info": {
+    "summary": "本期播客聚焦于人形机器人运动控制领域，特别讨论了大型动机模型在机器人学习规模中的作用及其潜在挑战。尽管这些模型在理论上能产生复杂行为，但由于推断速度限制，目前难以在实时低级控制中应用。因此，它们更适合作为高层次规划工具，而实际执行由更小、更高效的低级控制器负责。当前缺乏有效连接高低层次控制的组件，制约了实际应用的进展。此外，播客还探讨了行业与学术界在机器人控制模型发展上的差异，强调了未来研究可能集中在开发能重现人类骨架动作的更通用控制模型上。讨论还涉及了如何训练模型以产生自然行为，并对小型人形机器人在家庭应用中的设计和潜力进行了展望。",
+    "qa_pairs": [
+      {
+        "question": "What are the key contributions of Jason's research in the field of human形机器人技术？",
+        "answer": "Jason彭（中文名彭学斌）是人形机器人运动控制领域的专家，他的工作极大地降低了人形机器人模仿学习的技术门槛。他基于早期的研究，如deep mimic、AMP和ASE等方法，为现代人形机器人提供了灵活、自然、高效的运动学习基础。",
+        "time": "00:00:02"
+      },
+      {
+        "question": "How did the collaboration with Michael and Peter influence Jason's research focus？",
+        "answer": "Jason与Michael和Peter的合作极大地影响了他的研究方向。Michael作为角色动画领域的顾问，在Jason的本科期间就对他的职业发展产生了重要影响，使他能够专注于实时动画控制的研究。而与Peter的合作则使他开始探索将机器学习和强化学习技术应用于机器人控制的可能性。",
+        "time": "00:02:02"
+      },
+      {
+        "question": "What was the main difference that surprised Jason when he transitioned from working with simulated characters to real robots？",
+        "answer": "Jason在从事机器人控制研究时，对一些在模拟环境中看似简单的问题有了新的认识。例如，状态估计在机器人领域比在模拟环境中要困难得多，获取机器人状态如位置和速度等信息需要更复杂的机制，并且会面临很大的噪声干扰。",
+        "time": "00:04:59"
+      },
+      {
+        "question": "What challenges does Jason identify in transferring control from simulation to real robots？",
+        "answer": "Jason提到，从模拟到真实环境的控制转移面临的主要挑战包括动态变化和环境不确定性。在模拟中，物理参数基本不变，实验可以轻易重复；但在真实机器人上，动态参数不断变化，可能导致同样的控制器在不同时间表现出不同的效果。解决这些问题的主要方法是通过在模拟中训练适应性强的控制器，并尝试适应真实环境中的动态变化。",
+        "time": "00:06:09"
+      },
+      {
+        "question": "How do Jason's past projects like deep mimic, AMP, and ASE contribute to the field of robotics and animation？",
+        "answer": "Jason的项目如deep mimic、AMP和ASE等在人形机器人控制方面具有奠基性的影响，它们是当今人形机器人运动控制的重要组成部分。这些工作不仅推动了离线强化学习和动画领域的应用，还为现代机器人控制算法的发展提供了基础，如在《人工》期刊上发表的关于AWR的研究，以及在RSS会议上获得最佳论文奖的项目，这些都展示了其在技术和学术界的广泛影响力和重要性。",
+        "time": "00:07:58"
+      },
+      {
+        "question": "What are the limitations of traditional control design methods for animations and robotics?",
+        "answer": "Traditional control design methods are not very general and require manual engineering of data to design controllers for different types of behaviors, which is time-consuming and specific to each skill, such as walking, jumping, or acrobatic movements. Often, controls designed for one skill may not work for others, limiting scalability and general applicability.",
+        "time": "00:09:52"
+      },
+      {
+        "question": "What is the goal of the researchers in terms of creating a control framework?",
+        "answer": "The goal of the researchers is to design a general framework that can produce any skill that a human can perform, making it highly scalable and adaptable for different types of animations or robotics movements.",
+        "time": "00:10:54"
+      },
+      {
+        "question": "How do the researchers intend to leverage reinforcement learning for control design?",
+        "answer": "The researchers intend to leverage recent advances in deep reinforcement learning, using methods that allow for a flexible and expressive function approximation to model controllers, thereby avoiding the need to decide on skill-specific control structures.",
+        "time": "00:11:24"
+      },
+      {
+        "question": "What is the alternative to skill-specific reward functions in motion tracking?",
+        "answer": "The alternative to skill-specific reward functions in motion tracking is to use a general reward function that imitates a reference motion. This is done by training the controller to track the reference motion frame by frame, using an imitation tracking objective within policy gradient methods.",
+        "time": "00:12:23"
+      },
+      {
+        "question": "What limitation does the motion tracking objective have according to the researchers?",
+        "answer": "The limitation of the motion tracking objective is that it produces a control that is not very flexible and is restricted to tracking a given reference motion, playing back the same behavior repeatedly, and not able to deviate much from the reference motion to perform different tasks.",
+        "time": "00:15:40"
+      },
+      {
+        "question": "How does the new distribution matching objective differ from the motion tracking objective?",
+        "answer": "The new distribution matching objective differs from the motion tracking objective by allowing the controller to imitate motion data by trying to match the distribution of the data, rather than just tracking a sequence of target states from the reference motion. This enables the controller to combine different transitions or motions to produce new behaviors not explicitly present in the original dataset.",
+        "time": "00:16:13"
+      },
+      {
+        "question": "What challenges might one face when reproducing the results of the study, and what is the researchers' perspective on it?",
+        "answer": "A common issue that may be encountered when reproducing the results of the study is that the policy might learn only a single frame transition, resulting in the character traveling in place. The researchers suggest that this limitation is inherent to the method and could be a challenge in the process of training the AI systems.",
+        "time": "00:18:28"
+      },
+      {
+        "question": "How do researchers ensure safety and prevent unexpected behaviors in robots trained with latent spaces?",
+        "answer": "Researchers address this issue by training models, such as Variational Autoencoders (VAEs), in a way that avoids latent space holes which can lead to abnormal behaviors. One method, which utilizes a generative model framework, tries to mitigate these issues by ensuring the model is explicitly trained to map every point in the latent space to a behavior that resembles the motion data.",
+        "time": "00:20:09"
+      },
+      {
+        "question": "What is the current gap between simulation-based work and the deployment of real robots in terms of motor skill learning?",
+        "answer": "The current gap is quite large. Simulated controllers can reproduce thousands of motion patterns, but transferring these to real robots is challenging. Current real robots are often limited to controlling individual motions or skills, and even when sophisticated controllers are used, tuning is still required to ensure success on real robots.",
+        "time": "00:22:05"
+      },
+      {
+        "question": "What are the specific challenges faced when transferring learned behaviors from simulations to real robots?",
+        "answer": "Challenges include the difficulty of transferring controllers that can reproduce many simulated skills to operate successfully on a real robot. Often, real robots require additional tuning of the control algorithms to adapt to the differences between simulated and real environments.",
+        "time": "00:22:34"
+      },
+      {
+        "question": "What are the pros and cons of imitation learning versus reinforcement learning for motor skill learning, and which has more long-term potential?",
+        "answer": "Both imitation learning and reinforcement learning have their advantages and drawbacks. Imitation learning can be implemented using supervised learning or reinforcement learning, and it benefits from being able to imitate demonstrated behaviors. However, it requires collecting demonstration data. Reinforcement learning can discover optimal behaviors not previously considered by humans, but it requires complex reward engineering. In terms of long-term potential, the text does not definitively state which has more, but it implies that each method has its place depending on the objectives and constraints of the learning task.",
+        "time": "00:24:13"
+      },
+      {
+        "question": "Why has reinforcement learning not been extensively used in robotics?",
+        "answer": "Reinforcement learning has not been extensively used in robotics because in the past, supervise learning could be used to build an entire operational system and collect a large amount of data, making reinforcement learning less of an option for local motion control.",
+        "time": "00:28:00"
+      },
+      {
+        "question": "How might the future of reinforcement learning and supervised learning in robotics be similar to large language models?",
+        "answer": "The future of reinforcement learning and supervised learning in robotics might be similar to large language models in that both could benefit from large amounts of data, initially using supervise learning, but may require fine-tuning or specific task adaptation for optimal performance on certain manipulation tasks.",
+        "time": "00:28:56"
+      },
+      {
+        "question": "What is the role of large-scale architectures in reinforcement learning for robots?",
+        "answer": "Large-scale architectures in reinforcement learning for robots are seen as promising, and they have shown interesting emergent properties. However, the inference speed is currently a primary limitation, preventing them from being effective for real-time low-level control. These models are expected to act primarily as high-level planners that operate frequently, with tasks being specified and executed by smaller, low-level controllers.",
+        "time": "00:29:47"
+      },
+      {
+        "question": "Can large-scale models be applied to real-world scenarios involving full body dynamics or high-frequency control?",
+        "answer": "Large-scale models cannot yet be applied in real-world scenarios that involve full body dynamics or high-frequency control due to the inference time constraints. These models are more suited for less dynamic behaviors, such as simple manipulation tasks.",
+        "time": "00:31:27"
+      },
+      {
+        "question": "How has the industry outpaced academia in certain aspects of robot control?",
+        "answer": "The industry has outpaced academia in terms of reproducing human-like behaviors from robots, thanks to a deep understanding of the robots' hardware and how to optimize performance. Industries have created impressive demonstrations of humanoid robots, whereas academia has been focusing more on developing general control models that can produce any behavior.",
+        "time": "00:32:11"
+      },
+      {
+        "question": "What are the current research priorities in developing general control models for robots?",
+        "answer": "Current research priorities in developing general control models for robots include creating models that can reproduce any movement skeleton that humans can perform. The focus is on moving from specialized models for specific tasks to more general models that can be reused for complex behaviors.",
+        "time": "00:33:48"
+      },
+      {
+        "question": "What are the challenges with current approaches to generating robot behaviors and how might future controllers differ?",
+        "answer": "Current approaches to generating robot behaviors are struggling with fixed actions and tracking certain fixed movements, akin to behavior cloning. Future controllers might differ by scaling up to handle more data points, potentially using generative models that are more general and adaptable, similar to AVMs or VAEs, and capable of generating models for control.",
+        "time": "00:34:56"
+      },
+      {
+        "question": "What is the most scalable approach for training genetic controllers with large data sets?",
+        "answer": "The most scalable approach for training genetic controllers with large data sets is supervised learning.",
+        "time": "00:37:44"
+      },
+      {
+        "question": "Why does training a model with an experience-tracking objective help when scaling the data set?",
+        "answer": "Training a model with an experience-tracking objective helps when scaling the data set because it covers more of the problem, reducing the risk of the model collapsing to a small subset of behavior.",
+        "time": "00:38:19"
+      },
+      {
+        "question": "Is a latent space necessary for general models, and what are the considerations?",
+        "answer": "A latent space is not necessarily imperative for general models. While it's a mechanism for modeling distributions, it's possible to create a good model without a latent space, as seen in large language models and some gentle models.",
+        "time": "00:39:11"
+      },
+      {
+        "question": "What are the potential benefits of using a mixture of experts in model architecture?",
+        "answer": "The potential benefits of using a mixture of experts in model architecture include better performance since the experts are trained together as part of the architecture, as opposed to being trained separately and then combined, which can lead to a less effective result.",
+        "time": "00:40:25"
+      },
+      {
+        "question": "What improvements in hardware are suggested for humanoid robots?",
+        "answer": "Improvements in hardware for humanoid robots should focus on creating robots that behave as close as possible to real humanoids in simulation, ensuring that the robot's mechanics can be easily simulated to minimize the gap between simulated and real performance.",
+        "time": "00:41:37"
+      },
+      {
+        "question": "What are the challenges with the dynamics of motors used in robotics?",
+        "answer": "The biggest challenges with the motors used in robotics are the dynamics they exhibit, which are often encountered in real applications and can pose challenges for simulating realistic movement.",
+        "time": "00:42:27"
+      },
+      {
+        "question": "Why might a small humanoid robot be beneficial, especially for safety concerns?",
+        "answer": "A small humanoid robot might be beneficial, especially for safety concerns, because it could be made smaller than existing robots to avoid being dangerous to babies, and with proper size and design, it could perform useful and engaging tasks in a home environment.",
+        "time": "00:43:13"
+      }
+    ],
+    "chapters": [
+      {
+        "time": "00:00:00",
+        "title": "人形机器人运动控制：深挖模仿学习技术",
+        "summary": "访谈聚焦于人形机器人领域，特别是模仿学习技术的发展与应用，探讨了角色动画与强化学习如何融合，推动机器人实现更自然、灵活的运动。通过介绍相关技术如deep mimic、AMP、ASE，强调了这些方法对降低技术门槛的重要贡献，以及对现代人形机器人运动学习基础的奠定作用。"
+      },
+      {
+        "time": "00:01:08",
+        "title": "科研之路：从计算机动画到机器人学习的探索",
+        "summary": "对话围绕科研背景与兴趣展开，提及在计算机动画和机器人领域的研究历程。早期受一位教授影响，开始接触计算机图形学，专注于传统MPC技术。后因深度强化学习的兴起，转向使用机器学习技术复制生命体行为。在另一位导师指导下，将研究扩展至机器人控制领域，形成独特的科研路径。"
+      },
+      {
+        "time": "00:04:46",
+        "title": "虚拟仿真与现实机器人控制差异探讨",
+        "summary": "从虚拟角色技能学习转向实际机器人控制，研究者发现现实中的状态估计远比仿真复杂，需处理更多噪声数据。此外，现实机器人的动态特性持续变化，影响控制策略的稳定性和重复性。为缩小仿真与现实的差距，研究者主要通过在仿真环境中训练自适应控制器，并引入动态变化以增强控制器的鲁棒性，从而实现更有效的现实世界应用。"
+      },
+      {
+        "time": "00:07:58",
+        "title": "深度强化学习在动画与机器人控制中的应用",
+        "summary": "对话讨论了深度强化学习在动画和机器人控制领域的基础性和影响力，特别是AWR算法在离线强化学习和动画领域的应用。介绍了deep may、AMP和ASE等项目，这些项目是人形机器人控制的关键组成部分。强调了通过深度强化学习和运动追踪技术，设计了一种通用框架，能够学习和模仿人类的多种运动技能，解决了传统控制方法在技能泛化和设计效率上的局限性。"
+      },
+      {
+        "time": "00:18:28",
+        "title": "AMP方法在训练中遇到的问题及解决方案探讨",
+        "summary": "对话讨论了在使用AMP方法训练机器人运动技能时，常遇到模型仅学习单一帧过渡导致行为停滞的问题。通过增加鉴别器观察的帧数窗口，可以改善这一状况。此外，为确保模型在潜在空间中的安全性，研究者采用类似GAN框架训练潜在变量模型，旨在将潜在空间中的每个点映射到类似运动数据的行为，从而减少潜在空间中的异常行为。尽管这种方法不能完全消除所有奇怪行为，但显著提升了模型的稳定性和可控性。"
+      },
+      {
+        "time": "00:22:05",
+        "title": "仿真与真实机器人控制差距探讨",
+        "summary": "讨论了从仿真到真实机器人控制的转移难题，指出尽管仿真中能训练出可复制千种技能的控制器，但实际部署时仍需大量调优，且同时转移多种技能至真实环境极具挑战。"
+      },
+      {
+        "time": "00:23:27",
+        "title": "模仿学习与强化学习在运动技能学习中的对比分析",
+        "summary": "讨论了模仿学习与强化学习在运动技能学习中的优缺点，指出模仿学习能通过示范数据塑造更自然的人类行为，但可能限制行为创新性；而强化学习虽能探索人类未发现的策略，但需大量奖励设计。两者各有侧重，未来研究应探索结合优势的方法。"
+      },
+      {
+        "time": "00:27:08",
+        "title": "强化学习在操作控制中的潜力与挑战",
+        "summary": "讨论了强化学习在局部运动中的应用进展，以及在操作控制领域尚未得到充分探索的原因。指出当前操作控制主要依赖行为克隆和监督学习，但未来可能需要强化学习来优化特定任务的性能，类似于大型语言模型的训练过程。"
+      },
+      {
+        "time": "00:29:47",
+        "title": "大模型在机器人控制中的角色与挑战",
+        "summary": "讨论了大模型在机器人领域的应用前景，特别是其在高阶规划中的潜力。尽管大模型展现出引人注目的涌现特性，但其推理速度限制了其在实时低级控制中的应用。因此，设想大模型将作为高频运行的低级控制器的高级规划者。行业在模仿人类行为方面取得显著进展，而学术界则致力于开发更通用的控制模型。未来的研究方向包括开发能够执行人类所有行为的通用控制模型，以及探索如何使这些模型产生自然行为并应用于复杂任务。"
+      },
+      {
+        "time": "00:34:49",
+        "title": "未来通用控制器与生成模型在人形机器人中的应用",
+        "summary": "讨论了未来人形机器人控制器的发展趋势，认为生成模型将成为控制器的核心架构，能处理大规模数据集并生成动作。提到强化学习在没有动作标签数据时的局限性，以及情绪跟踪目标的优越性。探讨了潜在空间在模型中的作用，认为其非必需，但能增强模型的灵活性和多模态行为建模能力。最后，对混合专家模型的应用持保留态度，建议采用混合专家层作为架构的一部分进行整体训练。"
+      },
+      {
+        "time": "00:41:37",
+        "title": "小型人形机器人设计与市场前景探讨",
+        "summary": "对话围绕小型人形机器人的硬件改进方向和潜在应用展开，强调了机器人在家庭环境中的安全性与动力学平衡，提出五十到六十厘米高度的机器人作为未来可能进入家庭的解决方案，同时讨论了小型电机的市场现状与成本问题。"
+      }
+    ],
+    "mindmap": {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "深化了角色动画技术与强化学习的结合"
+                },
+                {
+                  "children": [],
+                  "content": "开发了Deep Mimic、AMP、ASE等关键方法"
+                }
+              ],
+              "content": "角色动画与强化学习融合"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "通过模仿学习简化了人形机器人控制的复杂性"
+                },
+                {
+                  "children": [],
+                  "content": "推动了现代人形机器人灵活、自然运动的发展"
+                }
+              ],
+              "content": "降低技术门槛"
+            }
+          ],
+          "content": "1. 研究背景与贡献"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "content": "专注于计算机图形学中的角色动画"
+                    }
+                  ],
+                  "content": "虚拟角色技能学习"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "content": "面临状态估计、动态变化等实际挑战"
+                    }
+                  ],
+                  "content": "现实机器人应用"
+                }
+              ],
+              "content": "从虚拟到现实的转变"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "动态稳定性、控制器适应性等难题"
+                },
+                {
+                  "children": [],
+                  "content": "依赖于仿真训练后的现实适应性提升"
+                }
+              ],
+              "content": "仿真与现实的差距"
+            }
+          ],
+          "content": "2. 研究历程与挑战"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "深度强化学习与运动追踪"
+                },
+                {
+                  "children": [],
+                  "content": "实现了多种人类技能的模拟"
+                }
+              ],
+              "content": "Deep Mimic"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "分布匹配代替精确追踪"
+                },
+                {
+                  "children": [],
+                  "content": "增强了控制器的灵活性和创新性"
+                }
+              ],
+              "content": "AMP (Adversarial Motion Prior)"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "利用对抗学习优化技能嵌入"
+                },
+                {
+                  "children": [],
+                  "content": "提升了运动数据的多样性和自然度"
+                }
+              ],
+              "content": "ASE (Adversarial Skill Embedding)"
+            }
+          ],
+          "content": "3. 核心研究项目与思想"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "发展能够模拟人类所有行为的通用控制器"
+                },
+                {
+                  "children": [],
+                  "content": "探索更高效的任务复用策略"
+                }
+              ],
+              "content": "通用控制模型"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "大型模型的潜力与挑战"
+                },
+                {
+                  "children": [],
+                  "content": "强调低级控制的必要性"
+                }
+              ],
+              "content": "大型架构在机器人领域的应用"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "提高机器人与仿真的匹配度"
+                },
+                {
+                  "children": [],
+                  "content": "优化动态性能，确保安全性和经济性"
+                }
+              ],
+              "content": "硬件改进方向"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "家用小型人形机器人的安全与实用性"
+                },
+                {
+                  "children": [],
+                  "content": "探索低成本、高动态性能的小型机器人设计"
+                }
+              ],
+              "content": "小型人形机器人市场"
+            }
+          ],
+          "content": "4. 未来研究方向与展望"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "讨论了行为克隆与强化学习的优缺点"
+                },
+                {
+                  "children": [],
+                  "content": "探索了大型模型在控制领域的应用前景"
+                }
+              ],
+              "content": "关于控制器的通用性与局限性"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "强调了仿真与现实之间一致性的需求"
+                },
+                {
+                  "children": [],
+                  "content": "针对小型人形机器人的设计提出了具体建议"
+                }
+              ],
+              "content": "硬件设计的建议"
+            }
+          ],
+          "content": "5. 问答与讨论"
+        }
+      ],
+      "content": "人形机器人运动控制研究与展望"
+    }
+  },
+  "llm_summary": "## 主题概述\n本期为全英文专访，中文介绍由主播完成，对话对象为 SFU 助理教授 Jason彭（彭学斌），并邀请国际共建聚生智能机器人创新中心学术委员会主任张强博士共同主持。Jason 的研究横跨 character animation 与强化学习，deep mimic、AMP、ASE 等工作被视为现代人形机器人灵活、自然运动学习的重要基础。核心议题包括：从虚拟角色技能学习到真实机器人全身运控的迁移、模仿学习与 RL 的边界、通用运动控制器的可扩展路径、大模型在机器人中的角色，以及人形机器人硬件与 sim2real 的关键瓶颈。\n\n## 关键要点\n- **学术路径由两位导师塑形**：Jason 本科阶段因 Michael 进入 computer graphics 与 character animation，博士阶段与 Peter 合作后转向 RL robotics，把动画中的角色控制经验迁移到真实机器人。他直言若没有遇到这两位导师，“probably won't be doing the work I'm doing now”。\n- **deep mimic 的核心是“用统一框架替代技能专用控制器”**：传统动画常为走路、跑步、跳跃分别手工设计 FSM、轨迹优化或 reward，难以扩展；deep mimic 用神经网络控制器替代技能特定结构，并以参考动作 tracking 作为统一目标，训练控制器复现几乎任意人类动作。\n- **AMP 把逐帧跟踪改成分布匹配**：deep mimic 的 tracking 目标能高度还原参考动作，但控制器灵活性不足，更像回放；AMP 用 GAN/判别器做 distribution matching，让角色生成“像数据”的动作，同时可组合不同动作产生新行为，以执行数据中未直接出现的任务。\n- **AMP 复现中的“原地卡帧”有具体解法**：策略可能只学到单帧或少数帧转换并在原地旅行；Jason 称通常通过让判别器看更长窗口解决，例如从 2 帧扩展到 10 帧，使卡在局部转换的行为不再现实。\n- **真实机器人最大的意外是状态估计与动力学时变**：仿真中位置、速度等全状态可直接获得，真实机器人连线速度都很难测，估计噪声大且需要大量机械与算法；动力学还会持续变化，同一控制器“一天能工作”，过一段时间甚至十分钟后行为就可能不同。其主要路线是仿真训练加域随机化，让控制器学习鲁棒自适应策略。\n- **sim2real gap 仍然很大**：仿真中已可训练复现数千个 motion clips 的控制器，但真实机器人多数仍处在 deep mimic 式“单个控制器对应单个技能”的阶段；要把数千技能可靠迁移到实机，需要大量实机调参，规模上很难。\n- **模仿学习与 RL 不是简单二选一**：纯 RL 可能发现人类未想到的更优策略，例如 alco 类系统发现新策略，但容易 reward hacking，需要复杂 reward；模仿学习更易塑造自然行为，但数据收集难，且控制器容易被限制在人类既有行为中。操作领域 RL 较少，是因为遥操作/监督数据更容易收集，属“低垂果实”；他判断未来会类似 LLM：大规模监督预训练加 RL 微调专用任务。\n- **通用控制器将走向生成模型**：Jason 判断未来控制器本身也会是生成模型，“controllers will just be generate models as well”，像生成图像、文本一样生成运动。可扩展训练上，有动作数据时监督学习最可扩展；没有动作时 motion tracking 最可扩展；AMP 类 GAN 方法放大数据会出现 mode collapse，塌到行为子集，tracking 更稳。latent space 并非必需。\n- **对大模型与 MoE 的判断较直接**：大型视觉语言模型有前景，但推理速度限制实时低层控制，更适合做低频高层规划，由更小、更快的低层控制器执行，形成“慢思考/快思考”分工。他不看好把独立专家控制器组合起来的 MoE，称其为 “a very brittle approach”；若用 MoE，应是架构内联合训练，而非分别训练再拼。\n- **产业与学术各有优势**：产业因深度掌握自家硬件，能做出更惊艳的拟人 demo；学术优势在通用控制模型、基础控制模型，不局限于复现单个行为，但动作质量可能不如产业。硬件方面，他最大的请求是“为仿真设计机器人”：运动学结构要易物理仿真，动力学是 sim2real 最大问题。\n\n## 独家细节\n- **四岁女儿看机器人被吓哭的私人故事**：共同主持人（发言人1）带四岁女儿去机器人会议，女儿看到 unitary 和 deep robotics 的机器人/狗后哭了；他由此认为家庭场景的人形机器人应做到 50-60 厘米高、低于孩子、安全且便宜，但小尺寸电机目前很贵，属于空白市场。\n- **真实机器人动力学时变的直观经验**：Jason 描述同一控制器在真实机器人上“今天能跑，过一阵行为可能很不一样”，甚至“十分钟前的控制器”之后可能就不工作；这比公开论文中的 sim2real 描述更具体。\n- **AMP 调参的幕后技术细节**：解决“只学单帧转换、原地旅行”不是改 reward，而是把判别器观察窗口从 2 帧拉到 10 帧，这是复现 AMP 时很实用的隐性经验。\n- **对 MoE 的未修饰争议判断**：原话 “I'm generally not a big fan of mixture of experts models”，并称分别训练专家再组合是 “a very brittle approach”；偏好端到端联合训练，而不是把独立技能控制器拼起来。\n- **“控制器即生成模型”的信念表达**：他把未来控制器类比生成模型，原话 “controllers will just be just just be generate models as well”；并用“慢思考/快思考”比喻大型 VLM 与低层控制器的分工。"
+}

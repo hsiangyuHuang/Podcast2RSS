@@ -1,0 +1,1246 @@
+{
+  "pid": "6569e723d2d3c7edb6ec43f8",
+  "eid": "6b17b3431cf81347ed87f084",
+  "title": "EP20 对话廖洽源：SuperMimic和它背后的故事",
+  "task_id": "pev8qdk7a4bx9kga",
+  "transcription": [
+    {
+      "time": "00:00:03",
+      "text": "非常荣幸能够邀请到恰原来我们的这个播客。采访之前先请洽园做一个自我介绍，也方便大家更好的了解你。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:00:15",
+      "text": "我是大家好，我是廖倩云，我是UC birk的PHT学生。我主要做的方向是human or robot，我想做general purpose robots for the emotion of mancuso tions。然后我是你比较全栈的robotics，我既做硬件也做control。然后最近也有设计在做一些data collection device.",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:00:49",
+      "text": "对菜园还是这个真的是非常的硬核和全战。因为我最早知道你的一个工作是伯克利的human oie的，其实是一个开源的人形硬件。然后到去年的这个beyond made也实际上在整个圈子里面就都非常的火。然后最近的这个super mimic更是已经火出圈了。所以你可不可以从重点研究的领域，或者在博士期间做的几个工作帮我们串一下。其实恰远的我自己看到就是你的工作不就是不会很多，但是每一个工作的影响力都很大，也很好奇这个是怎么做到的。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:01:28",
+      "text": "我像我刚刚说到的，我做的是全站的这么一样一个111个领域。首先我们做机器人的话，我们肯定是要做做硬件，肯定要有一个硬件，有一个本体。所以我当时做了这个本体meny，当时是没有g one这些现在非常可以SS到的的人形机器人的硬件。在做完这个之后，我还有一些paper是做simulation以及air environment。比如说mojo playground和MB lab，这两个也是现在用的，大家用的非常火的，用的非常多的一个reince learning的environment。然后我们还有一个system fiction的工作还没有发表，这三个就相当于硬件以及什么model这个机器人，以及我们怎么把real的机器人更好的把这些参数更好的放到simulation里面。这三个属于第一部分就是本体本体机器人本体相关的的工作。然后第二部分就是我们有做data，怎么样让同学们怎么样让同学们depression，或者说我们做human的主要原因就是想做想learn humans，这是我比较相信的一件事情，所以我们做了一些他可能是DIY，包括最近刚发布的这个specialist，是用于采集人的test mancuso tions data，the vial what data.",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:03:24",
+      "text": "还有workforce里面也有一个，它采集的是人的how body的no prehension ve data。再加上我之前其实有一篇returning的paper，我们我最近可能会还会再release一个returning tool box。这是第二部分，就是怎么样把人的数据人的数据采集下来。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:03:49",
+      "text": "第三部分其实就是怎么样使用这些数据，比如说我之前做的beyond妹妹和super妹妹这两个妹妹，其实主要还是用的怎么样使用人的motion data去说出来一个the level的checkers。这个low level checkers相当于就是in charge of react behaviors和就平时所有的这些baLance，还有还还有nobody的ordinations。通过这样一个system system zero，我们一般叫system zero这样的一个一个controllers来来来handle这一部分的工作。然后最后一部分是就是怎么样有一个b to planner，或者怎么样做一些pass application。对我我的我的研究一共就是这样四部分。我可以再复述一一部分是本体，另外一部分是data怎么来，另外一部分是怎么样去用这些data，以及最后怎么样做一些application。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:04:59",
+      "text": "像application的这个部分也是后续的会有的工作，我理解那个可能会到偏S一的部分。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:05:09",
+      "text": "对，那边比较偏SE我们有一个paper就是workhouse，其实它是既有S0又有S一的paper。他我S0的paper比较少，几几乎就几乎只有这一篇。但是我们可能我们还会最近会release一篇sens mac的paper，我可能也会把它当做是S一会用到的东西。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:05:34",
+      "text": "所以真的是方方面面从这个硬件的到训练的platform到数据到数据去训模型，到模型的应用，把这个人形机器人的方方面面都给问题都给解决掉。在一个简短的问题就是为什么会对人形机器人这个方向这么感兴趣呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:05:54",
+      "text": "我我我以前觉得人形机器人很酷，或者说大家很多人都是看着不顺动力的人形机器人视频长大的。人形机器人本身是一个非常有意思，非常有挑战性的，我个人认为非常值得作为研究来做的topic。但现在人形机器人，我也是最近几年才意识到的一个事情。就是我觉得人形机器人可以让我们人去教会机器人做pass，变得简单很多。也就是说我们可以简单的从人身上采集data，然后得到人的这个skill。但是这个人的skill到底用什么important去执行他呢？其实人性机器人是最。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:06:52",
+      "text": "庞大的对所以其实这个点就在于说人形机器人这个形态，它可以完美的你和机器人和人的这个差别，就是通过人的这个形态，让机器能够从人的身上学到更多的东西，更快的学会做事情。是这样的一个逻辑吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:07:11",
+      "text": "这是一个对，这是我觉得做我觉得人形机器人存在最重要的一个原因。我我反倒觉得我反倒觉得有有很多人说人形机器人可以抵扣掉任何为人设计的，不就是我们现在人工作的环境，大部分都是啊，怎么说呢？他们的建议是什么？他们的建议是人性机器人能能直接代替人去体魄，会到了某个pass里面。因为日常生活中的所有的环境都是为人设计的。我我我具体忘记这个事，这是另外一个比较常见的clam对吧？我觉得更重要还是数据，或者说更重要的是怎么样更scalable的方式去获得一些demonstrations，或者说获得一些sof某个task behavior。然后这种情况下直接从人上面采肯定是最scalable的方式，然后人形机器人是最能把这些behavior execute的的硬件或者的系统。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:08:29",
+      "text": "对我也确实也听到很多人就是说为什么需要人形？其实有一个点就是说因为他要适应人的这个环境，所以他要用这个人形的形态。其实从应用的角度来，但是可能从差远你的这个视角，或者是很多人也会这样认为。其实从学习的角度来说，尤其是数据来源更方便的角度来说，可能这个构型是因为它跟人是一样的，所以它可以复用人的这个数据。对我再多插一个问题，灵巧手这个事情，你你你会认为需要跟人的手的形态一样的硬件吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:09:03",
+      "text": "我觉得这个逻辑就这个问题很好啊，这个逻辑是相似的。我觉得ultimately无论是回答说营销手有几个手指，或者回答人形机器人到底要不要有腿，我觉得这个最终的答案，最终的结果肯定是有，而且和人一样。但是你做到什么程度就可以大规模的可能是另外一个问题。我觉得ultimately可能过十年、20年之后，他肯定是一个和人几乎一样的ethology，以及能产生人能产生的所有motion和contact force。但由于安全经济成本的问题，可能在这个之前就已经能大规模的depo了。是。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:09:55",
+      "text": "明白。所以其实就是这个可能过程中他会有一些取舍，就是把这个构型简化掉，他可以做一些事情。但是从最终的你需要跟人一样的这个能力的这么一个机器人来看的话，可能大概率还是需要跟人一样的构形，是就是包括手指的这个构形之类的。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:10:19",
+      "text": "对，好，我们也就再回到这个supermac。因为这个工作最近一段时间，我觉得可能是最近1年到1年半，甚至可能更长的时间里面，在行业里面，就是整个学术圈，我觉得能够引起这么大的一个关注的工作真的是非常少。所以我们今天的采访也主要围绕这个super mei，在有一些关于这个工作的一个具体细节的一些问题的之前，可不可以先请家园帮我们整体介绍一下这个工作。就是你当时为什么想做这个工作，然后他你就是想要解决的这个问题和达到的一个效果是什么样子的。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:11:05",
+      "text": "但是为什么想做这个工作，还是要回到怎么样有一个非常好的system in for human。其实最近几年大家都有很多探索。然后一个最简单最promising的way就是做motion tracking。然后你通过check非常的motion，你可以把这个a level controller shape到一个可以做任何人能做的motion的一样一这样一个行为。但这有一个很大的问题，就是我们很难去去去很很难scale到一个非常大的data set。具体来说这个scaling有有三个access，我之前在coral的时候有the table里面有讲过，第一个是data，就是这些data从哪里来。但是现在其实这些data，无论是从某motion capture的这种光学动补，或者是从视频reconstruction出来的data，它都是非常质量很非常多，而且有很多高质量的data。这一部分已经算是被解决了。另外一部分是我们怎么样有一个formulations去我们的reward要怎么设计我们的observation actions和一些termination的设计应该怎么做来让给定任意一个单单个motion，我都能圈出来一个policy可以去check这个motion。这个其实是比较秘密的秘密部分解决的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:12:49",
+      "text": "但是还有一个问题就是怎么样调怎么样真正的去在这么多模型里面去选，怎么样真的。这个实际上看起来是非常困难的一个事情。有两种以前有两种办法，一种是我缺很多个S然后再成单独是一个general track，这个其实就是比较秘密，之前就是这么做的，但是这种distortions它其实很难skill，而且他有可能会损失一些性能。那是另外一种方法，是我在一个大集群上面劝这个大情绪上面劝我，best size够大我对，这么大的一个data set，只要我怎么说呢？我烧的足够的compute，我三号还是能把这整个吃下来，这是Sunny的做法。大家普遍认为SONY的performance肯定是比大部分做disputations dispute来的gentle trackers的performance好的。但是没有什么其他人可以去劝像Sunny这样的gentle trackers，因为他他他他需要太多卡，他需要至少64张，大家一般会这么认为，他就是四张140。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:14:24",
+      "text": "所以当时我们想把这个computer问题给解决掉，通过用新的算法，通过一种新的算法。在之前相同的formulation，就无论是sonic还是super mimic，它都用的是比较的mini部分的formulations。也就是这些reward observation actions和terminations state distribution这些到底应该是怎么去写？但只不过比较当时是只能做single emotions或者若干个motion，然后Sunny把它skill到100千10万10万个模式，然后superman也是。然后用这种这这样的一个formulation，再用另外的automatic或者说另外的算法去把这个compute给降下来。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:15:21",
+      "text": "在在Q辩论上面为什么会很重要？就是这样一个逻辑。但其实它也有很多extension，就是大家因为我们找到这样的一个算法，这个算法具体其实就是model base RL的算法，它是一个非常简单但又非常有效的方式。其实大家以前会很希望这样的方式是能用的。但是以前三号没有没没有三号没有三号没有work。但现在你发现这个work之后有很多extension，不仅是新闻也可以用吧。所有做road的可能大部分都会换到这样的算法，而不是用PPO了。这是他另外一个他出圈或者他合伙的原因。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:16:13",
+      "text": "对从所以其实从刚才描述的这个工作的最初的这个想法来说，其实还是希望能够把这个motion tracking这个事情，或者是一个general tracker这个事情真正做出来。然后之前其实大家都是在尝试着怎么去解决这个问题，包括从这个一个MOE，包括把这个数据量往上上。但是数据量往上上的时候就是问题就是说它需要很多的compute。可能基于这个逻辑就有了最开始想要说能不能用更少的算力，能够把这个general tracker给做出来这么一个点。所以你你你才会想到说，要不要试一试这个model base的RL这个方向，而不是传统的大家用PPO去训的这个方式吗？还是说其实你想去做毛头贝21这件事情本身跟刚才那个想法它是平行的。都是想说同时这是平行的。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:17:12",
+      "text": "甚至其实是我在做motion tracking之前就尝试想做的事情。但是那个时候我尝试在狗上面做过四足机器人。但是当时的formulations不够好，他很难。首先是他他的review比较stars，还有他的initial contributions也没有很好的去shake。或者说当时我是处于一个非常满意的方式去做model air，然后当时是没做work的，后面有了beyli之后，有beyond的formulation之后，我又做了一遍才把它做work的。就是说model base IL本身这个扫码或者这个算法，它可以应用到很多的task。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:18:07",
+      "text": "Motion tracking可能是一个非常适合他的task。先在motion check in上面做work了之后，你再把它改到别的task，会其实会简单很多。我一开始是在别的它上面做的，但是没有做没有成功。后面在motion check in上面做了。做成了之后，其实你反过来再回去看那些task，你反倒是能可能能能一定可能是可以做的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:18:33",
+      "text": "所以其实这个工作对于整个community来说更大的一个贡献是它展示出来了这个model base RL有可能做work的一丝曙光，然后让大家去敢尝试这个方式。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:18:44",
+      "text": "对吗？没错，我觉得这个是很重要的一点，或者说很很多时候很多一个时候一个东西到底work还是取决于到底有多少人在试多少computer power和brand power烧在这个方法上面。如果你有一个很好的例子demonstrate出来，这个方法是work的，而且它很简单，而且它有很大的收益。那么就像supreme一样，会有大量的人去尝试把它apply到别的别的task上面，然后也把它也把把它做出来了。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:19:32",
+      "text": "对，那这边其实也想说再深度的去了解一下，因为可能我们的有一些听众也没有那么的技术背景，所以其实这边也想请这个家园帮我们稍微解释一下这个model base RL和可能像四主管人形机器人之前常常用的这个PPO。它其实你我理解应该是一个model free RL的一个具体的一个方法。就是从你的角度来说，就这两个方法有什么区别，有什么问题。然后包括为什么之前其实很多人都知道，如果有这个model base RL，他可能相对来说收敛的速度会更快一点。他在检索的时候，毕竟那个会不像model free那种，他就是纯粹暴力搜索的，非常吃compute。为什么之前大家都没有做work model base RL这件事情？然后这个是第一个问题，就是可以帮我们稍微的科普一下这两个方法。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:20:38",
+      "text": "Model face l和mode face IL主要顾名思义就是它这个算法需不需要知道model，model需不需要有那个dynamics的models。但其实一般来说是需不需要知道有dynamics model的轿变或者greeting。因为无论你在用PPO还是在用name，你都会嗯你你都会你都你你都会知道这个model到底是什么。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:21:10",
+      "text": "或者说只要你在做roles，就是做simulation里面training，其实你本质上你已经是知道这个simulator，它到底在simulate什么东西。它的equation，它的物理现象以及它的它的permeate到底是什么。其实你其实你其实本质上你是知道的，只不过就是对所有的新to real的touch来说，都是这样的。只不过你用的算法，如果你在用model free的算法的话，你是不会去用到这些你已知的simulation的这些信息。你是只通过sample，是通过在simulation里面roll out，然后得到一些set action transition以得到和reward，然后去做一个规则的估计。这个估计是用sample，用school score function的方式去估计，而不是在在你估计这个规定的时候，你没有用到没有用到analytical的，或者说没有用到simulations的，没有用到simulations model。但我觉得这个说起来很抽象，就是对于没有如果不是非常的看那个背景的人来说，以model base一般一般情况下，我们会认为说你会去求一个and little grieving。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:22:40",
+      "text": "就是由于你通过defensible simulation也好，通过lend model也好，你能拿到这个policy guide ents的analytic policy guide ents，这种情况下，它的data efficiency一般是非常高的，就是你不需要去做很多sample。但是但是以前data efficiency它不代表computer efficiency，或者说不代表workout的efficiency。以前大量的model base model base，the aggression，它都是啊只需要少量的data。但它其实不是非常pretty critical，特别是对interview这个领域来说。Into you, 你在simulation class data约等于你的data是free的，或者说你有无线data。这种情况下大部分的model base IL它虽然data efficiency它只需要少量的data就能圈出来，但它不practical，它不使用，大家不会选择去用它。因为他他的很多design可能让他劝的慢，而且需要更多的确的慢，以及它还是比较复杂一点的。就是data efficient，这个efficiency和computer efficiency是不一样的。而且它在on policy的learning的三道比也是不一样的我我我我个人觉得在新出售的情况下，你没有任何看这个data efficiency的意意义，因为你的data约等于是无限的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:24:36",
+      "text": "在在system 0这个test或者说这种controller，我们现在大部分这种人认为做real是最有效的方式。在这种情况下，super mimic约等于是去把以前很多model base IL的formulation去做减法。因为model base IO和以前很多人做moto base IO有一些美好的想法，就是有朝一日我可以用真机的数据去improve我这个land的model，然后你在这样一个用甄姬上面采集的数据land model下面做model base l，这是个很好的想法。但是在现在的simulation的能力，以及现在real的技术已经这么强大的情况下，这种想法可能不是很practical。所以就super me相当于把这种这个想法扔掉，从而你能去掉非常多的assumption和把问题变得非常简单。在这种情况下，它不仅data efficiency高，它的computer efficiency也高。同时它workforce and。也更更快更快。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:26:12",
+      "text": "对，所以我我我理解一下，这里面其实这个model base RL它常常这个model它是要么是一个learn出来的一个dynamics model，要么它可能本身在仿真里做。如果这个仿真器它本身是可微的，那它其实也是可以提梯度。Super mimic它其实还是learn一个dynamics model。然后那可能之前有一些尝试是说我这个就直接是上真机对吧？就是在这个真机上面去弄他的这个胆namic操作。但是咱们这个其实还是在仿真环境里去learn出来，应该是说在一个刚体的仿真器里面去learn出来一个奶奶max model。我不知道这样总结。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:26:55",
+      "text": "是不是没错没错，之前也就是对于这么细的这么复杂的系统，它是不可能纯用真机的数据的。之前有一些设计，或者说不仅是baltics，可能有一些simulation或者玩游戏之类的设计，它都是是是我不能拿到授权信息，然后我必须拿从一个非常noisy的real data也好，或者说非常noisy的observation里面，我需要先提取出一个city and sit。他他才能这样的一个model。但他实际上用的时候，其实他就是只是在用simulation。但他希望他有朝一日可能可以用66的data find 2，或者说它它的problem set，这个不practical。对，导致他需要一个非常复杂的东西去做。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:27:55",
+      "text": "我理解。那我可以再总结一下，比如说当然我们后面也会有一个问题去问，就假设说有一个可微分物理引擎很好用的话，那维持现在并没有，那是不是还需要去用刚体的这个仿真器来去在仿真里面去learn一个dynamics model呢？这就把这个问题先提前一下。对。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:28:21",
+      "text": "我觉得如果有这样一个东西，而且他很快的话，那那那确实肯肯肯定肯定可以用。但是可能最近有一些尝试，而且由于是一些language models，foundation models, 可能他有能力去为不同的机器人，不同的task专门写一些特质的simulator。然后这些simulator是可以的，这完全是可能的那如果有合适的这样的simulator，我可能确实会选择干脆blann一个model了，我直接用这些deficience ata但现在可能还没有一个非常scalable的，或者说public place在无脑的方式直接就可以可以可以直接就可以有一个definition simulate它够快，然后他的guidances够好啊，然后他可以非常简单的发给到不同的task上面的用的。现在还没有这样一个东西。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:29:26",
+      "text": "对，再回到刚才有提到说你之前其实在四组狗的时候就尝试过用models RL去做，但是当时没有做的很work。然后直到可能这个beyond limited提出来一套这样的一个formulation之后，然后再尝试人心机器人上去做，就发现他这个事情能做work。这边其实也比较好奇，就是这个beyond mimic他提的这个formulation对于能够把这套东西做通的帮助是什么？然后整个formulation是什么，也可以帮我们介绍一下吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:30:01",
+      "text": "我觉得最重要一点就是我们怎么shake这个states space。或者说李敏敏也好，比方敏也好，或者大部分的motion tracking task也好，他会把机器人reset initial到reference motion附近。而且当这个机器人远离reference motion的时候，它会minit掉。也就是说这个one model只需要学习在这个reference motion附近的set transition model，said ancient是model。这种情况下这个models models会好学的多，同时motion产品又有非常dance的reward，就是单纯的tracking，这也让这个model base I要好做的多，这两个东西加起来是super mini，或者说他让这个motion chicking变成一个变成一个他最最早最早的work做work的的task。但事实上他们做work之后，其实你可以把这些set的termination和initial的的这种condition给relax掉。你也可以把这些单词reward的要求给rex，只要你有一些比较好的c direction去sample它都是能work的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:31:34",
+      "text": "所以这个是意外的收获，因为本来大家会觉得，我我我怎么去去learn他这个dynamics model，它其实或者是说就叫这个word model，它可能有要很多约束但实际上发现可能就是这些约束不要那么严格，可能也可以学到。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:31:57",
+      "text": "对，但当然肯定还是要加一些prior或者说加一些比较聪明的reset的方式。我觉得reset或者说sample的dirigo tion还是非常重要的。以前可能10年到5年前，大家比较喜欢的一个story是我from grass什么pride不加，然后这个机器人就学会下棋，学会走路，就是非常要求有一些inspirations的task。但是现在可能大家真正做deployment，做特别是做system 0的话，real的话大家还是想尽量的多一些fires，特别是对于humane来说。Humanity的话其实新闻认为用human prior或者说用human motion prior是非常自然，也是非常便宜的事情。所以大家可能不是大家大大大大大家允许有用这些prior去shape city也好，去shape reward也好，在这种条件下，model s21会work的好得多。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:33:21",
+      "text": "对，像你做整个工作的时间也蛮长的，就是应该有将近一年。最开始其实做这个尝试的背景也是在于说这个model bus。然后可能在这个方向上面其实很多人提，但是都没有做work的。在这样的一个行业压力下去做，你在整个工作期间应该有很多我不不知道是否顺利，这边可以分享一下，是不是一直顺利，或者是有一些什么样的卡点，你后面怎么克服的？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:33:53",
+      "text": "女士的mol是什么？",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:33:58",
+      "text": "就比如说像之前有一个叫robot war model，他可能也是类似的这个想法。对，但是他可能就是在真机上面。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:34:09",
+      "text": "他们是ETH rx做的。他们想要有robots models那篇想要有征信数据，但是没有真正的用。然后后面有一篇follow up this model with more，那天是用完整体数据的，他们就比较像是他们是想强调一个用自己的数据可以improve这个model positions，然后让这个policy有更好的效果。这个也不能说不过，我觉得他们没有什么对和错之分，只是单纯的从application上面讲，做这个他可能更难以吸引眼球，也更难有更更大的impact。对我他他他他他也算是我给他。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:35:03",
+      "text": "然后回到你刚刚那个问题，就是我们做的时候有没有遇到什么困难？肯定是有很肯定是有不少的。但是这一开始我们是知道他在graphic里面还是work的。在great graphs里面有super check和control AE这两个其实就是效果不错，也是用一样的思路，就是我认了一个one models，然后再做that application through time，直接拿他的analogy distance去做policy的update。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:35:45",
+      "text": "但是graphics的话有一些。比如说他有一些他他不是一个part of the able system，以及他没有一些33T，他也不需要做一些development，就是他的model是非常理想的。所以我们我们一开始知道，在一个非常理想的model，相当于它是work。所以我们尝试去让他尝试去往这个甄姬那边靠。在这个过程中，肯定是遇到了很多各种各样的问题。我们有我们那个仓库，我们自己那个自然资源仓库，应该有两百多个PR，就是解决各种各样的乱七八糟问题。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:36:38",
+      "text": "主要的一个问题其实还是一开始权力的稳定性。我们一开始很没有把握这种参数调控的情况下，以及已经有很多东西没有想明白的情况下，确定是非常不稳定的。就是经常劝到劝着劝着可能劝一晚上，他就直接policy不稳定。Policy不稳定之后，输出了很很lazy的action，然后把similia把simulation干到爆难，然后难public到所有的网络。我们经常遇到这种问题，然后这种问题是极极极难极难极难差的。就是你也不知道他吹到什么时候他就烂了，这个时候很痛苦。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:37:26",
+      "text": "然后我们后面也是做了一些减法，并且做了做了一些比如说在在neural里面加点运动这样的一些操作，让他的权利的稳定性变得好得多，并且我们其实一开始用了，我们一开始reward model、determination model都是land。但他后面我们发现还是能用analytic的，能的快速的算明白的东西，还是直接算。这种情况下你整个整个loop会稳定很多。比如说reward的话，你在addition非常有error的情况下，它OD如果是认证review的话，它可能会跑到一个很高的值。但是analytical算出来的他他他他他只会它只会变得它只会变得很差，这个rewards会变得很低，而不会说跑到一个很高的值。然后引导这个policy更趋更倾向于去做那个本来就已经OOD的的行为。对我们这还有一些比如说value方式的keeping，其实我们后面加了很多这种可以叫用到bias？",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:38:51",
+      "text": "可能也可以叫你the bias，就是让他比如说我们我们我们知道我们知道这个value方式，认出来这个value方式它最大的值应该是多少。那我们可能可以把它对比一下，这样的方式去增强整个圈定的稳定性。对我觉得training的稳定性其实是我们做这个项目一半的时间都在解决的事情。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:39:16",
+      "text": "另外一个问题是development的时候，其实一开始我们用back vacation through time，就是像所有的graphics的工作，他都是只做application through times。也就是说他说要零点，他说要若小于一秒的的时长，如果小于一秒的时长，然后算这个的accumulate reward，就是把这每一步的reward加起来，然后这个作为你优化的目标。这个优化的目标它他在motion tracking这件事情上面，他是可以做得好的。就是说你在simulation里面play这个motions，它是可以check的，它是可以正确的check的。但是它这个优化目标其实是非常meos c的。就是说他他只考虑他只考虑最近小于一秒内的这个事情，他太近视了。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:40:19",
+      "text": "然后他在development再到新的机器人，或者说他就算他在simulation里也好，在在这里面也好，他只要受到一点点扰动，他这个时候他是不知道不知道去touch itself，就是不知道不知道。比如说我现在就是简单的站这个机器人站着，然后他在check一个站着的目标，然后我轻轻推他一下，这个机器人他不知道我需要把脚迈大一点，我往前大踏步就一步就能把自己给保持平衡，他会选择一个，因为他看不到疫苗后的事情，他看他他他会选择一直做这个，一直stumble。就是他会不敢把自己的麦脚脚给迈出来，他会一直一直踉跄，然后一直往他他他会一直往前然后飘走。他的这个trend object其实是比较重要的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:41:23",
+      "text": "我们发现在interview的时候，如果他会这样的这drifting的情况下，他在肉里面是根本deep不了。我们之前一开始在real里面deport的时候，就是完全不work，这个机器人一直在那踉跄，就算站着都站不明白。但是在这里面不preterm它的话其实也还好。后面我们整了半天搞明白是还是需要有一个很长的一个objective。也就是说我们做了我们认了一个critic，然后将这个objective变成一个in final horizon的objective。也就是说这个机器人会考虑无限长时间的的收益，在这种情况下他他就会去去违背一些短期的收益，然后让自己能做平衡。能对，能把主要还是看disturbance，看在看disturbance上面他会做的很好，然后让这个to real的employment成为可能。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:42:35",
+      "text": "对，听上去还是有很多的挑战。其实最终做成了很多的结果，可能也是因为克服了之前的一些问题。对，包括你刚才提到就是他可能原来就只往前看一秒的，后面可能他可以要想到中局的一些情况。对，那像整个过工作的这个结果是符合你的预期的，或者说你在开始这个工作的时候，当时有没有一些设定一些什么样的一些目标预期的一些效果。那目前是不是这个结果是达到预期的呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:43:14",
+      "text": "是的，他是达到预期的。我们一开始在小的这个线上面就已经看出来，他就是快，他就算是单motion他也快。他我们一开始肯定是的话，肯定可能有10秒的motion，然后两分钟三分钟。模型比如说the f一的dataset里面的demotion，它就已经比BR秘密之类的formulation快很多。不是我比比比比较秘密的这个code hot base或者说整个pipeline快很多。然后我们scale到了放一的时候，我们也发现其实就已经完全PPO之类的。之前比较妹妹的code就是完全比不了。那个时候我的所有的code就开始用这个000。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:43:59",
+      "text": "就是在项目的早期，就已经能预见到他肯定是有多个数量级的收益的，就是会快100倍的1000倍这样的一个收益。但当然调到很大的数据集的时候，比如说崩溃的时候，还是有很多不同的问题。比如说当你的data set很大的情况下，你学完这个忘记那个。特别是在一些很难的data data很难的motion上面。比如说后宫复发，还有在地上滚，这些apple betting的翻来翻去跑来跑去这些东西，它其实他还是需要一定足够的sample，而且而且你如果sample的不够的话，他一下就忘了。所以我们是相信他可以希望这么大。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:45:02",
+      "text": "但是我们一直可能花了一两个月2 3个月的时间在解决这个最后比较长尾的，或者说我们想把那个failure rate或者真的是的motion降到0，这个其实是比较难的。但其实这个反倒我我我感觉可能也不是非常的重要。如果你是啊这个是单纯的加GPU，GPU数量可以解决的。那像你的sample的best size大一点，我们如果你是公司或者说如果你是比较大的lab的话，我觉得也确实没有必要追求真的只用一张卡去劝这么大的磨损。但对，但是我们为了把这个papers的数字变得好看一点，我们其实花了不少时间去弄这个去设计一个sample，就是一个return base的sample，去解决这些躺肠胃的问题，这个是不是很符合预期的？因为我们这个项目初期，我们是相信我们可以很快的把可以可以无论是从大量模型scale到大的模型，它都应该能解决的很好。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:46:27",
+      "text": "对，所以其实现在就是说当那个数据量增大到极大的时候，他可能还是会有一些遗忘的这个问题。然后就是可能后面花了很多的时间，其实在解决这个问题上对吧？对嗯对，那那其实我们也刚聊了很多关于这个super mimic的这个工作产生本身的一些故事，包括怎么想到这个工作的，以及过程中的一些卡点以及解决包括预期。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:47:03",
+      "text": "那就这个工作本身我们也想聊一下他这个方法上面的一些东西。因为其实super mimic，其实咱们这个工作里面也经常会提到这个word model。当然这个word model其实这个概念在现在居人智能这个领域经常听到。你但是真的把它搞得清楚，或者是说分类分的清楚的，就是可能工作我觉得这样表述也不太，可能我们也想再更多的了解一下这个word model本身是什么，包括super妹妹他是怎么用这个v model的。对我我先初步解释一下我的理解，看看对不对。然后可能那个茶园可以在针对方法本身也可以帮我们介绍一下。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:47:54",
+      "text": "他这里面其实有两个事儿。一个其实我们最终是需要要去学一个机器人的策略，要去学一个policy。但这个policy它其实是基于这个model base RL来去学出来的。但这里面过程中你要学一个model，然后这个model其实就是dynamics model，其实也就是所谓的。Word model，那那这个dynamics model它其实也是学出来的。所以他学的结果有两个对吧？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:48:26",
+      "text": "就是一个world mol一个这个policy。所以这个也回应到了，咱们那个论文上面有一个图叫one loop to learners。我不太清楚我我我的这个理解对不对，也可以请这个菜园帮我们再详细介绍一下这个方法。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:48:43",
+      "text": "你的理解在supreme的语境下是对的，但确实我models在robotics现在滥用的非常严重。但这次微博里面镜下的one model是最最原始的one model，最正统的one model，它是最classes one model，也就是也就是一个dynamic model，以及对应的环境的remotivation。还有啥？",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:49:18",
+      "text": "所以它的定义实际上是一个比如说状态转移函数这样的一个定义，对吧？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:49:24",
+      "text": "在在比较传统的定义里面，它其实可以等价为就是一个environment。然后它可以一个simulator以及对应的reward determinations，我觉得也可以叫生活model。他只要能预测未来的给定当前的的状态，预测未来的状给定当前的状态状态和和action，预测未来的状态以及reward extermination，它就可以作为一个model，它就可以称之为vo model。但这是一个非常传统，非常control或者robotics的定义。有很多其他的定义在video generation models以及在一直在。主要是比如这个是model被引入了更多奇怪的第另外的定义。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:50:18",
+      "text": "对我不确定要不要展开，稍等一下，因为我本身也不是做video generation model的，但是那边会引申出来action condition or model。但对于video generation来说，加这个action condition的。对对对，钱说的是对的。但对于一个simulation来说，它它就是action condition的，所以我们不叫x condition model，虽然我们是action condition model，那还有world action model也是video generation导致出来的就是它这个model既predict action，就是说它它这个model它既是one model，也是我们这里说的policy，或者说的actor，或者说controller。这是因为因为做video generation model，他他一般是直接predict state。他会和他会直他一般会只是直接predit observation，也就是这张image的sequence，它比较少的关注这个sequence，image sequence背后对应的hidden city以及action，他没有任何action的information。所以当他们把这个new generation称为默默do之后，需要加很多前错或者中间的词，或者是后错来来来更清晰的定义这个东西。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:51:47",
+      "text": "对，所以其实我们明确的就是super mimic里面的这个word model，是一个控制领域里面对于WOR model的一个经典定义。其实就是这个dynamics model，而跟现在大家的其他的的世界模型是不一样的，对吗？对，然后就刚才提到的这个具体的模型的框架和方法上面对这边也可以帮我们稍微简单介绍一下。就是说他方法上面，我因为我看到咱们那个一个图，就是从采数据到新模型到改策略，甚至包括说这个世界模型它干了什么事儿，然后对于后续的这个控制策略干了什么事儿，然后策略又怎么去调整呢？整个这个loop是什么样子的，也可以帮我们介绍一下。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:52:40",
+      "text": "首先我们simulator，这个simulator是光choose它，我们认为这个simulator是good enough to replace the real world。就是我们一般拿这个simulation去做into real，他就能work。我们有这样的simulator，然后我们有一个random inne the policy在这个simulation里面roll out，他一开始可能会做非常混乱，非常crazy的behavior，也可能就是他可能不停的摔倒，可能在地上打滚whatever is。他在这个simulation里面采集到的state action，set act和next state的数据是我们要的东西，我们会把它存到replay after里面，存到current state，current action和asset，以及有可能有reward termination。但是在一开始这个框架下面或者general的框架下面，这所有东西都可以是真的，也可以是antics的，他们被存在的offer里面。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:53:44",
+      "text": "然后在第二步的时候，我们会通过另一个我们另一个new network，given当前的set action，predict下一个C然后再然后拿这个repair up里面的state去监督。当我们穿的时候会做一个auto regress road，也就是说我们会从repair bucer里面拿出一连串的actions，然后拿出一个initial set，然后我去roll out这个actions，用这个new level去做这个actions，得到一个you will network predict，say sequence. 然后把这个say sequence与simulation里面记录下来的，say secret去做做做对比，去做这种监督。这种情况下可以学出来一个提出了一个new network。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:54:42",
+      "text": "First day他可以correct他自己的一些prediction的area，这是一这是第二步，就是学这个model。然后第三步就是我们只用我们用这个去做out，然后学policy。我们有一个policy也是那种network，然后它和在simulation里面的out一样的，在model里面rot。然后他在model里面roll out的时候，由于work model也好，simulator model和policy它都是new network。你这样做的role，它roll之后得到的reward accumulation，是可以直接对H做做微分，也以及可以直接对policy的的参数作为分的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:55:40",
+      "text": "它这种情况下你可以直接得到policy规定，然后你做做Green design whatever，用最常见的优化器去去做去做去优化这个policy，这是第三个部分，也就是说我们这个stimac传数据，然后fit这个model，然后再improve policy，这是三步。然后这三步会一直一直跑。他们会，他说是个loop，就是我可爱一点点data，然后让我的models check非常的准一点，然后再improve下我的performance policy performance。然后再再看来beta这样的一个不停的一个loop，去去去逐渐的让这个models和policy都变好。而且由于我们一直在更新one model，也在一直在更新policy，它不会出现说policy跑到one model肯定不准的地方的情况。因为我们一直在同步的更新one model和policy.",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:56:57",
+      "text": "所以其实听上去他的这个loop应该是有两个层面。一个层面是从外层，就是从跑仿真学动力学到改策略这个大的路。还有一个是可能在第三步，就是控制策略和动力学模型之间的互相的互相的提升，对吧？就是就有有点像。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:57:23",
+      "text": "他他他他只有一层。我models在第怎么说在在第二步的时候我model是在券的，然后在第三步的时候，one model是是是freeze的，只有policy被更新，或者说整个loop是这样的，show data更新过model更新policy，然后继续show data，this one model更新policy OK。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:57:56",
+      "text": "所以其实只有这一层，就是每一层都是从收的他开始。对像整个路虎，他其实也有一点点像是我们现在有另外一个比较火的概念，就是模型自定化的的意思。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "00:58:16",
+      "text": "可以这么说，或者说他就叫boost act，boots rap，就自己在以前有很多model base IL的工作，他都是assume我已经有一个policy了，我已经有了一个好的policy，然后我去搜data，然后我去real里面搜data，然后我我我可以find to这个model，然后提升我这个policy。但他可能也有一点不predal在into real这个语境下面，对于这一个对于simple mini来说，它是不需要事先有一个已经劝好的policy的，就是已经一个三号的word for，他可以他不需要，他可以放scats。一开始是一个随机随机in nit的policy 1，然后是个随机盈利的。我model他们俩都是没有输出任何有意义的东西，但是你通过这样一个look，你可以把他们左脚踩右脚的把他们都提升起来。但这个其实就是回到我们刚刚说的，他要有一个好的initial seed distribution，以及拥有一个好的reversal，一个dance reverse，他才会做这种东西，才会很简单。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "00:59:37",
+      "text": "对，那像这里面第一步其实仿真，比如说像这个某周口本身，他可能以你自己本身也是一套动力学模型。没错，这里我其实理解就是第二个word model的学习过程，它实际上是从某周口提供的这个动力学模型里面再去学，就是为什么会要一个模型来去学另一个模型。然后这个可能跟我们最开始提的一个问题相关，就是说如果我他足够提能够提供很好的梯度的话，是不是第二个这个word model它就没有必要去再去学了。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:00:16",
+      "text": "没错，它相当于在蒸馏这个simulator，蒸馏馏之后，它既快就是快了十倍，多十倍10倍到60倍。我们paper里面有写，快了10倍到60倍，并且它能他是可为的。他把这个不可为的simulator做了一些smooth和relaxations，让他变得可为了。如果你有一个好的simulator，它跑的很快，比比这几个三层的ALP还快，并且它能提供并且他能提供好的规定的话，那确实第二步是没有必要的对。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:00:55",
+      "text": "但这里面其实有一些数字，就是我就我不太。清楚这些数字，它是有一个什么样的实验测出来的吗？还是怎么样的？比如说像0.64秒，然后32步等等，就这些个数字是它是怎么出来的呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:01:14",
+      "text": "就是一些超参这个算法的超参的话一般是调出来的，它没有没有非常也没有非常理论的支撑。但是对于这个32步或者说也32步也就是0.64秒，对于这个量每一个step是0.02秒的情况下，它其实这个算法对这些参数不是很敏感，在有critic的情况下是不敏感。如果如果没有critic的话，就像我刚刚说的，这个往前看多长的时间就很重要了。不然这个机器人可能就不会平衡，不会不知道怎么样。因为他看不到他看不到未来的未来比较远的事情，所以他会做出一些你不喜欢的行为。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:02:10",
+      "text": "对，所以这个其实也就是刚才提到整个过程中可能有一些问题要克服掉。然后这个可能就是咱们在实验的过程中调出来的，大概可能这样子他才能平衡近视的和长期的这个动作。对然后那你你怎么看现在的这个可谓仿真器的发展？因为其实刚才我们也探讨了一下，就是像魔折扣，包括像这个face x，他暂时还都是钢铁的。那他们应该也有在尝试去做一些可谓的尝试。或者现在其实也有一些创业公司可能也在尝试做这样的一个口味的物理引擎。但是如果这个东西真的做出来特别好用，那可能很多问题都解决了。但为什么他到目前为止其实还没有做出来呢？或者就是你觉得他未来是不是有可能做出来呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:03:04",
+      "text": "我觉得他不是一个做出来就不出来的问题，也是一个好不好scale的问题。我做做仿真器或者描述一个物理现象，forward pass一般都会很会比会比做同时做backward pass会简单很多。我会这么认为，也就是说不可谓的他无论你放什么东西不可为的，他总会更早的被做出来，并且效果会比可微的好。对于一个物理现象或者一个新的task，对这这是这是这是肯定的对吧？那如果如果这两就可为和不可为之间的差距，它嗯他他他如果他的差距不是很大，或者说他需要的要的人力和和computer和comment差距不是很大，那么他很有希望能scale，能被广泛的用。但是可能现在来看，他们之间还是会有很大的差距的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:04:23",
+      "text": "那在这种情况下，如果我已经有了一个很好的不可微的simulator，对于某个task或者某个物理现象，那我完全可以先用先学一个网络去sample distill它。在一定的condition下面，它肯定不是不能我非常完美的代替他。但是他在这样一个home policy center real的loops下面，它是work的。因为他只需要他是只需要fit它的一小部分，然后把它变成可谓这个网络naturally是可谓的，这个可能在做system 1的时候，就是现在大家很多很多人可能会觉得做real to thing，really to thing to real来来real to things will do to them做real to sing。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:05:18",
+      "text": "可能由于一些foundation models，他做的to sing的能力很厉害，在这种情况下做36是可行的那在这种情况下，如果你要把real to sing to real在system 1上面做，我觉得我我我我觉得不可谓的simulator可能会被和可谓的拉开更大的差距。比如说布料的或者是布料其实是比较容易做defintion。比如说我想切个香蕉或者给苹果剥皮这样的pass。你现在让一个foundation model去over fit，专门写一个simula，不可谓的simulator，给这样的task去去去similar这样它是有可能的，或者说绑鞋，大概这样的应该是我说有可能，就是说我就是这这个应该是你可能几条prompt以及几个image或者video它就能实现的。但我很难想象，如果你还要再让他把这个变成一个可微的，或者说你加上口味condition下面现在的model能不能去做，也就是说不可谓他他他由于问题简单了很多，然后更容易死掉的情况下，不一定大家会选择再去喝这个口味的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:06:47",
+      "text": "明白，所以可能就是从scaling和这个问题的可解决的复杂性的角度来说，其实可谓不一定比这个不可喂的仿真器来的好啊。对那像或者说。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:07:04",
+      "text": "从工程的实现上，从需要投入的compute或者脑力或者一般tokens上面说，如果我现在要做1000个，他这一千个他都是不可为的那都是可为的，我觉得可能可能会有很大的区别。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:07:26",
+      "text": "对，那像那个super mimic，其实发布到现在可能也有差不多两个月的时间。然后这个过程中肯定有很多的用户的尝试。对你来说可能印象最深的一些大家的一些关于super mimic的反馈或者是尝试是什么呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:07:48",
+      "text": "有有很多人做有很多人做，再把它弄快很多的的尝试。包括像你刚刚说的，有人把把这个land models和换成直接换成了可谓的仿真，然后让他快乐不少。然后有很多人在调各种超参，以及做网络的architects的设计，让他的速度再快一些。现在大家有很多人看，就是几分钟可以劝老放一把，几分钟、十分钟、20分钟劝劝老范。1 data 3D也就是一个两小时的data set，但我但可能有点overfed这个了，翻译data set，我们还是得挑战这个bonce，就是200小时。因为你在南方上面调出来的很多参数，可能他他肯定会更快。你把网络弄弄小了，他肯定会更快，但是他可能没办法在公司上面做。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:08:52",
+      "text": "另外的是大家做了各种各样的evolvement，有不仅是语数？幼稚园还有booster这些的一些迁移都很快一下就做完了，还有他们做了一些cross body ment的的研究。还有一个比较更更夸张的是他们做古，怎么说人体仿真，他们有一个human有700个肌肉的一个人的仿真仿真器或者说人的模型。他也用这样的方式把原来需要很多张卡，需要四张卡，八张卡券，一两天的在哪放上面券，一两天的这样一个这样一个study，变成可能小于一小时就能吃完。对于一个超级复杂的这样的的机器人不叫机器人。对这种超级复杂的一个人的model，它可以它也可以也有这种上百倍的加速。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:10:03",
+      "text": "另外一些就是没有reference motion的尝试。其实现在包括我之前说过，一开始在没有比较面临没有必要命令inform lation的时候，我尝试做phone scary for motion的training，它是劝不出来的，但是后面回过头来看，其实又是可以圈出来的这你把所有东西都调正确调通之后，其实你换到一些更难的task，其实是很有希望的。有很多人做了非motion tracking task，比如说就是简单的某promotion，就是四组机器人那种promotions以及一些mediation taken pace，这些都是非常有意思的。但现在还没有看有人在有的人去做RGB的view，也就是这十一的real。我觉得这个三号应该也是能做的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:10:58",
+      "text": "如果你本身或者说他是应该是一个非常promising的方向。如果你的simulation跑得慢，但是他信的够准，对一些物理现象现在够准。以前可能你很难去做做IL，但是现在你完全可以完全可以去尝试。对于一些神医来说，或者这样说，如果你的simulation跑得很越慢，那么说那么super mini它越有优势。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:11:42",
+      "text": "所以其实现在的各种各样的尝试都有。然后从增益的效果来说，就像刚才说那个人体肌肉仿真，他可能涉及到的这个需要的仿真时间更长，就是效果。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:11:54",
+      "text": "或者说不了。在四三一的情况下，你有RGB的image以及有这个轴性物体以及会被切分的这些物体以及流体。如果你可以在CPU cost上面，或者在或者就是本质上你你你你之前可能需要完全需要distillation里面做很多sample。但现在可能这个sample数量可以变得很小，然后这些task都有可能可以做。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:12:30",
+      "text": "对，这里其实也提到了像那个物体场景的交互，其实在这个对人形机器人来说，可能接下来很大的一个大家都在解决问题，其实就是跟物体和场景交互。那那这里面其实就涉及到物体和场景本身的建模，以及可能需要有很多的contact rich的这这些个任务。那从你的角度来说，像这一类的数据，或者是从super mimi的角度来说，去解决这类的问题。它的效果是怎么样的，或者预期的效果会是什么样子的呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:13:12",
+      "text": "我不觉得会有很困难的问题，只要你的nation本身和real是够接近的，那他就离你的work。但当然你要找好的，repented of很diverse以及比较diverse的物体。这种情况下你可能要对你可能要找好的repenting，但我觉得它本质上不是问题，问题还是这个task的礼物。我还是取决于你这个姓姓够不够准。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:13:46",
+      "text": "明白，所以其实就是涉及到物体场景交互、contact rich等等就这些。更更重要的还是说你在sam里面这个物体的场景的重建，跟真实的是不是足够的相似。如果足够相似可能就不是问题。如果不相似的话，可能就有很多的OPT这些问题。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:14:11",
+      "text": "我觉得他他的天花板或者说他body by simulation不帮by这个super，是不是咪咪，你把这loop跑起来，它指定是可以在这里面把这个在在是可以。怎么说呢？它的model的精度应该是可以fit这个thing非常好，主要还是对这个sing sing决定的，他的挺好的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:14:39",
+      "text": "就是涉及到这super mm本身它用到的这个数据，以及你如果未来假设说要skill的话，你会需要什么类型的数据，然后大概预期到什么样的规模。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:14:53",
+      "text": "Super me现在需要的数据还是就是修改motion本身，但是其实我觉得这个模已经非常大了，有可能有200就现在非常简单的这个SS到几百小时的数据，其实他已经能cover大部分的大部分的motions。但感觉HI的数据会只是为了obtain interaction的数据，高质量的数据还是很少，导致用这样的模式删品的方式去做，其实很难做好。大部分难点都是在怎么去洗这个数据，怎么把它原始的数据的contact一些miss match给它正确的给他改好。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:15:41",
+      "text": "我之前看了一下wifi这个数据集里面其实有一些手就还是一个比较比较fragrant的一样这样的一个数据。他他既有他是全身加手的，然后他做object interaction的时候有一些手部的动作，其实大部分的手部的动作可能都有点问题。对这样的数据我觉得还是高质量的全身加手的数据其实还缺很多。然后像对这这是对于supermarket或者说对于全市森林来说的，包括如果如果要做object，也不一定需要采采object的pose。如果有如果有一些contact force之间之类的或者take tale的information，其实也可以不采object。其实也比较缺这样的东西。现在大部分的纯dynamics emotions已经够了，就是单纯的这人怎么走路，人怎么跳舞，人怎么做日常的这个手手肘肩到底摆到哪里，这样的cynical ics motions已经够多了。对，还是缺少交互的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:17:04",
+      "text": "对，像交互的刚才提到那个hifi那个那个数据集。对，就是他们的问题是手上的这个动作的精度不够吗？还是说他的哪里的处理有些问题？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:17:21",
+      "text": "因为我们也不知道，现在怎么说呢？我们不知道它的采集的是设备和是在哪一部分出现问题。我们只有这个final的这个数据的结果，可能是他的素材手套，也有可能是后处理的时候有一些问题。那我们不知道这些都是和素材的人以及设备有非常强的关系，对吧？当然他们这个数据集其实也已经做的很不错了。比起比起做这个video reconstruction.",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:18:01",
+      "text": "它的质量已经高很多了。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:18:03",
+      "text": "因为windows reconstruction会有更多的这种特别做of interaction的时候，会有更多的这种遮挡的问题。对，它它和采集的方式以及些设备，以及后面处理的方式，以及他给我们的数据格式都有很大的关系。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:18:22",
+      "text": "明白，所以其实整体上来说，接下来可能往往上去测试的还是这个HOI的数据。就是human object interaction，可能这里面对于手部的这个也不仅仅局限在说我需要有这个物体的可能，通过触觉、力觉等等，或者是手部的这个高精度的重建等等都可以。但这部分数据其实目前高质量的数据还是比较稀缺的对吧？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:18:54",
+      "text": "没错。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:18:57",
+      "text": "对，那呃呃关于这个呃super mimic未来的迭代的方向，你们有在规划吗？还是说可能到目前为止就这个尝试已经差不多了。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:19:12",
+      "text": "我觉得有两方面，一方面是他确实能把很多以前的方法或者他全部都重新做一遍。这个重新做一遍它并不代表着它只是快而已。因为你因为你快到一定程度的时候，快到有若干数量级的情况下，以前很多事情他都可以重新再看一眼。比如说很多massage的东西，它可以变成single set，以及很多套餐全部都可以重新扫一遍。会可能会有不只是快，而是质质变。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:19:55",
+      "text": "但另外一方面是system 0或者center运动控制其实已经非常非常饱和了，已经没有很多东西可以做了。我会觉得新闻的no level control在一两年内其实就能sop的差不多。可以说就是像你踩方向盘，踩油门，转方向盘那么简单去控制一个机器人。当当然当然肯定不是去care它的速度，我只是说通过一个非常小低维的压缩了的抽象的command，可以非常好的控制一个非常复杂的新闻。I robot他的运动控制其实比较难有新的东西可以做。所以其实可能还是得往C31方向做吧。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:20:55",
+      "text": "对，那说到这个system 1，我也想跟你请教一下，就是现在像这个行业里面，大家对于整个人形机器人或者是所有机器人，大家会分层成S2、S1、S0。我们其实在这个时间之前，其实大多数都在探讨的是这个S0。尤其像super mimic，包括motion tracking，其实都是在解决这个S零的这个问题。那像S一的话当下可能因为有机模，像类似SA这种出来之后，大家也会探讨说这个S2的部分肯定是这个基膜，或者是基膜加上一些agent去解决。那S一的部分其实是基膜更能解决一点，还是偏靠做S40的人能解决一点？你怎么看这个问题呢？或者是说你觉得可能接下来要往S一去做，应该做的事情都有哪些呢？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:21:50",
+      "text": "现在其实大家都不太确定S一它到底会怎么样，现在S一可能有三种路径。一种路径是可能最近几年很火的，无论是通过ruber free的data collections像UMI或者如或者是通过它的Operation才human demonstration做behavior cloning，这是第一个路径。第二个路径是做real thing，就是最近比较刚火起来的就是real thing to real。其实它本质上是想把想拿system 0去掉system 1，另外一个路径是我的foundation models，他够强，他他就是能从他pretend position。The simulations可能在大部分在simulation里面的数据是到real。然后能几乎都说的是审一之前要做一个需要负责的事情，那就是33227都要去审一。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:22:58",
+      "text": "也就是说三个路径。第一个路径是有可能做system 1，第二个路径是system 0，把system 1去掉一部分。第三个路径是c sn 2，把C31吃掉一部分。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:23:11",
+      "text": "我觉得现在没有一个很清晰的定论说会发生什么事情。但我绝对是相信一个foundation model或者the models可以够快够好的做system 1做的事情。但他应该很难代替了0。而且而且可能有一些physical上面的consent，就是机器人的散热或者computer散热，它会抱得住，让你很难去在department的时候，真的用一个很大的function model去做。所以我觉得无论是哪一个形式形成零依旧是很重要的。而且不会有。怎么说呢？我对于对于我来说，我觉得我没有没有非常大的改变，还是该踩数据的彩，该劝模型的劝。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:24:22",
+      "text": "其实就是我理解其实更多的做S0的这个部分的人其实是考虑说在S0的基础上加上perception，然后把所有的这些人和物体和环境交互的这些问题都解决掉。那这个部分他他应该是S一的部分，还是应该是实际上也是一个更复杂的一个S0的部分。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:24:49",
+      "text": "我我我还是偏向于S0没有视觉，但是就是我我说的S0测到S一主要还是方法上面，我们用以前圈S00的方式去劝S1。但可能我觉得无论是从cost来讲，或者是从sensor频率来讲，你一般还是会有S0和S一之间的。就是他们会是一个两个不同的模型。只不过不过这么说，以前的S0和S一它是用completely different paradise去出现的。S零是用c to s零是做c to real，用reinforcement的领券，S一是做behavior coming，用supervise的那群他们之前是分的比较开的，但是由于rose thing to real做的好，并且并且并且super money，他们可能都会变成一个into real加reinforcement的另一个形式。那这种情况下他们会他们之间会紧密的很多很多。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:26:06",
+      "text": "明白，其实就是一个是机模的发展，让real to seem这件事情可能门槛降低了。或者是可能接下来有一些什么技术让real to seem把sim的本身的真实度问题解决更好，然后也更快。然后另外就是这个super mimic提出的这个毛豆base RL这件事儿跟这个thing本身这个事儿解决了两个一碰，就可能把这个S1和S2S0的这个训练方法统一了，就变成是这两个东西它可以用同样的这个方法去，无非是可能就之前方法不一样，然后可能现在就是方法一样。但是训练的这个。数据规模和和有一些这个内容会有有有有一点不一样。因为毕竟SE它可能有大量的轨迹，包括甚至一些交互，可能甚至有一些比较复杂的一些交互，都是之前是都是放在这个SE上面的对吧？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:27:09",
+      "text": "之前的训练方式完全不同，所以他们没有可能一起去。现在他们有可能一起去，但他们可能还是会有不同的，就是他架构上面可能还是会有一些比较明显的区分。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:27:25",
+      "text": "侧重点会不一样，可能那个就是S0的S一的侧重点可能会更偏向于这个再低频一点，然后在偏这个需要用一些感知去理解，然后规划等等这些个部分。哼那你对于像类似像vivo和SR这些模型的推出，你你你就是从你自己的角度来说，你的感受是什么样子的。然后对于这个模型推出之前的你和之后的你和包括你对行业的这个观察，你觉得现在有什么样的变化吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:28:12",
+      "text": "我我我我主要还是觉得要to think可能能做了，以前没有想过，特别是RGB的也好，或者说像我刚刚说的软体、流体等这些，他有可能能直接scale到，我可以直接做rose interview，这个是比较特别的事情。但我自己不做任何HN agencies这些东西，所以我也不知道他就是vivo也好，astra也好，他智力上在robots的提升有多大。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:28:56",
+      "text": "对，就刚才提到这个real to seem这个部分具体来说它是他他是怎么展现出来，让人这么大的一个态度的转变呢？因为我自己观察像巨深大概这三四年，从二三年开始到现在，其实这个仿真一直以来或者是像现在就是现在大家都在提的在仿真里面做这个RL，就类似像这个model变SRL这些东西，合用，仿真器本身这都是过往两三年大家都不愿意去谈那个技术路径了，但是现在阿恰出来，可能这个路径就会会非常高受重视。就这里面具体来说的话，就是大家怎么做real to seem呢？就是是用基模来去直接去做生成。但实际上它的生成速度效果会好吗？还是说这里面只是说展示出来了一些希望，其实还是有很多东西需要去做的，包括重建重建part line等等这些其实目前看上去还没有那么成熟。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:30:05",
+      "text": "我觉得是这样的逻辑，或者说它还是个scaling的问题。就是以前如果你专门盯着一个task，你让一个PHC花四年五年去做一个road to sing，他大概率能做过去similar的一个物理现象。比如说这个切牛油果whatever这样的一个好像很难的一个task。可能一个PSD它用它整个PSD是可以去把这个task给simulate好的。但现在你单纯烧compute so talking他他他就他他他就能做出来。那这种情况下，你完全可以同时烧非常多的token，从而得到非常多高质量的simulation的scene或者说environment such that你可以在上面做。我觉得他已经到了一个可以用的状态。然后你可以非常低成本的，也不是非常低成本，你可以不花不花智力去把这个东西藏起来，那那他就很可能能work，对吧？",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:31:21",
+      "text": "所以其实是之前搞这个事情太费劲了，以至于没有那么多人愿意去搞。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:31:28",
+      "text": "之前搞他没法skill，你需要每个task都需要一个PPHD干三年干四年。但现在你只需要烧烧，对你只要烧烤灭器就可以。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:31:40",
+      "text": "对，是烧token，让让那个机器自己来去搞这个事情。对，然后关于这个工作，包括像你过往的这个几个研究成果，你觉得还有一些你想突出的一些问题，我刚才没有问到的吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:31:58",
+      "text": "关于这个秘密，其实他它其实有点像surprise learning。怎么说呢？它但是我们一般说surprise learning它的data是不会变，而且它data sample是IID的，但是这不一样，他他他肯定还是reinforce，但是它其实我们把它变成了一个非常像superfast learning的i fly，包括一之前super track，它之所以叫super，它就是认为它是某种程度上它是一个supervise。这种情况下很多参数的signal会清晰很多，整个pipeline会更加易于调试。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:32:47",
+      "text": "现在现在模型能力里面work的很好的，很大一部分程度还是supervise learning。在这种情况下有更多的工具，以及你在调参的时候的big single会强很多。这是要补充的一点。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:33:10",
+      "text": "对，这里面提到的就是它会更像是这个监督学习的方法的点是在于说它有model，且它的这个model可以是可解析的一个状态。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:33:25",
+      "text": "在有model的情况下，如果你只看一个batch，他和spice learning没有任何区别。他他他的code长得都一模一样，他只不过相当于他在surprise landing。它是两个supersizing，外面套一个套一个这个pipeline套一个loop。首先对于work model来说，它它是毫无疑问的supervise。然后这个policy optimization ation它其实它的loss其实就是accumulation ward加一个符号。然后他的它的形式是一模一样的，只不过他也在外面有一个大loop，一直在改变这个data的distribution。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:34:06",
+      "text": "所以这里面就是vero model，它是跟某周科学然后呃这个呃呃后面的这个动作策略模型，它实际上是去他的这个reward，实际上是跟他的相当于是这个word model里面的这个动作的reference check。去变得更小吗？或者是可以这么说。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:34:34",
+      "text": "你你第二个监督其实就是reference motions。你想你想minimum它你绕出来的motions和reference motion的某个loss，这个loss被以比较奇怪的形式说过，但是他就是一个就是你想命令买这个loss。对对。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:35:00",
+      "text": "所以这里面其实你为什么会特别想强调这一点？是因为大家其实很多人也没有get到super mini，它其实是一个监督学习的一个框架。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:35:13",
+      "text": "它是一个有意思的解读，然后可能可以在此基础上面用更多的toss。我现在发现发现还没有很多sensible on this，对OK。所以可能。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:35:31",
+      "text": "比如说。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:35:32",
+      "text": "比如说比如说最简最最简单的一个，但是也不是不是非常恰当的例子不是非常恰当的例子。比如说我们可以很简单的直接把这个act换这个flow policy。但是我们确实是也没有用这个flow做flow loss做做监督，所以其实也不是个很好的例子。对我只是补充这样一个奇怪的observations。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:36:04",
+      "text": "对然后你觉得还有一些哪些点是值得再去提一下，或者是想要的传递一下给这个社区的吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:36:13",
+      "text": "我觉得我一直有一个抱怨，就是这个是take off是不值一做的。但是现在大家怎么说呢？大家也逐渐意识到这个问题了，但是还是有很多人在做车，不会觉得特别是凶。这根本就是一个非常不scalable的低质量的data的获取方式。所以大家可以多多尝试这个优米形式的。比如说用一用我们的最新开源的specialist。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:36:50",
+      "text": "对，specialist它是实际上是对你这边可以稍微也再帮我们稍微介绍一下这个specialist。它是最新的一个工作。然后他他的这个工作本身是用5米的这种形态的这个末端执行器，就是这个采数据。对，对这个工作，你觉得他他的一些有趣的点是哪些？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:37:18",
+      "text": "这就是一个非常高质量的开源项目。我们优米其实火了很久，但是5米其实可能是三四年前、33年前、四年前的东西了。他有他当时设计的很多局限性，但污蔑是一个非常非常非常非常好的作品。但我们在我们做了一个2026年的人比它会让你的data collection以及data process好非常多。因为我们现在没有看到没有看到可以和这个相比的的一个对他可能的硬件，无论是lab做的还是公司做的好的。当然我们这个是当单纯的一个replication of journalist grapes。我们当时通过replicate或者copy这个journalist的hard way，也学到了不少这种data collection device的怎么skill这种对他question device的的的的的想法。要做这样一个self contain，而且out of the box的这样一个设备，这样一个系统还是比较困难的。你可以可以尝试去搭建这样搭建一下，看看他应该会比大部分的lab的优米和一些公司做的detection device都好用。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:38:57",
+      "text": "对，那像generous他用的那个那那套系统，实际上也没有开源。那他的很多的设计，其实我们也就只能是看一看这个视频，但他训练这个模型看上去它的效果还是不错的。所以就是像specialist它借鉴。比如说我看你们主页也提到inspired by journalist，它主要的点是什么？因为从我的角度来看，我会觉得它的形态上面会更看上去更更简洁一些。然后他用的那个那个camera是应该是一个成品。他他是对对那个。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:39:43",
+      "text": "130的13603。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:39:47",
+      "text": "对，你可以比如说大概介绍一些点，就是说就这个设备它的一些你认为比较好的一些点。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:39:57",
+      "text": "是这样的，jiles它它它模型它模型确实很好，但这个模型好的一大原因就是他们的data location device是很scalable的。那你怎么衡量一个对他clash device unscalable，也就是我现在也就是你问的这个设备到底有啥好处，或者说它好在哪里？觉得主要有几点。对于这样的设备来说，你需要非常容易replicate，或者说任何的lab或者个人，他都能很简单的把这个造出来。在这种情况下，所有的零件要不就是非常简单的3D打印，要不就是产品，比如说这个相机。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:40:49",
+      "text": "然后另外一点是我觉得我觉得这是device不应该做任何的on board computing或者说整个international construction。So in the fly做这种情况下，你不需要任意的线缆连到，你不需要背着一个小背包，你不需要背着或者你不需要用脖子上挂1 quest。因为你把所有的所有的construction放到一个server或者一个大PC上面做。怎么说呢？这种情况下整个系统会变得light wait很多，但当然这两点都是优米之前就有的design and specialist。在机械上面，它去除了优米上的trigger，它变成一个直接用手指抓的的形式，它的特效飞快会好很多。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:41:51",
+      "text": "好的，我说的投票是广义上的投票，然后我们用这个insta 360SI也是看到journeys，他们会在背面放一个apple tech。这种情况下它的定位精度会很高，就几乎可以媲美某cap，至少比HTC bite或者request应该会高一些。因为基本上你如果有一个一直在视野里面的apple tag的话，约等于是作弊。这个精度会高很多，就有很多有很多有很多迭代的细节，会让这个设备变得非常容易用。而且我相信这些事细节是journal他能收到，你现在应该是有一照小时的data的的重要原因。但是我们实验室也好，或者说小公司很很lab也好，很难得到这个规模。但是他确实确实是个很好的不错值得尝试的offer source的项目。因为我们现在没有看到很多很多人在用它，所以我要宣传一下。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:43:06",
+      "text": "确实就是5米。这个工作我在24年的比较早的时候也采访过。然后在那个之后，实际上就有很多的公司来基于那个形态去做产品化的一些东西。然后可能很多人就去买一些成品，再就是journalist他们一直很坚持用这种形态的东西去采，但他们那个都是in house design，然后in house去发给国这个外包公司去采。然后大家可能市面上买的可能很多都是是国内的厂商做的这种成品。对对，所以我觉得你们这个应该是从第一性原理的角度来说，从开源的角度来说，给大家提供了一个继污蔑之后，可能更适合当下的这个数据采集和一些模型的范式的一个设计。你觉得人形机器人真正的能够服务做一些功能性的服务还有多久？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:44:13",
+      "text": "然后再一个就是关于现在读PHD，我觉得其实大家能够沉下心来做个大几个月的这个research的工作已经很少了。现在很多都是非常快的这个research。就是关于这两个问题。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:44:27",
+      "text": "我觉得胸闷动，特别是有牛腿的胸动。他的control，或者说他以前大家觉得他还没有ready to deployment，ready for applications, 主要还是因为他control太难了。现在我觉得没有这个问题，或者说他很快就会一两年内或者甚至一年内他可能会被解决。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:44:51",
+      "text": "那剩下的问题是持有成本很安全，我觉得成本对，但成本很看application。但安全还是一个很难，就是大家没有非常仔细想，而且它非常重要的问题。我不觉得现在任何的机器人硬那些meno的硬件都能硬件也好，control也好，都能真的和人一起工作。特别是在家庭的场景，或者说真的everyday task。我觉得这个后面是一个最最非常重要非常主要的问题，占了一颗心有很多种方式去召开。他比如说我就用一个非常重的底盘，列车轮式的。但我觉得这是一个非常值得深思、值得研究的问题，而且被大家广泛忽视的问题。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:45:54",
+      "text": "现在的机械新闻的硬件是，如果你犯什么错误，是完全可以受伤或者致死的对对模型来说，那英它如果你是用新闻data传的那些，它绝对是最好的平台，你得在新闻乐园上面，在一个非常吓人的新闻论上面调通，还有希望在别的机器人上。但我这个是从单纯从human data出发的。如果你做title off，如果你做那如果你做take off就没有这个问题。但我觉得这里tell和新闻的可能是天然的对立的。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:46:38",
+      "text": "但实际上从应用的角度来说，它的本身硬件的安全性，然后轻量化等等我觉得这些可能也都是问题。因为毕竟假设即使对研究员来说这些都是一个concern的话，那何况是真的放到人的身边然后这个可能安全性也确实是一个最大的问题。但这个实际上不仅算法，就是硬件本身，然后材料本身可能也都是很大的一些问题。感觉现在很多PC都觉得都是要很快的出结果。",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:47:15",
+      "text": "现在实验室的资源和关注的问题可能都远不如远不如工业界，我会这么觉得。所以如果所以有很多片区想早点毕业，有很多人会或者也好专业毕业也好，这是非常合理的。但当然也有很多人他还想读PHD，但可能得想清楚自己要获得什么东西，要获得一个更高的学位，更好的平台，或者单纯到别的国家生活whatever s还是想做一些应用，非常真当是其他的东西，可能可能还是得去去工业界。对。",
+      "speaker": "发言人2"
+    },
+    {
+      "time": "01:48:14",
+      "text": "是的。好，感谢这个菜园，今天我们聊了两个多小时，然后看看你觉得还有一些什么想探讨的话题吗？",
+      "speaker": "发言人1"
+    },
+    {
+      "time": "01:48:27",
+      "text": "没有了。",
+      "speaker": "发言人2"
+    }
+  ],
+  "lab_info": {
+    "summary": "本次讨论涵盖了人工智能和机器人领域的发展路径、模型的进化、数据采集技术的进步以及人形机器人在功能性服务中的应用前景。特别强调了基础模型的重要性与挑战，包括物理实现的难题与数据采集的新技术。讨论还涉及了人形机器人的安全性和成本问题，以及长期研究的必要性。讨论者指出，人形机器人在情绪理解和交互方面的进展，以及通过结合仿真学习与真实环境应用，提高了动作跟踪的效率和准确性。特别强调了模型基学习在实现高效机器人动作学习的潜力。人形机器人的最大优势在于能够更好地模仿人类行为，促进与人类的交互，并在复杂环境中应用。未来可能看到更多结合人需和环境适应性的高级应用。整体上，讨论体现了对当前技术局限的认识和对未来发展的乐观态度。",
+    "qa_pairs": [
+      {
+        "question": "请廖倩云先做一个自我介绍，方便大家更好地了解你。",
+        "answer": "我是廖倩云，UC birk的PHT学生，专注于研究human or robot，致力于开发能理解并表达人类情感的通用型机器人。我在机器人领域是全栈式的，涉及硬件、控制以及data collection device的设计。",
+        "time": "00:00:15"
+      },
+      {
+        "question": "恰园的主要研究工作有哪些重点部分？",
+        "answer": "我的研究工作主要分为四个部分。第一部分是关于机器人本体的研发，包括设计人形机器人的硬件和相关模拟环境，如mojo playground和MB lab。第二部分是数据采集，开发用于收集人类情感数据的设备，例如专门用于采集test mancuso tions data的specialist。第三部分是利用这些数据，如通过beyond妹妹和super妹妹项目，使用人的运动数据来实现机器人控制系统的优化。第四部分则是基于这些技术和数据开发实际应用场景，例如运动规划和高级应用。",
+        "time": "00:05:34"
+      },
+      {
+        "question": "为什么对人形机器人这个方向如此感兴趣？",
+        "answer": "人形机器人是一个极具挑战性和有趣的研究课题，它能够让我们更简单地教会机器人模仿人的动作。更重要的是，人形机器人形态可以更好地模拟人与机器人之间的差异，使机器人更快地学习和掌握技能。此外，人形机器人能从人的运动数据中快速学习，而无需大规模定制环境或硬件。",
+        "time": "00:05:54"
+      },
+      {
+        "question": "对于灵巧手，是否也需要与人手形态一样的硬件？",
+        "answer": "这个问题与人形机器人的讨论类似，从最终目标来看，灵巧手很可能需要与人手一样有多个手指，并且构形与人手相似，尽管在实现过程中可能会根据实际需求进行一定的简化和取舍。",
+        "time": "00:08:29"
+      },
+      {
+        "question": "能否请您整体介绍一下关于super mimic的工作？",
+        "answer": "super mimic是一项旨在解决大规模、高质量运动数据驱动的机器人行为学习问题的研究。最初的想法是通过利用新的算法，减少计算资源需求，使原本只能处理单个或少量运动的模型能够适应更广泛的动作集合。这项工作的重要性在于它提出了一种基于模型的RL方法，显著降低了对计算资源的需求，不仅适用于运动跟踪任务，还为其他任务提供了可能的应用扩展，从而为整个社区展示了该方法在实际应用中的有效性和潜力。",
+        "time": "00:14:24"
+      },
+      {
+        "question": "在很多情况下，一个方法是否work的关键因素是什么？",
+        "answer": "一个方法是否work往往取决于有多少人在尝试、投入多少computer power和brand power，并且如果该方法能有效且简单，并带来显著收益，就像supreme一样，人们会积极尝试将其应用于其他任务并取得成功。",
+        "time": "00:18:44"
+      },
+      {
+        "question": "能否解释一下model-based RL与model-free RL的区别以及为何之前大家没有大量去做model-based RL工作？",
+        "answer": "model-based RL与model-free RL主要区别在于是否需要知道或使用模型（dynamics model）。在实际应用中，即使使用model-free算法如PPO，也会对模拟环境中的模型有所了解。model-based RL利用已知的模拟模型，通过求解得到analytic policy guideents，因此data efficiency较高，但过去由于其设计可能导致convergence速度慢且复杂度较高，在真实环境中的应用效果不佳。而model-free RL则仅依赖于样本和经验进行学习，无需明确模型信息。",
+        "time": "00:19:32"
+      },
+      {
+        "question": "Super Mimic算法如何解决早期model-based RL的问题并提升效率？",
+        "answer": "Super Mimic算法通过去除一些假设，简化问题，不仅提高了data efficiency，也提升了computer efficiency和workforce效率。它在仿真环境中学习dynamics model，并且在某些情况下，随着仿真技术的发展，可能不再需要依赖于真实数据采集来改进模型，从而减少了对外部环境的依赖和复杂性。",
+        "time": "00:22:40"
+      },
+      {
+        "question": "如果存在可微分物理引擎，是否还需要使用刚体仿真器来学习dynamics model？",
+        "answer": "如果有高效的可微分物理引擎，并能快速学习模型，那么确实可以考虑直接使用模型。然而，目前还没有一个通用且易于扩展的方式实现这一点。有一些尝试使用基础模型专门为特定任务设计模拟器，但尚未出现一个能够快速、精确地模拟并指导不同任务的有效方法。",
+        "time": "00:28:21"
+      },
+      {
+        "question": "Beyond Limit提出的formulation对于使model-based RL工作通顺的帮助是什么？",
+        "answer": "Beyond Limit提出的formulation的关键在于如何有效地探索状态空间，特别是在四足机器人的应用场景中，他们将机器人重置到参考运动附近，并利用这种特殊设定使模型更容易学习。此外，通过优化采样方向和条件，即使在宽松约束下也能让模型学习成功，这是之前未曾实现的突破。",
+        "time": "00:29:26"
+      },
+      {
+        "question": "在使用模型的过程中，你们是否达到了预期的效果？特别是在处理长尾问题和降低失败率方面。",
+        "answer": "目前的结果是达到预期的。虽然在处理非常大的数据集时，由于遗忘问题导致在某些复杂运动（如后空翻、滚地等）上的表现不尽如人意，但我们花了一两个月的时间去解决这些问题，虽然并非完全达到零失败率，但这对于一个基于模型的系统来说是可以接受的。",
+        "time": "00:45:02"
+      },
+      {
+        "question": "在项目的早期阶段，你们是否预见到有多个数量级的收益，能够实现快速的学习和适应？",
+        "answer": "是的，我们在早期的小规模测试中就发现，相较于之前的方法，如BR秘密等，我们的模型在单个运动模式的学习上已经快很多，并且随着数据集规模的扩大，这种优势更加显著。尽管在处理复杂或困难的数据集时仍面临挑战，但我们相信它能解决大量模型的问题。",
+        "time": "00:43:14"
+      },
+      {
+        "question": "在super mimic方法中，是如何理解和应用word model的？",
+        "answer": "在super mimic方法中，word model实际上指的是dynamics model，也就是环境的状态转移函数。它是一个核心组件，用来预测未来的状态给定当前的状态和动作，同时也可以通过与奖励模型结合来确定未来的奖励。在机器人控制领域，这个概念被称为one model或dynamic model，是传统控制论和机器人学中的经典定义。",
+        "time": "00:49:24"
+      },
+      {
+        "question": "super mimic方法的整体框架是如何运作的？",
+        "answer": "在super mimic方法中，首先通过simulator生成真实世界足够接近的数据，然后在一个政策（policy）下，在模拟环境中进行 rollout，采集状态、动作、奖励和终止信息，并存储到replay buffer中。接下来，通过另一个网络预测下一个状态，并利用模拟环境中的真实状态进行监督学习，修正模型的预测误差。最后，仅使用模型（通过模拟得到的输出）来学习政策，由于模型、模拟器模型和政策都是新的网络，因此可以计算出对策略参数的直接微分，从而优化策略。",
+        "time": "00:51:47"
+      },
+      {
+        "question": "在该方法中，政策的优化和模型的更新是如何同步进行的？",
+        "answer": "在该方法的第三个部分中，我们首先通过模拟数据来训练模型（fit the model），然后基于这个模型优化政策（improve policy）。这个过程会形成一个循环（loop），不断从数据中学习，让模型更准确，并据此改进政策性能。由于我们同时在更新模型和政策，所以不会出现政策与模型不匹配的情况。",
+        "time": "00:55:40"
+      },
+      {
+        "question": "这个循环中是否存在两个层面的优化过程？是否需要预先有一个确定好的策略才能进行模型学习？",
+        "answer": "这个循环实际上包含一层优化，从外层看是通过仿真学习来改进策略；而在第三步中，则关注于控制策略与动力学模型之间的相互提升。在这个方法中，我们不需要先有一个确定好的策略。它可以从随机的初始化策略开始，通过学习逐渐提升模型和策略的质量，类似于模型自定化或者boosting的思想。",
+        "time": "00:56:57"
+      },
+      {
+        "question": "是否有必要使用模型来学习另一个模型，尤其是如果第一个模型已经提供了很好的梯度时？",
+        "answer": "如果第一个模型能够提供良好的梯度，那么在某种程度上，第二步的学习可能不是必需的。这种情况下，通过蒸馏过程，可以显著加快训练速度并获得可导性，但如果已有快速且效果良好的模拟器，第二步学习可能就不再必要。",
+        "time": "00:59:37"
+      },
+      {
+        "question": "算法中的超参数如32步或0.64秒是如何确定的？",
+        "answer": "这些超参数通常是通过实验调优得出的，并没有严格的理论支撑。但在某些特定条件下，如每步0.02秒的情况，该算法对这些参数不太敏感。对于没有 critic 的情况，观察多长时间的未来对机器人平衡等行为至关重要。",
+        "time": "01:01:14"
+      },
+      {
+        "question": "如何看待当前仿真器的发展状况，以及其未来是否有可能做得更好？",
+        "answer": "仿真器的发展面临的是能否有效 scale 的问题。不可微的仿真器在某些情况下可能比可微的更早被实现且效果更好。若两者差距不大，在人力和计算资源投入上差距也不大时，可微仿真器有望被广泛应用。尽管如此，目前两者之间仍存在较大差距。",
+        "time": "01:03:04"
+      },
+      {
+        "question": "对于已经存在的不可微仿真器，如何利用它来训练模型？",
+        "answer": "在某些条件下，可以通过采样和 distillation 来训练网络，使其在保持一定条件下自然变为可微的。然而，在严格的真实环境模拟中，不可微仿真器可能与可微仿真器拉开更大差距，对于复杂任务如物体与场景交互等，如果仿真器本身足够逼真，那么通过super mimic等工具，有望实现加速并有效处理这类问题。",
+        "time": "01:04:23"
+      },
+      {
+        "question": "Super Me现在需要的数据主要是修改motion本身，对吗？",
+        "answer": "是的，Super Me现在主要需要修改和学习关于运动本身的数据，但即使是非常简单的数据集，也已经能覆盖大部分的基础动作。然而，高质量的交互数据仍然稀缺，尤其是手部动作的精度和数据清洗方面存在问题。",
+        "time": "01:14:53"
+      },
+      {
+        "question": "HIFI数据集中手部动作的问题是因为精度不够还是处理方式的问题？",
+        "answer": "我们目前并不确定具体是采集设备的问题还是后期处理的问题，可能是手套素材的质量、后处理或者数据格式等因素导致了手部动作精度不足。",
+        "time": "01:17:04"
+      },
+      {
+        "question": "对于接下来测试的重点数据集，是HOI（Human Object Interaction）数据吗？",
+        "answer": "是的，接下来可能更多关注的是HOI数据集，其中对手部动作的精度要求更高，包括触觉、力觉感知以及手部高精度重建等方面，但这类高质量的数据目前还较为稀缺。",
+        "time": "01:18:22"
+      },
+      {
+        "question": "关于Super mimic未来的迭代方向，是否有规划？",
+        "answer": "Super mimic未来的迭代可能有两个方向，一方面是对现有方法进行全面重做，这不仅能提升速度，还能带来质的改变；另一方面，对于系统级运动控制部分，已经非常饱和，需要转向更复杂的问题，如C31方向的研究。",
+        "time": "01:18:57"
+      },
+      {
+        "question": "对于S1层级的研究，是偏向于解决方法层面还是更多依赖于S0层级的基础数据？",
+        "answer": "目前行业内对于S1层级还没有明确定论，但有三种可能的发展路径，包括利用UMI或其他操作人类演示做行为克隆、采用真实环境与模拟环境结合的方法去除system 0，以及利用强大的foundation model模拟系统行为。S0层级的优化仍然重要，且在某种程度上可能与S1相结合，形成既有物理感知也有强化学习的综合模型。",
+        "time": "01:24:49"
+      },
+      {
+        "question": "对于vivo和SR等模型推出后，对行业观察有哪些变化？",
+        "answer": "这些模型的推出表明以前无法实现的事情现在变得可能，特别是RGB和软体、流体等复杂场景的模拟。尽管模型本身对于机器人实际提升的影响尚不明确，但仿真环境到真实环境的转变提供了新的可能性。之前由于仿真模拟耗时长且效果不理想，导致该技术路径不受重视，而现在随着计算能力的提升和模型能力的发展，仿真模拟变得更加高效且适用，从而改变了行业对这一技术路径的看法。",
+        "time": "01:28:56"
+      },
+      {
+        "question": "在有model的情况下，如果只看一个batch，它与spice learning有何区别？",
+        "answer": "如果只看一个batch，从code层面看，它与spice learning没有区别，两者在结构上类似，都包含一个外部的大loop来改变data的分布，并且在工作模型中是明确的监督学习。",
+        "time": "01:33:25"
+      },
+      {
+        "question": "Vero model与动作策略模型在reward上的关系是什么？",
+        "answer": "Vero model的reward实际上与动作策略模型中的动作reference check相比较，目的是使其变得更小或达到某种优化效果。",
+        "time": "01:34:06"
+      },
+      {
+        "question": "大家对super mini作为监督学习框架的理解程度如何？",
+        "answer": "目前很多人尚未充分理解super mini是一个监督学习框架，但大家逐渐意识到了这个问题。",
+        "time": "01:35:00"
+      },
+      {
+        "question": "是否有其他点值得向社区传递或强调？",
+        "answer": "强调指出当前业界对于take off方式的不重视，尽管它存在低质量、不scalable的问题。推荐大家使用像优米形式的高质量数据采集方式，例如最新的开源项目specialist。",
+        "time": "01:36:13"
+      },
+      {
+        "question": "specialist项目的主要特点和优势是什么？",
+        "answer": "specialist是一个高质量的开源项目，它的数据采集设备设计简洁，易于复制，所有零件易于3D打印或采购成品。此外，设备不需进行on board计算，整体系统更轻便，且采用手指抓取的形式，抓取速度快，定位精度高，接近某cap水平，适合大规模数据采集和模型训练。",
+        "time": "01:38:57"
+      },
+      {
+        "question": "人形机器人何时能够提供功能性服务？",
+        "answer": "人形机器人提供功能性服务的时间取决于控制问题的解决速度，预计一两年内可能会有突破；而安全性和成本问题也是当前亟待研究和解决的重要挑战。",
+        "time": "01:44:51"
+      },
+      {
+        "question": "对于目前读PHD的学生来说，应如何看待自己的研究方向和未来发展？",
+        "answer": "现阶段很多学生追求快速出成果，对于读PHD需要深思熟虑自己的目标，是否是为了获得更高学位、更好平台，还是希望直接应用成果。对于有志于研究人形机器人硬件安全性和轻量化等问题的学生，去工业界可能是一个更好的选择。",
+        "time": "01:47:15"
+      }
+    ],
+    "chapters": [
+      {
+        "time": "00:00:00",
+        "title": "全栈机器人研究者：从硬件到数据应用的探索",
+        "summary": "对话围绕一位专注于全栈机器人研究的学者展开，分享了其在博士期间完成的多项高影响力工作。研究覆盖了硬件开发、数据采集与利用，以及高级应用开发，包括人形机器人硬件、仿真环境、数据采集设备，以及利用人类动作数据提升机器人性能的系统设计。该学者强调了跨领域知识整合的重要性，旨在实现情感交互的通用型机器人。"
+      },
+      {
+        "time": "00:05:33",
+        "title": "人形机器人与灵巧手：形态、学习与应用的探讨",
+        "summary": "对话深入探讨了人形机器人的吸引力和研究价值，强调了其在数据采集和技能学习方面的优势，以及适应人类环境的必要性。此外，讨论了灵巧手设计的最终目标应与人类手部形态一致，尽管在实际应用中可能需要简化设计以平衡安全和经济成本。"
+      },
+      {
+        "time": "00:10:18",
+        "title": "SuperMimic项目：解决大规模运动追踪的高效算法探索",
+        "summary": "讨论围绕SuperMimic项目展开，该项目旨在解决大规模运动追踪问题，通过引入基于模型的强化学习算法，显著降低了计算需求。项目初期面临数据来源和算法效率的挑战，但通过创新算法设计，成功实现了从单一动作到大量动作的高效追踪，为多任务应用开辟了道路。"
+      },
+      {
+        "time": "00:18:31",
+        "title": "Model Base RL与Model Free RL：差异、挑战与前景",
+        "summary": "讨论了model base RL和model free RL如PPO方法的区别，指出model base RL能更快收敛且更高效利用计算资源，但过去由于技术挑战和计算成本高而未广泛应用。强调了展示model base RL潜力的重要性，以激励更多人尝试并推动其在不同任务中的应用。"
+      },
+      {
+        "time": "00:20:37",
+        "title": "模型基与无模型强化学习的效率与实践性对比",
+        "summary": "讨论了模型基与无模型强化学习方法在数据效率、计算效率及实际应用中的差异。模型基方法理论上数据效率高，但在实际应用中可能因计算复杂度和设计局限而不实用。无模型方法在数据无限的仿真环境中表现更佳，Super Mimic通过简化模型基IL的假设，提高了数据和计算效率，适用于复杂系统的仿真学习。"
+      },
+      {
+        "time": "00:27:54",
+        "title": "可微分物理引擎与动态模型学习的挑战与进展",
+        "summary": "讨论了当前在机器人仿真和动态模型学习中的挑战，包括刚体仿真器的局限性以及可微分物理引擎的潜在应用。提到了通过学习特定于任务的动态模型，结合有效的重置策略和奖励设计，可以显著提高模型学习效率。强调了人类先验知识在塑造奖励和指导学习过程中的重要性，尤其是在复杂任务和系统部署中。"
+      },
+      {
+        "time": "00:33:19",
+        "title": "模型稳定性与训练挑战",
+        "summary": "讨论了在模型训练过程中遇到的稳定性问题，包括参数调控、网络爆难和模拟仿真中的挑战。通过减少复杂度、加入神经网络运动和使用分析计算等策略，显著提升了模型的稳定性。项目中，训练稳定性的解决占据了大量时间，成为关键工作之一。"
+      },
+      {
+        "time": "00:39:16",
+        "title": "超模仿工作：从短视目标到长远优化的挑战与突破",
+        "summary": "讨论了开发初期采用短时目标优化导致机器人在受扰动时无法自我调整的问题，通过引入长时目标优化策略，机器人能够更好地应对扰动，实现平衡与稳定。项目初期预期效果良好，实测中表现出显著加速，但在大规模数据集上面临遗忘问题，通过增加GPU和优化采样策略得以解决，最终成果达到甚至超越预期。"
+      },
+      {
+        "time": "00:47:03",
+        "title": "Super Mimic中的World Model及其在机器人策略学习中的应用",
+        "summary": "对话讨论了Super Mimic方法中World Model的概念和应用，强调其在机器人策略学习中的角色。World Model被定义为动态模型，能够预测未来状态和奖励，是基于环境模拟和奖励确定的。该模型与控制领域中经典定义一致，区别于视频生成等其他领域的定义。方法上，通过收集数据学习模型，进而优化策略，形成闭环学习过程，提升机器人在特定任务中的表现。"
+      },
+      {
+        "time": "00:52:39",
+        "title": "基于仿真学习的策略与模型同步优化方法",
+        "summary": "对话讨论了一种通过仿真学习来同步优化策略和动力学模型的方法。首先，在仿真环境中采集数据，通过一个新网络预测下一状态，实现模型学习。其次，利用学习到的模型来训练策略，策略的优化直接基于模型预测的奖励积累。整个过程形成一个循环，通过不断收集数据、更新模型和优化策略，使得两者同步提升，无需初始良好策略，从随机开始也能逐步提高性能。这种方法体现了模型自定化和强化学习的结合，强调了初始状态分布和奖励机制的重要性。"
+      },
+      {
+        "time": "00:59:36",
+        "title": "模型学习与动力学模拟效率提升",
+        "summary": "讨论了动力学模型学习的重要性，指出即使simulator性能优异，学习模型仍能通过蒸馏提升效率10至60倍。提及参数选择的实验性，强调critic的存在降低了算法对参数的敏感度，确保了模型的稳定性和预测能力。"
+      },
+      {
+        "time": "01:02:09",
+        "title": "可微与不可微仿真器的比较及未来展望",
+        "summary": "讨论了可微与不可微仿真器在实现难度、可扩展性及应用前景上的差异，指出不可微仿真器在特定任务下可能更易实现且效果不亚于可微仿真器，但两者差距可能因任务复杂度而异，未来发展方向需综合考虑技术难度与应用需求。"
+      },
+      {
+        "time": "01:07:24",
+        "title": "Super Mimic技术在复杂仿真加速中的应用与探索",
+        "summary": "Super Mimic技术在两个月内得到了广泛的应用和探索，用户尝试了多种加速方法，包括网络架构优化、超参数调整、模型迁移和人体肌肉仿真等，成功实现了百倍加速。此外，无参考动作训练和非动作跟踪任务也取得了进展，RGB视图的尝试展现出巨大潜力。随着仿真精度的提高，Super Mimic在复杂仿真加速方面展现出显著优势，尤其是在人体肌肉仿真和物理现象模拟中。"
+      },
+      {
+        "time": "01:12:29",
+        "title": "人形机器人与物体场景交互的挑战与解决方案",
+        "summary": "讨论了人形机器人在物体和场景交互中面临的挑战，尤其是建模与真实环境的相似度问题。强调了数据的多样性和模型精度的重要性，认为通过提升sim-to-real转换的准确性，可以有效解决接触丰富任务中的问题。解决方案的核心在于提高物体场景重建的精确度，使其与真实世界足够相似，从而降低仿真与实际操作间的差距。"
+      },
+      {
+        "time": "01:14:39",
+        "title": "高质量交互数据集的挑战与需求",
+        "summary": "讨论了在创建高质量human-object interaction数据集时遇到的问题，包括手部动作精度不足、数据处理难题等。强调了高精度全身加手部数据及交互细节数据的稀缺性，指出这些是提升模型表现的关键。同时，提到了现有数据集虽有进步但仍存在设备和处理方式上的局限性。未来研究需重点关注HOI数据的质量提升，以克服当前模型训练中的难点。"
+      },
+      {
+        "time": "01:18:55",
+        "title": "人形机器人技术迭代与S0-S1分层探讨",
+        "summary": "对话围绕人形机器人技术的未来迭代方向展开，讨论了S0与S1层级在机器人控制中的作用与界限。S0层级聚焦于基础运动控制，而S1层级涉及更复杂的感知与规划。随着技术进步，如super mimic和基模的发展，S0与S1的界限可能模糊，训练方法趋于统一。但S0层级在物理限制下仍不可或缺，而S1层级的实现可能依赖于强化学习和感知技术的融合。行业观察表明，技术迭代正推动机器人控制从单一维度向多维度、智能化方向发展。"
+      },
+      {
+        "time": "01:28:09",
+        "title": "仿真技术与强化学习在机器人领域的新进展",
+        "summary": "对话讨论了仿真技术，特别是Real to Sim在机器人领域的应用及进展，指出过去几年内，随着计算能力的提升，仿真器技术逐渐受到重视。通过烧制计算资源和大量token，可以低成本地生成高质量的仿真场景，加速了从仿真到实际应用的转换。同时，对话还提到了这种方法与监督学习的相似性，以及在模型训练和参数调整上的优势，认为这是当前模型能力提升的重要原因之一。"
+      },
+      {
+        "time": "01:34:06",
+        "title": "优米形态与Specialist系统：高质量数据收集的探索",
+        "summary": "对话讨论了在动作策略模型中，通过最小化与参考动作的损失来优化策略，强调了监督学习框架的重要性。提及了优米形态数据收集的局限性，以及最新的Specialist系统作为高质量开源项目的优势，包括其简洁的设计、成品相机的使用和数据收集与处理的高效性，鼓励社区尝试和改进数据收集方法。"
+      },
+      {
+        "time": "01:39:56",
+        "title": "人形机器人技术挑战与数据采集设备创新",
+        "summary": "对话围绕人形机器人技术的未来应用和数据采集设备的创新设计展开。讨论了人形机器人在控制、成本和安全性方面的挑战，以及这些技术可能在家庭场景中的应用前景。同时，提到了一种新型数据采集设备，强调其易于复制、无须复杂计算的特点，以及高精度定位的优势。此外，还探讨了当前科研环境的快速节奏对博士生研究的影响，以及选择学术或工业界发展的考量。"
+      }
+    ],
+    "mindmap": {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "适应人类环境"
+                },
+                {
+                  "children": [],
+                  "content": "数据获取的可扩展性"
+                }
+              ],
+              "content": "人形机器人形态的独特优势"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "控制复杂度"
+                },
+                {
+                  "children": [],
+                  "content": "安全性问题"
+                },
+                {
+                  "children": [],
+                  "content": "成本考量"
+                }
+              ],
+              "content": "研究挑战"
+            }
+          ],
+          "content": "一、人形机器人研究背景与意义"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "解决motion tracking问题"
+                },
+                {
+                  "children": [],
+                  "content": "降低计算需求"
+                }
+              ],
+              "content": "项目初衷"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "Model-based RL算法"
+                },
+                {
+                  "children": [],
+                  "content": "Dynamics模型学习"
+                },
+                {
+                  "children": [],
+                  "content": "Policy优化"
+                }
+              ],
+              "content": "技术核心"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "数据采集"
+                },
+                {
+                  "children": [],
+                  "content": "模型训练"
+                },
+                {
+                  "children": [],
+                  "content": "策略调整"
+                }
+              ],
+              "content": "实施步骤"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "提升训练效率"
+                },
+                {
+                  "children": [],
+                  "content": "解决长期行为规划"
+                },
+                {
+                  "children": [],
+                  "content": "实现S0到S1的统一训练方法"
+                }
+              ],
+              "content": "创新点"
+            }
+          ],
+          "content": "二、SuperMimic项目介绍"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "数据效率与计算效率"
+                },
+                {
+                  "children": [],
+                  "content": "应用场景差异"
+                }
+              ],
+              "content": "Model-based RL与Model-free RL对比"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "训练稳定性"
+                },
+                {
+                  "children": [],
+                  "content": "长期行为规划"
+                },
+                {
+                  "children": [],
+                  "content": "数据遗忘问题"
+                }
+              ],
+              "content": "遇到的挑战"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "增加prior知识"
+                },
+                {
+                  "children": [],
+                  "content": "优化reward设计"
+                },
+                {
+                  "children": [],
+                  "content": "引入critic网络"
+                }
+              ],
+              "content": "解决方案"
+            }
+          ],
+          "content": "三、技术细节与挑战"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "家庭服务"
+                },
+                {
+                  "children": [],
+                  "content": "工业应用"
+                }
+              ],
+              "content": "人形机器人应用前景"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "高质量数据采集"
+                },
+                {
+                  "children": [],
+                  "content": "真实感仿真技术"
+                },
+                {
+                  "children": [],
+                  "content": "Foundation models的集成"
+                }
+              ],
+              "content": "技术发展方向"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "content": "开源项目推广"
+                },
+                {
+                  "children": [],
+                  "content": "安全性与轻量化研究"
+                },
+                {
+                  "children": [],
+                  "content": "长期研究与快速产出的平衡"
+                }
+              ],
+              "content": "社区贡献与建议"
+            }
+          ],
+          "content": "四、未来展望与行业趋势"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "content": "SuperMimic项目的成功在于其对Model-based RL的创新应用"
+            },
+            {
+              "children": [],
+              "content": "人形机器人领域仍面临诸多挑战，但未来充满希望"
+            },
+            {
+              "children": [],
+              "content": "社区合作与技术开放是推动领域发展的关键"
+            }
+          ],
+          "content": "五、结论"
+        }
+      ],
+      "content": "人形机器人研究与SuperMimic项目深度解析"
+    }
+  },
+  "llm_summary": "## 主题概述\n本期EP20对话廖洽源（文稿自我介绍转写为“廖倩云”），他是UC birk的PHT学生，研究覆盖人形机器人本体、控制、仿真环境、数据采集与数据驱动low-level controller。对话以近期出圈的SuperMimic为主线，复盘其从beyond mimic的formulation、model-based RL/world model、训练稳定性到真机部署的完整研发过程，并延伸到灵巧手/人形构型、HOI数据、可微仿真器、S0/S1/S2路径、人形机器人安全与PhD研究节奏。\n\n## 关键要点\n1. **研究版图是“本体—数据—用数据—应用”四段式。** 廖将工作串成：做人形本体；做仿真/RL环境（mojo playground、MB lab）与system identification；做数据采集（DIY、specialist、workforce、returning toolbox）；用人的motion data训low-level controller（beyond mimic、SuperMimic），再往application/S1走。他强调人形机器人最重要的存在理由是“数据”：从人身上采skill最scalable，人形硬件最能执行人的behavior；相较“适应为人设计的环境”这一常见说法，他更看重学习与数据复用。原话：“这是我觉得做我觉得人形机器人存在最重要的一个原因。”\n\n2. **SuperMimic的动机：解掉general motion tracker的compute问题。** 他认为general tracker的scaling有三个axis：data来源、formulation（reward/observation/action/termination）、如何在大量motion上训练。前两者已有进展，Sonic式做法靠大集群/大batch硬吃data，原文称“需要至少64张”卡量级，普通人难复现；SuperMimic用新算法降compute。原话：“super mimic约等于是去把以前很多model base IL的formulation去做减法。”\n\n3. **方法核心：world model是经典dynamics model，loop是sample—学model—更新policy。** 在仿真里roll out随机policy采state-action-next state；用监督学习训练world model预测下一state，并做autoregressive rollout校正；冻结world model，在model内roll out policy，直接对policy求梯度。world model本质是蒸馏不可微仿真器，原文称快10到60倍且可微；小规模单motion已看到“快100倍的1000倍这样的一个收益”。他特别澄清这里的world model是控制/robotics经典定义，不是video generation语境下滥用的world model。\n\n4. **为什么model-based RL以前不work：data efficiency≠compute efficiency。** 仿真里data近无限，旧方法为“用真机数据improve learned model”设计很多assumption，复杂且不practical；SuperMimic去掉这些假设，使model-based RL在仿真中既data-efficient又compute-efficient。原话：“data efficient，这个efficiency和computer efficiency是不一样的。”\n\n5. **训练稳定性是项目一半时间。** 初期参数调控下policy经常训一晚就崩，输出lazy action把simulation干爆、NaN污染网络；仓库有200多个PR解决“乱七八糟问题”。改进包括：reward/termination尽量用analytic而非learned，避免OOD reward虚高；加value keeping/bias；做减法。原话：“training的稳定性其实是我们做这个项目一半的时间都在解决的事情。”\n\n6. **真机部署的隐藏卡点：BPTT太近视，需要无限horizon critic。** 原方法只看小于1秒的累计reward，机器人被轻推时不知道迈大步恢复，只会一直stumble/drift，真机“完全不work，就算站着都站不明白”。改为learn critic、无限horizon objective后，机器人会牺牲短期收益保持平衡。原话：“他太近视了。”\n\n7. **大数据集不是“训得动”就结束：长尾遗忘。** 数据集大时“学完这个忘记那个”，后空翻、地上滚、agile flipping等难motion sample不足就忘；团队花2-3个月把failure rate/真机失败motion降到0。他认为若单纯加GPU/batch size可解决，公司/大lab不必追求一张卡训完；他们为paper数字设计了return-based sampler解决长尾。\n\n8. **构型与灵巧手：最终会像人，但商业化会先简化。** 他判断10-20年后机器人ethology、motion、contact force会几乎和人一样；但安全、经济、成本会迫使中间阶段简化构型（手指数量、是否有腿）。灵巧手逻辑类似：最终需要人的形态，但“做到什么程度就可以大规模”是另一个问题。原话：“ultimately可能过十年、20年之后，他肯定是一个和人几乎一样的ethology。”\n\n9. **数据与仿真：缺的是HOI高质量数据；可微仿真不是万能。** 纯dynamics motions已够，缺全身+手、object interaction、contact force/tactile；hifi数据集手部动作有问题但无法判断是设备还是后处理；video reconstruction遮挡更多。可微仿真器核心是“好不好scale”：不可微forward更简单更早更好；若已有好不可微simulator，可先distill成可微world model。对system 1中的布料、切香蕉、剥皮、绑鞋等，foundation model写专用不可微simulator可能更现实。\n\n10. **S0/S1/S2与安全：S0一两年内会饱和，安全是被忽视的大问题。** 他列S1三条路径：UMI式data collection+behavior cloning；real to sim to real把S1去掉一部分；foundation model/S2吃掉S1一部分。他相信foundation model能做S1但难替代S0，physical constraints（散热）限制大模型上机器人；S0/S1因real to sim+RL方法可能变近但架构仍有区分。人形control“一两年内甚至一年内”会解决，真正服务剩下的是成本和安全；现有硬件犯错“完全可以受伤或者致死”，家庭/everyday task安全“被大家广泛忽视”。\n\n## 独家细节\n- **200多个PR与“训一晚就崩”的工程现场。** 他描述初期稳定性问题“极极极难极难极难差”：policy不稳定后输出lazy action，把simulation干爆，NaN污染所有网络；团队用200多个PR逐个解决。原话：“你也不知道他吹到什么时候他就烂了，这个时候很痛苦。”\n- **先在四足狗上失败，再在motion tracking上做成。** 他坦承model-based RL不是从motion tracking开始，“我一开始是在别的它上面做的，但是没有做没有成功。后面在motion check in上面做了。” 成功后再回看其他task，发现可能也能做——显示研究路径的试错与复盘。\n- **真机部署时“站着都站不明白”。** 原方法在simulation里能track，但真机上机器人一直踉跄、往前飘走；轻轻推一下，它不知道“把脚迈大一点，我往前大踏步就一步就能把自己给保持平衡”，只会一直stumble。这个细节直接引出无限horizon critic的改造。\n- **发布后社区的极端加速案例。** 有人把land model换成可微仿真、调超参与网络架构进一步提速；还有人体700个肌肉的仿真器用同样方式，从原来4/8张卡训一两天变成小于一小时。原文还提到“几分钟、十分钟、20分钟”训完小数据集的尝试，但他提醒很多参数在更大数据集上未必成立。\n- **对“take off”式数据采集的直言与specialist宣传。** 他说自己一直有抱怨：“take off是不值一做的”，认为这是“非常不scalable的低质量data的获取方式”，建议多尝试优米形式；同时宣传specialist是高质量开源项目，“我们现在没有看到很多很多人在用它，所以我要宣传一下。”"
+}

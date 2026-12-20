@@ -4,7 +4,193 @@
         <title>人民公园说AI</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/65257ff6e8ce9deaf70a65e9</link>
         <description>AI界德云社！</description>
-        <lastBuildDate>Thu, 17 Dec 2026 09:18:35 +0800</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 07:03:00 +0800</lastBuildDate>
+        <item>
+            <title>GPT-6.3 越强，我越看好中国AI卖“苦力”！</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b26c6f0ee39310e2e053c80</link>
+            <description>我跟旁边的人吐槽了一句“它不会用蒙版吧”，Skydive 居然听进去了，转头就在另一块屏幕上搜蒙版怎么用。那我把镜头对准后厨，让老师傅炒十遍拿手菜，AI 能不能弄明白他说的“少许”到底是多少？要是让 Astra 出方案，电脑上跑的开源模型天天盯着，没准还能看出店长老喊缺人，到底是少了个伙计，还是货架摆错了地方。
+00:00 桌子还在，电脑还在，人没了
+01:48 我吐槽一句，Skydive现学蒙版
+05:16 开源复刻Skydive有多快？
+06:25 哪些活搬到本地能省八成？
+07:45 Skydive缺的是智力还是经验？
+13:04 智能通了，其实是数据通了
+16:14 老厨子说的“少许”到底是多少？
+20:40 让Astra拿方案，开源模型干活
+21:36 我要是大厨，我就蒸馏我自己
+23:35 店长喊缺人，挪个货架就行？
+27:03 哪些活值得交给Astra？
+29:14 AI的基线，谁来守？</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>这期节目围绕标题所称“GPT-6.3”（文稿中多称“6.3”“阿萨6.3”“aster 6.3”等）和“sky dive/sky大夫”的体验展开，核心议题不是单纯比较模型上限，而是讨论“智能的下线”对创业者、普通人和具体业务的影响。对话由三位发言人展开：发言人1有创业、新零售和本地算力/业务流蒸馏的实践视角；发言人2偏技术与成本分析；发言人3自称经营连锁餐馆，从餐饮和蓝领场景提出应用设想。节目反复落到一个判断：美国模型负责打开智能上限，中国开源模型和本地端侧方案负责守住可执行、可验收、低成本的“苦力/基线”。（文稿为语音转写，专有名词转写不一，以下按原文保留。）</p>
+<h2>关键要点</h2>
+<ul>
+<li>
+<p><strong>sky dive的震撼来自“智能下线”，不是最先进模型</strong>：发言人2称“一直以为sky大夫是用的最先进的6.3阿斯法，其实不是，他是用6.1的还是中间模型Carry”，但仍让体验者震惊。发言人1由此强调“智能下线太重要了”：上限打开想象力，下线才能低成本复制。</p>
+</li>
+<li>
+<p><strong>sky dive已能实时纠错、主动学习和调用工具</strong>：体验中，做表换颜色“一秒钟就换过来”；让它画自画像，它会“自己用show cut去开了一个摄像头”，找不到参考图就自己去网上找开源库再改；听到用户吐槽“不会用蒙版”后，它在另一台显示器上“打开google去搜那个蒙版怎么用”。发言人1的原话是：“这个真的跟我当年站在美工后面虐他是一模一样。”</p>
+</li>
+<li>
+<p><strong>速度已接近“极限”，争议在智力还是经验</strong>：发言人3称“极限速度每秒钟可以点5次鼠标”，并反问“哪个美工有这手速”。他不同意“智力不够”，认为这是“小脑发育”问题：博士生能写3万字论文讲滑板平衡，但“上了板，立马就在地下坐着”。他的判断是“6.3以后……AI就进入青春期了”，能独立承担任务，但犯错也快。</p>
+</li>
+<li>
+<p><strong>6.3真正的技术突破是音频、视频、屏幕上下文一次给模型</strong>：发言人2认为关键不是模型更聪明，而是“真正重整了这个音频视频，还有你的屏幕的这些上下文数据，能够一次给到大模型”。他用远程帮父母修手机类比：以前发图、开视频都对不准屏幕，现在像“我好像瞬移到了你的身边，跟你共用一个电脑一样”。</p>
+</li>
+<li>
+<p><strong>开源复刻极快，端侧方案成本很低</strong>：发言人2称sky dive的“开源复刻版”最快“2.7个小时”就上了GitHub，用到了“deep sik harness”“deep sick的computer use”，加上“千问的那个一个vision两B的模型”和另一个约2B轻量模型，“8G的内存就可以跑”。端侧版实时性不如云端视频流，但“慢一点，便宜就好”。</p>
+</li>
+<li>
+<p><strong>本地蒸馏业务流已能省80%成本</strong>：发言人1称团队为了搞一批本地算力，“真的去测了这个事情”，把已做好的业务流用云端模型蒸馏到本地开源模型，“真的可以”，“节省我们80%的成本”。前提是“这个东西是标准可重复的，然后可以被验收的”；1B到2B模型看屏幕、听人话的准确度“已经蛮高了，80%以上”。</p>
+</li>
+<li>
+<p><strong>“大型白领数采中心”是可操作的商业机会</strong>：发言人1提出，把公司里“最懂业务那几个人，表哥表姐表妹”安排到一个房间，“1个小时50块钱给他记录你的工作”，再用小模型训练数据卖给行业。因为模型是“黑盒的”，不担心数据没掉；更轻的做法是做代运营，“我帮同行做代运营”。他的暴论是：“把算力、把智能留给美国，把苦力留给中国。”</p>
+</li>
+<li>
+<p><strong>国产模型应守住“基线/下限”，但不是否定6.3上限</strong>：发言人3把“下线”改称“基线”，认为基线随AI能力提高而提高，但“人类的阵地在哪？或者说这个模型的阵地在哪？还是在国产模型”。发言人2也提醒aspa“没那么神”，“换角率是高达60%的”，6.3“幻觉率其实比6.26.1都还高”；上限提高时幻觉率也在提高。</p>
+</li>
+<li>
+<p><strong>餐馆是“蓝领非标数据”的典型场景</strong>：发言人3设想用高清摄像头对着老师傅，让他把拿手菜做十遍，同时用自然语言念叨步骤，尝菜时自然反馈咸淡，再让模型生成详细菜谱。核心不是替代厨子，而是“哪天老师不开心了，度假去……起码不会因为他的手艺一走，我这个店就关张了”。他还提出五家店中把95分门店的执行力“蒸馏出来”，复刻到其他店，平均分从75提到90。</p>
+</li>
+<li>
+<p><strong>旧的新零售“AI智能动线”今天才可能有用</strong>：发言人1回忆新零售时期方案商卖“AI智能动线”，用摄像头算动线总结规律，“我跟你讲这东西没卵用，没用，没有智能”。但现在有云端大脑兜底、有充分数据，“这一套基建再拿出来今天用百分之百可用”。关键变量是找到关键变量，SOP穷举不了现场信息流。</p>
+</li>
+</ul>
+<h2>独家细节</h2>
+<ul>
+<li>
+<p><strong>三显示器现场的“偷听学习”</strong>：发言人1描述sky dive听到他吐槽“这个傻不会用蒙版”后，“他一看他那边就弹了一句话，用蒙版专业”，随后在另一台显示器上打开Google搜索蒙版用法，“趴一会儿这边就开始了”。这不是预设任务，而是旁听对话后主动补技能。</p>
+</li>
+<li>
+<p><strong>“2.7小时复刻”的震惊体数据</strong>：发言人2让听众猜sky dive开源复刻多快，先猜24小时、48小时，最后揭晓“2.7个小时”，并称GitHub上已有版本；用的还是“千问vision两B”等小模型，“8G的内存……大家电脑是不是都能跑”。</p>
+</li>
+<li>
+<p><strong>本地蒸馏的实测与“下次单开一期”</strong>：发言人1说团队“真的去测了这个事情”，把已经做好的业务流用云端模型蒸馏到本地开源模型，成本节省80%；发言人3当场说“这可以单开一期”，发言人2回应“没错”。</p>
+</li>
+<li>
+<p><strong>餐馆老板的“下播就搞”计划</strong>：发言人3说“我都想咱们下播我就搞了”，准备把方案集中在一个mac mini里，先在自家店里训练，再问其他同学“你要不要把我爸给你关给你店里头加上你”。他还担心“大厨不见得愿意开放来被蒸馏”，并提到餐馆最忙的午餐、晚餐“45分钟就是鸡飞狗跳”。</p>
+</li>
+<li>
+<p><strong>“主动蒸馏我自己”的夸张表达</strong>：发言人1说：“我是那个大厨，我主动蒸馏我自己，我主动开门，我主动录我自己。我所有锅碗瓢盆全部装那个传感器……我卖我自己的模型，对不对？全网公开售卖，本大厨的数字孪生。”发言人3立刻接话：“来买的绝对都是老板，绝对不是其他厨师。”</p>
+</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>原本我们说AI替代人类，你没有画面感，我给你的一个画面感就桌子还在，电脑还在，人没了。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这可能很多人都想象不到，一直以为sky大夫是用的最先进的6.3阿斯法，其实不是，他是用6.1的还是中间模型Carry，那就可以把大家弄。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>得全部都震惊了。所以比起聊6.3，我觉得我们今天更想聊的就是什么智能的下线对我们创业者，对我们所有人有什么样的影响。我觉得这个sky dive很好的一个地址。你我刚不知道你刚才讲他是那个6.1什么terra是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>terra我才悟到我说这个智能下线太重要了。老师昨天我们在体验这个skydive的时候，我还没发给你看啊，要笑死了，笑死了。我叫他说给我做个表，然后做做一半。我说这个颜色不对，这不是我要的颜色，你要啥给我换，然后一秒钟就换过来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>最震惊的是这样，你跟他说我要橙色的去远远一点，然后他就去干了。然后他干了一个不知道什么奇怪的橙色，然后你就是骂他那个啥的橙色是这样的吗？然后他就在这个过程中间，你正在纠正他，橙色应该是趴他就变好了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>打脸。还有一个就是我不是我是让他说我打开我这个画图工具，给我画个自画像。然后他说不好意思，我看不到你我说你不会开摄像头吗？然后他就自己用show cut去开了一个摄像头，然后照到我照到我开始画，我说我要notion风格的自画像，然后是画画得很不像，对我说你去网上找，有个开源库叫什么什么，他就自己去找。然后把那个图刚好是穿一个我这样一个帽粘着湖底的这种图直接拉过来，然后就改改。</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，过程中有一步很很有意思，是你在做的时候你会感觉到你跟我吐槽说这个傻不会用蒙版，傻他一个元素一个元素的那个话，他不知道用矢量蒙版。他是对我说的，然后那个他他听到他听进去了，他一看他那边就弹了一句话，用蒙版专业。然后他就他喊了一句话，然后他就开始自己，我就看到他自己，他因为我们有三个显示器，那他就看到其中另外一个显示器，打开google去搜那个蒙版怎么用，然后趴一会儿这边就开始了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，我看真的我跟老师说，这个真的跟我当年站在美工后面虐他是一模一样，真的一模一样，对吧？甚至我觉他比我当时那些美工都还聪明，我那些美工还不会用蒙版，我跟你讲是的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对吧？而且他就是他在听老板跟旁边人讲话的时候，他心里就长长心眼了。这个话不是对我说的，但是这个对我工作很重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个主要是那个速度，就是我觉得比甚至比真人都快的那个速度。虽然智能不怎么样，我感觉它的智能真的不怎么样。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:45]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我跟你讲，小康你把那个甚至两字去掉，真的，我看的因为我没有真正用过，但是我看数据说已经极限速度，极限速度每秒钟可以点5次鼠标，你就想你哪个美工有这手速，有这手速你就去打电竞，根本不会当你的美工的。但是但是但是智力不够，这个是怎么讲？就是你怎么来测出来就是觉得他智力还不够的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个应该还是要有权衡的。首先这个6.1天他自己智力肯定是不够。对，然后再来一个，他像我这种应该算是一个边角很很偏的一个场景了，对不对？比如说我让他做一个notion风格的插画，他可能下意识的判断就是自己画。那实际上我告诉他你可以找库，然后有一些阴影，有些部分你可以用蒙版，当然了这是画图。如果是做表，那当然很标准了，就把表格数据拉下来，降序排列做成图表，然后怎么样一个分析，这个都已经很标准了。但是还是会有一些场景，它毕竟是没办法去穷尽或照顾到。但我觉得这个都能解决，你知道吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我当时我脑子里闪过一个念头，叫做什么大型白领数采中心，就大型白领数据采集中心。我当时脑子里想过这个事情，就以前我们在企业里面做对不对？总是会觉得说什么时候我们该去成立一个子公司，就当我这个公司成为行业标准，有标准的SOP，能够输出我的这个标准的时候，我就应该做一套自己的系统去卖给整个行业，对不对？对我现在心想不需要了，真的不需要。你就把你们公司，最懂业务那几个人，表哥表姐表妹？然后这个全部安排到一个房间里面，1个小时50块钱给他记录你的工作？直接拿小模型训练一个数据，直接就可以卖给行业了，对不对？</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且你还不担心数据没掉，因为模型这么这这屌东西是黑盒的，是黑盒对不对？你直接就卖掉了，真的就只要拿一个开源模型就能搞了，是不是？上周说这个deep sik v4增强了computer的能力的对，同一天是不是可以这样搞的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那个就是sky大夫出的那一天的不是一个12 14这个版本，12月14号这个版本直接搞出了专门优化computer use的这个能力。他在那个评测里面达到80 83分这么高的一个水平，大家都在组装它这个东西。所以这里面有一个震惊的事情，我猜你们不知道sky大夫的这个复刻，这一次你们猜多快做出来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>24小时。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>什么叫复快速时间？做了他的开源复刻版，写个开源复刻版。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那对你要这么说，那肯定就很快，48小时.</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你刚才猜多少？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>24 2.7个小时，我操。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这是震惊体，这真的是震惊体。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>罡最快二点7个小时，他就做了一个版本出来，放了出来，在在github上就有。然后他就有用到deep sik harness OK所以你就知道deep PC harness和deep sick的computer use在这里面，他有做用到了多少，他就在这里面都用到了。再加上了几个开源模型，千问的那个一个vision两B的模型，只有两个B2个B8G的内存就可以跑8G的内存想想各位大家电脑是不是都能跑。然后再加上一个比较轻量的一个模型，大概也是两个B左右的一个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我我我挖个楼搞定。就是大家可能会低估了贤哥，可能包括你都会低估了本地开源模型的能力。是的，实际上最近因为我们要搞一批这种本地算力过来，你知道吧？我们真的去测了这个事情，就是蒸馏我们自己已经做好的业务流用的云端模型做好了。真的可以。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得下次可以单开一期，我觉得真的这可以单开一期，我觉得下次可以讲。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>下次可以讲。没错，这个东西节省我们80%的成本。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>只要这个东西是标准可重复的，然后可以被验收的，就能够在本地的开源。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>很低成本的跑。就是开源模型大概只是在一B到2B这个程度的。现在就是我们刚才说的，要看和听这些东西，看屏幕，听你说的话，它就已经可以处理的程度，那个准确度已经蛮高了，80%以上。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且如果这个sky deck是一个端侧板端侧版的，你想一想。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>实际上他这个我刚才说的开源复刻就是这个东西，他做的就是个端侧版。只不过就是说可能刚才这个实时性没有云端的这个牛，因为云端这个是没事儿，云端这个是用的视频流去做的。有钱财大气粗，随便搞。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>慢一点，便宜就好啊，这谁跟钱过不去，对不对？贤哥，谁跟钱过不去就过得去的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:36]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你得先允许我把你歪的楼扶回来，然后好，先跟你抬个杠，先给你抬个杠。对，首先咱先不谈端测云端这个事儿，成本问题我就先说你刚才说这个觉得skydive这智力不够，我得跟你抬个杠，我不同意，我觉得这不是智力问题，这是经验问题。就像你刚才说你提了一个很小众的需求，所以他不懂。但是你没刚才老薛也补充了那个场景，在你们俩对话一发生的时候，人家立马偷听到了，马上就去学习了。你想这还是智力不够表现，我觉得智力绝对够，绝对在线的对吧？然后因为刚才老师也说skype它体现的是这个astra 6以后的什么能力，我觉得就是模型的一个听说读能力。但听说读这些能力就是他读是读读咱们文字和这个computers，我就指的是，但这个能力其实也不是现在有的，对吧？像那个大善人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>早就有了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>大善人早就有了。但是所以我不觉得这跟智力有关，如果硬要类比的话，我觉得这是小脑发育。你知道吗？你想想这个事儿，咱们人经常有一件事儿，有一句话叫什么？就是我的脑子觉得我懂了，但我的手跟我说我不能，对吧？咱不是经常看，其实不是手的问题是小脑问题。我给你举个最简单例子，就是你让一个博士生学玩滑板，假设他不会玩滑板，他可能给你写出3万字的论文来告诉你怎么来在我在这滑板上保持平衡。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对不对？所以他在脑子里已经会了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对吗？他脑子里有一个学会，甚至你给你仿甚至给你仿真环境搭起来演示他怎么跳都可以。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:07]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你看了1万小时视频跟我说我会了，然后你放心上了板，立马就在地下坐着呢，你去进，就板儿都走了，人就在这儿了。这是小脑的问题，就是我们小时候骂人经常说一句话就是小脑没发育，你知道吗？所以我觉得6.3以后，让我感觉AI就是单我单方面宣布AI就进入青春期了，真的大脑小脑都发育的不错。什么意思呢？以前我们看XGBD刚出来的时候，我家孩子会被糖尸了。我来给叔叔表演一个，出去唱歌了，唱个法语的给。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个大家有了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那不您这有点快，青春期不许喝酒，不是现在我儿子可以干嘛出去发个发个报纸，送个牛奶，对吧？弄个传单。就是他能挣钱了，而且特自信特别自信，已经可以承独立承担任务了，只不过你愿不愿意交给他。还有就是说有时候你还真不真得照顾的速度，就是人家有些时候处理速度特快，犯错也快。可是你的经验能不能弥补给他，让他变得德智体美劳各个方面把德也补上，所以这才是关键。我反正看到skydive，我的就看那个视频是什么，我感觉速度真是超快，但是好像也不过。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我顺着你这个讲，我不反驳你就是你说我经验可不可以给他，我觉得很快，我经验对他也没有任何作用了，真的就是很快。随着模型再进步，你想一想等到下一代，比如说6.7的时候，他用6.3来做skyline。这个时候我的经验对他没有任何作用了，对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我上次节目跟大家分享了，6.3出来以后，我把我所有这个提示词都删，就留了一句话？没有用了。因为我过往的对他的约束，对他已经是负担了，我这次能提醒他找门板干嘛？下次那个门板已经被他内化了，下次这个技能已经被他内化了，对不对？没有用了。所以就是我最好是说这个孩子养大了，我不管他给钱，放手闭嘴对不对？最好是这样子。对，又call .</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:01]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>back了上期节目是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大家看这个大家很有共鸣，对不对？闭嘴给钱对不对？</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:07]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对对对，给他钱。那好家长，对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是我觉得我觉得这个给钱我们是拿到一个上限。但真的我真的我觉得我真的这是我感触最大的是说你不给钱，那个下限你也拿得到了。就用一元的模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是的，因为其实这一次最真正最重要的突破，我们当然讲了半天没有讲到技术层面是怎么样。它是最重要的突破，就是真正重整了这个音频视频，还有你的屏幕的这些上下文数据，能够一次给到大模型。这个大模型可以不够聪明，也可以搞得定。它其实是这么个本质，是这么个事情。那如果我们类比一下场景，最最清楚的是这样，就像你以前跟你爸妈辅导那个，他的手机不行了，你是怎么干的呢？咱们是不是微信上让我们发一张图，就按这个干，然后他去看了一会儿以后，他也发了一张图回来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没干成你的样的样子，比诈骗还落后，人家诈骗都已经远程屏幕了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，然后我们以前我们觉得这个时候忍不了的时候怎么办？我们开视频，我视频跟你讲，然后我们打开了他的视频，然后他摄像头对的乱七八糟，也不知道对在哪儿。那你我要跟他说对一下那个屏幕，对一下那个屏幕，或者是你对一下你有问题那个地方，然后对着那边讲两句，又又全都对不上，就是你就知道的一个过程，就是很其实这么多的信息我们想拿不到。现在只要用这种方式，他开了一个好头。你只要能够把你的你你这个人所有看到的东西，用的电脑屏幕上的东西，然后你摄像头开开到你身边有什么环境，然后你手上的鼠标键盘到底怎么操作的，全部一起能够拿给模型。模型其实就有足够的上下文去处理出一个智能的结果给你。这个事情就变成了说咱俩远程协助变成了我好像瞬移到了你的身边，跟你共用一个电脑一样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是的，所以我觉得很多时候智能通了，其实是数据通了，对吧？你说这个3D建圆明园，用blender这些东西，就是专项数据链出来。现在数据服务商赚钱赚的盆满钵满，就干这个事情，对吧？很多现在是干嘛你知道吗？就是我一个数据服务商，我刚才讲那个真的不是开玩笑。就我一个数据服务商，我自己拿一个开源的模型去调他的权重，把我数据弄进去，证明这个事情的分数可以提升了。比如说我做法律的或者我做医疗的，再卖给模型公司，转手就卖了，转手就提升价格了，对吧？直接我自己用开源模型去验证了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我刚才说那个商业，就大型白领素材中心，其实有人在做。但是我的意思说这个东西应该中国做，你知道吗？你不要跟我讲什么企业，国家也不需要去提倡什么大家等等员工啊不要AI裁员那么快才什么，对不对？你这行业头部直接批两层楼出来，所有人办公。这个deep sik computer .</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>use给我录屏录下来。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>默认的干啥？默认的默认录下来，对吧？一小时额外给你加班费好不好？对不对？额外给你加班，一小时给你200块了好不好？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得而且还要举报，你知道这回加了班下以后就再也不用加班了，因为加班的活都可以让他们干了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>而且你你你再想一下你再想一下，你再想我不要这么高级啊不要去理这些数据的东西，我low一点好不好？我做代运营我就做代运营，我干嘛去复制我的这个系统给同行？不用，我帮同行做代运营。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:34]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我直接远程过去有啥不一样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一模一代运营对吧？因为为什么以前这个东西是白盒的，在你脑子里写成SOB对吧？现在这东西做成模型，你拿黑盒的，黑盒的你明白我的意思吗？所以我觉得这个机会在这里，我有一个暴论是什么？就是把算力、把智能留给美国，把苦力留给中国。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对不对？你这也太苦。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>了苦力。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:01]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那你这就解答了我一个巨大的问题，我这两天心里一直有块石头，就是我老感觉怎么办？就是说现在欣赏什么A社的这编码，然后欧社的这个东国泰对吧？然后什么那个谁的那个剪辑什么的，就老感觉像什么。就好像你听这个国际巨星演唱会，你好不容易买了个票，完了化了妆，完了坐车坐车去看，打车去去了之后听看唱俩小时，我回来了，回味一个月2个月。但是我真正陪伴我的，每天在我这个寂寞难耐的时候，或者聊慰我死死死心的时候，还是我手机里下的一些老歌，甚至没有网络了你知道吗？对，不是黄渤。然后还是尤其没网的时候，你知道吗？还是陪伴我那些老歌，就还是我下那些MP3。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:45]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以我举个例子，什么意思？就是说高级模型上线就是让我来欣赏的，但我想让他干活，你知道吧？就是我得有下限能干活。所以比如说我这餐馆的老观众都知道，我现在开一个连锁餐馆，餐馆里我有好多好多东西。自从我看了好多26.3的这个案例之后，我就一直在想怎么用。所以我感觉到有很多很牛逼的地儿，你知道吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>咱举个最简单的例子，就是说一个餐厅，尤其有拿手菜的餐厅，最牛逼的最值钱的就是厨子。厨子一般都是老厨子，而且你放心，真的好厨子没有高学历，没有博士生。你让他把菜单写下来很难。有的时候不是人家不想告诉你，而是他自己学的时候都没菜谱。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>都是老师傅在旁边。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对对对，没错，都是少许感觉对吧？但是阿萨6.3毫升启示假设我用不是假设了。就是我在我店里的高清摄像头就对着我那老师傅，然后我就让他在这个摄像头前造前头把一个菜自己拿手菜做十遍。然后做十遍同时我跟他念叨着儿，您这会儿办什么，您这会儿弄什么？他就用他自己的自然语言跟我说，这我少许，这一步你注意点，先放他后放他。这你得先滑油，这个你得立竿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你应该请一个小姑娘在他旁边用水汪汪的眼睛盯着师傅。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:01]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我跟你说，那绝对是想要怎么说，那老师傅肯定也得失手。老师都没见过这阵仗，你知道吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后结果说我你这个有道理，大型蓝领素材中心对吧？我觉得这里面已经有了头理可证是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>同理可证了，你为什么又给升华了呢？我还在说我店里的事儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这已经有了。但是你这个更非标，大型蓝领飞镖素菜非常非标。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>非常非标。然后听我说，然后这个菜完我吃弄完之后，我跟大厨在镜头前的尝菜，如果咸了淡了合适了，如果我说合适了，我这话我都不用跟镜头说，合适了不用就是自然说。然后等到这个阿斯尔自己也应该识遍之后，他怎么也能把这个菜谱给我弄出来，而且应该很详细。然后这样的话你知道吗？即使咱得说哪天老师不开心了，度假去或者怎么样，起码不会因为他的手艺一走，我这个店就关张了，然后这老顾客就不来了。所以我觉得这个对于很多餐饮行业，可能不光餐饮行，很多蓝领行业来讲的话太关键了。所以之前我还没想过他这个视频解读能力和上下文能做的这么好。然后这一回真的是给了我一个巨大的启发。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是这个问题就是说太贵了。就是我算了一下，我让我的AI给我算了一下，就是他的连续视频，尤其像这种事情的话，那这成本高了去了。而且有可能就算我有开了个权限，500块钱美金500美金这一个月都不见能搞出两几个小时来，成果不好衡量。所以就是说这种情况的话，我能不能用国产模型直接实现的操我。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>觉得这个事情是现在的可行性是非常高的。因为他们到最后其实还是在调用电脑的这个能力去综合处理你刚才那些数据。你因为你刚才那些数据从监控里拉出来的，拉出来就给他去做对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其实扎克伯格就在这样做，他他都不用阿萨人家阿萨出来人家用muse就可以做，去监控他这个打格斗，然后技术分析动作？但是他后面做了一些硬件的调通，他自己也能够折腾。但实际上我觉得我们用阿sa完全可以做到，因为你完全可以做到非标。我觉得aster 6.3的意义是在于说你这种非标的场景它可以做到。比如说调通我的摄像头，这个六已经能够做到不用到6.3了。对的，跟你的硬件做上连接，截取关键帧。他不一定是说每一帧他都拿，他就拿关键帧。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，是的。像这个其实就是类似我刚才说的，像复刻sky diff的人，他们做的那套方案里面就也有适合你的sky diff因为是他在一直在监控屏幕，跟你的那个监控一样。你的监控是人，他监控屏幕监控人，他在处理场景，他的对，没错。然后他的视频模型，他在是怎么处理的呢？他用本地视频模型也是为了节省算力，他怎么做的？就是你的屏幕上面的那种动态不大的时候，他其实是不触发处理的。他他自己会去判断说你假如师傅正好就颠了个勺在那边等那个烧他没动，他这个时候他这个是不会处理的，他是要等到他稍微有动作的时候，然后动作幅度有多大的时候，他才会拿来做处理。那这样子的话其实可以用好在本地算力就算不是很高的也可以。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我跟你我跟你讲一个好笑的，我们这一期讲的是智能的下限，反而这个方案你就应该让阿斯塔做，说不定他给你想一个什么东西。我先把摄像头接通了，然后师傅勺子跟锅上面都装传感器，我跟你讲，他就给你去算这个幅度，我跟你讲都有可能，而且我只是开脑洞随便乱想的随便乱想。也就是说这个事情其实本质上我觉得是一个智能下限的问题。因为上限打开了你的想象力，所以你可以用这个下线去低成本的复制。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以这里面刚才我在DJ一下小苏说的话，就是阿尔法还6.3还是有用的。只是说你不是拿他所有的活都干，你可以让他拆解成怎么样来干你这个日常就是说你就直接告诉他MMS的这个额度不够，我要用中国开源模型来来一套方案监控我的大这个炒菜师傅怎么做。他一定会给你一个很骚的，可以把这个事情给做了也而且是可行的，真的是可行的。你只要把你的mac mini配好那个摄像头，然后还有一些东西配好，放在旁边就完事儿了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个有点像就当咱基于用的小脑的类比，就是说等于aster做大脑对吧？这个skype做小脑做能但是我的中国模型从国产模型做手脚，真正干活的事儿还得让输出模型来本地模型端侧的模型来干。但是大脑和小脑可以帮我把这事给协调好，配合好，让我知道我能干了，对吧？对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以你说这个到底是AI是抢工作，还是说增加就业？我觉得如果从这个讨论来讲，我是那个大厨，我主动蒸馏我自己，我主动开门，我主动录我自己。我所有锅碗瓢盆全部装装那个传感器，我水到多少升都给我记录一下，油下多少我都记录。我蒸馏我自己，我卖我自己的模型，对不对？全网公开售卖，本大厨的开什么？数字孪生对吧？你公司要做一个什么菜？现在我模型里面跑100遍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:09]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那那你放心来买的绝对都是老板，绝对不是其他厨师。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这就是问题。开玩笑，我这人讲话可能就是有时候乱讲，开玩笑，但是话糙理不糙。你往这个方向去想，你到底增加就业还是减少就业？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:22]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不对，你说了小朱我还是得以我当当这个餐馆老板的心态来说，我跟你抬杠，我跟你抬杠就是你刚说这件事很危险，真的。因为大厨不见得愿意开放来被被蒸馏，对吧？有这种就是说不能说情操，就有这种想法，人毕竟是少数。但有一件事儿你刚才提醒了我，我觉得特别好，可能大家都愿意干。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是什么？就是餐馆里面最忙的时候就是那一两个时段，午餐和晚餐。那两个时段里面其实就是集中在一个半小时这个时间点。甚至说最你知道在极限点45分钟特别忙，是而且45分五分钟就是鸡飞狗跳。鸡飞狗跳就是当年我看过一句话深深震撼了我，就是说全世界最难的活之一是什么？你知道吗？是这个五星级酒店里的行政总厨，就那一瞬间，所有的声音、压力、时间，还有食材，各种需要的信息全在那儿。就除了打仗以外，估计没有比他更就压力更大，时效性要求更高的职位，对吧？然后在这个时间点一定是有瓶颈的，就是某一个时间点是卡点，然后之前怎么办？之前你只能请专家，请教授，就是这个这方面专家来帮你在现场去，比如说蹲点儿定点看咱做零售吃的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我跟你讲专家最后开的方案都是用预制菜。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>没错，但是有些菜有些时候不见得一定要那么大动作。有就我给你举个例子，有些时候在店长，如果店长永远说人事不够，永远跟老板说再雇个人说，不行，又有人请假了。但如果说要把阿sa这搁里面包包括连续分析，比如说五家店，其中有一家店肯定比别的店好。他连续分析有可能就是一个货架从左边移到右边的事。你说是不是有可能就是说来两个工人，这俩人别这么站位，因为一个是左撇子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这左撇子跟另一个人有可能就菜单下两道菜，把两道菜下掉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:03]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这那都是那都是那不是你说这都是逻辑可以吞咽的。但我说的是现场只有靠信息流，就视频信息流才能分析出来的。你要是靠逻辑的肯定都做了，但是靠那种电厂视频分析的做不到。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你讲到点了你讲到点了。贤哥真的，我深有体会，你知道吗？当时做新零售的时候，一大堆方案提供商卖什么？卖AI智能动线，就摄像头去帮你算这个动线总结规律。我跟你讲这东西没卵用，没用，没有智能。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>完全没用。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是今天你想他是不是下线，因为他有一个上限帮他兜着，有一个云端的大脑帮他解决这个问题。所以这一套基建再拿出来今天用百分之百可用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>他就很有用。因为他有充分的那些数据了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:46]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不光是数据，老邱就是。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>咱们都做起关键变量，是找到关键变量。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>贤哥讲的小苏说这话太对了，太可怕。就绝对的。因为这里面是有人的，就是动线可以坐在那儿，但人在里面执行是一人，不会完完全全百分之百像机器一样按照动线走。第二人会加入自己的智慧，就是你这个逻辑动态是再好，因为有其他变量，有顾客在，有食材的变化，今天这食材可能得得再重启两遍，或者说咱今天这个有点小，各种各样的情况，SOP是穷举不了的。只有靠这个什么动态的信息流来不断的数据喂养，才能够越来越牛逼。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后就当我举个例子，就当然你提发了。就是我有五家店，那五家店里面有假。假设打分，有一家店可以打95分，然后另外一家店打65分，平均分是五家店，平均分是执行力是75。但如果说能够把95这个蒸馏出来，然后能够复刻到我其他店，平均分到90分，你就想我这店的收益能能高多少，但这件事儿不需要人，我不需要请专家，我也不需要再多雇员工。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我原本你又要督导，又要得询自己，还得巡店，巡店还要请这个顾问，还要去跟下面开会去调这个流程。然后这个反馈的周期可能就十天半个月过去了。对，现在这个东西模型架在那边就帮你搞了，直接给你弄了。只是你有没有那个sense去调用它。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我都敢我都想咱们下播我就搞了，真的我就把这个东西集中在一个mac mini里。然后就把这些给你先在我店里训练完了以后，然后给其他的同学说，你要不要把我爸给你关给你店里头加上你。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以说只要接上监控就能用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是对，所以说这个应该重构什么东西，就应该重构的是什么呢？因为我觉得说有有很多朋友说，上期听完我们节目说宽慰了，连贤哥都焦虑了，对吧？其实我今天不焦虑了。对对你你把这个问题想明白，你一定不会焦虑。就是说很多东西就该被重构，很多公司很多业务流就该被重构，SOP这种穷举法就应该被重构出来卖咨询顾问的你就该被重构。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我不是说咨询顾问没价值，咨询顾问很有价值。咨询顾问的价值是能不能用astra或者用这一套方案去取代我的PPT。对，取代我画胡烂对不对？把这件事情解决掉是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个我得下头一下，就是说aspa也没那么神，他的换角率是高达60%的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你们可能不知道高达60%.</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>的换角率，这个里面他这很多东西上线真的很OK，但是下线的也还在提升中，只是这一次我们提的比较明显，他的但他的幻觉率其实比6.26.1都还高都还高。他就是说在这个智能上限提高的时候，他的幻觉率也在提高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>当然你要贤哥这么聪明的脑袋，你不允许他花心一点吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>所以其实这里面有一个很重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:36]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我跟你讲这个举例应该是什么？就是你既然想听歌星唱现场，你就难道不允许他走音吗？你还想听真正的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是这个事情。所以其实这里面有一个很重要的，就是6.3最最重要的革命点。我个人从技术角度看，应该是它可以让很多这种原来要超智能，然后只能few shots的。就是要只能一次机会或者两次机会，就要出一个高质量结果的这种任何的事情的成本降了很多。因为他可以在他就是可以相当于像刚才扮演说这种顾问也好，或者技术专家，或者是各种大厨在线下看的。就是你要非常有经验的人才，然后在旁边看好久，然后给你一些经验的，他他就不需要。他可以在旁边看一段东西，他就可以给你一个可能有一些幻觉，但是方向是对的一个判断。那这个事情就是他这个事情是大大的一个把门槛降低的价值。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个是现在SR6.3可能很多人很惊讶的一个原因，因为它的上限真的很高。但对他他这个东西就是以前我们感觉就一直没有涌现到这个程度。但是他真正最适合的就是说是这种很难的事情，次数不要很多，他能够拿出一个比较好的结果，大概是这样。但是下线反而他并不稳定，他大量的事情他都现在有大量的翻车的事情他他去做。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以这个就引入到说我觉得我们最关键的一个判断就是下线还是应该留给国产模型，而且必须留给国产模型。就让美国去拥有上限，中国拿到下限。就让美国去拥有算力，中国拿到苦力。我觉得这个非常重要，这个非常重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:15]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我愿意换一个词儿，我觉得不是下线，是基线。就是这个基线在随着AI能力提高在不断提高。而但基线谁来守住对吧？就这个人类的阵地在哪？或者说这个模型的阵地在哪？还是在国产模型，国产模型的实际的应用能力真的太好了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以坚定看好国产开源模型，坚定看我我觉得这一次我的感受特别绅士，因为我们开始玩端侧了，我的感受太深了。就是你哪怕动点脑蒸馏一下，我帮你做好的一些工作流，你动点脑小小蒸馏他一下。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为说到底这个蒸馏就是老师教学生，我们已经跟着这个老师玩了一两年了，从去年的那个比较好的模型玩到现在。</p>]]></content:encoded>
+            <pubDate>Sun, 20 Dec 2026 00:30:00 GMT</pubDate>
+            <guid>6b26c6f0ee39310e2e053c80</guid>
+        </item>
         <item>
             <title>被AI遛了一整年，我就悟出六个字：钱给够，让它做！｜年终坦白局</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b223761ee39310e2eff829c</link>
@@ -5629,182 +5815,6 @@
 <p class="transcript-line"><span class="time"><strong>[00:33:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>拜拜。</p>]]></content:encoded>
             <pubDate>Thu, 14 May 2026 23:00:00 GMT</pubDate>
             <guid>6a05e813e1eb34a9396adabe</guid>
-        </item>
-        <item>
-            <title>因为我善？DeepSeekV4 国产适配和100 亿美金融资背后的阳谋，黄仁勋最怕的噩梦成真了！</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/69f34338b39400b493443a50</link>
-            <description>DeepSeek V4 的发布，不仅是一次大模型的迭代，更是一场关于未来5年全球AI走势的豪赌。当 V4在其产品说明的小字里写下“适配华为昇腾后价格将大幅下降”时，国产算力与顶级模型的联姻正式走入深水区。为什么腾讯、阿里不做的事情，偏偏是 DeepSeek 顶上去了？计划融资 100亿美金背后，梁文锋到底在下一盘什么样的棋？本期节目一起剥开这场关乎国产 AI尊严与商业命脉的顶级博弈！
-00:00 国产适配，因为我善？
-02:37 绕过 CUDA？极其聪明的商业阳谋
-06:59 这不是单纯的融资，这是一次关于未来五年入场券的战略卡位
-08:18 CUDA难以逾越，但“腾笼换鸟”是中国最擅长的游戏
-11:57 为什么是DeepSeek？不是BAT（B=Bytedance）
-14:13 拿钱的目的，是为了站队
-17:18 DeepSeek 选了一条最纯粹但也最危险的路
-19:23 算力、电力、地权，这些才是大模型真正的生命线
-25:51 当Nvdia变成稀缺品，华为升腾就成了唯一的 Option
-29:07 为什么这个时候拿出一流的V4？
-32:12 在广阔的亚非拉新兴市场，这套中国方案大有可为
-【订阅 JustSayAI 早晚报】
-🌈 新朋友！订阅「JustSayAI 早晚报」· 每日两封 · 一键听报
-🌟 老朋友！加入会员获取 JustSayAI 早晚报+深度研报+文字专栏
-【主播小红书】
-📕叫我小苏就好啊
-【关注频道】
-▶️Youtube｜ 📺B 站｜ 📕小红书｜ 🎵抖音｜ 📻Podcast
-📱 商务合作/听友群：justsayai666</description>
-            <content:encoded><![CDATA[<div class="episode-summary">
-<h3>内容摘要</h3>
-<h3>主题概述</h3>
-<p>本期节目围绕DeepSeek V4的发布及其引发的行业震动展开。三位嘉宾（小苏、杰哥、贤哥）从技术、商业和地缘政治角度，剖析了DeepSeek这家由量化基金“幻方”孵化的公司，为何能在BAT等大厂缺席的情况下扛起国产适配大旗，并同步曝出高达100亿美元的融资消息。对话揭示了V4模型背后“国产适配”与“融资站队”的双重战略意图，以及其“一箭多雕”的商业阳谋。</p>
-<h3>关键要点</h3>
-<ol>
-<li><strong>DeepSeek的独特生态位</strong>：DeepSeek作为一家“创业公司里的大厂”（据称年净利润50亿+），不碰应用和多模态，专注模型底座开源。这种“人畜无害”的卡位，使其在BAT、字节等大厂各有主营业务时，成为承接国产适配任务的最佳人选——“一看班里头，就这一哥们上次在校外拿奖了，你叫不叫他去？”</li>
-<li><strong>技术双轨策略</strong>：DeepSeek实际做了两套适配。开源版本是深度绑定NVIDIA CUDA的工具链，全球开发者拿来即用，用于刷GitHub Star；而华为升腾的适配则是付费服务，关键技术（如算子调优）未开源，属于与华为的Partner关系，旨在下半年大幅降价。</li>
-<li><strong>“绕过CUDA”的误解</strong>：外界宣传的“绕过CUDA”存在误导。实际上，DeepSeek并未完全绕过，而是在更底层编码层面进行优化，仍然深度依赖NVIDIA体系。当前所有部署教程仍要求NVIDIA显卡和特定CUDA版本，这印证了“技术要为市场服务”的现实逻辑。</li>
-<li><strong>融资的真实动机</strong>：融资不仅是为了“搞钱”，更是为了“站队”。在AI三国杀格局下，如果不主动选择一方站队，就可能成为所有人攻击的靶子。融资是宣布立场、联姻求存的信号，其规模（从3亿到100亿美金）实则是在抬高身价，并让未被选中的大厂“后悔”。</li>
-<li><strong>连攻带守的融资策略</strong>：V4发布叠加融资消息，是一套组合拳。攻指制造巨大话题吸引资本，守指以此逼迫大厂表态（要么投我，要么别打我）。嘉宾判断，梁文峰大概率会只拿一家钱，明确阵营，让其他“主公”知道谁是敌人、谁是朋友。</li>
-<li><strong>开源背后的生态野心</strong>：DeepSeek已是非中美国家（如法国、瑞士、印度、非洲）最受欢迎的开源基座模型。加上国产升腾适配后，意味着全球新兴市场可以拥有一套完全脱离NVIDIA和美国的、完整的中国技术栈——“广阔天地，大有可为”。</li>
-<li><strong>大模型无法闭环的困境</strong>：做大模型底座极度烧钱且需要人才（已有大将罗孚利被小米挖走）。由于无法像字节、质谱那样通过To C或To B应用实现商业闭环，DeepSeek必须通过融资续命，这是量化基金“印钞”也填不平的无底洞。</li>
-<li><strong>国家支持是隐形的“绿灯”</strong>：虽然国家支持未见公开报道，但嘉宾认为DeepSeek能走通这个生态位，国家一定给予了大力支持，形式为“开绿灯、加速、赊账”，而非直接巨资投入。</li>
-</ol>
-<h3>独家细节</h3>
-<ol>
-<li><strong>“离婚前先买房”的比喻</strong>：嘉宾用离婚场景比喻DeepSeek绕过CUDA的行为。一边还在用NVIDIA（原配）的家，一边已经在外面买了房（升腾适配）并且“在装修”。这样做不是为了偷情，而是为了分财产（融资和巩固生态位），形象揭示了其“脚踏两只船”的技术策略本质。</li>
-<li><strong>“闺女待字闺中”的联姻论</strong>：嘉宾用“闺女到了18岁，学了琴棋书画，准备见媒人”来比喻V4发布后的融资。暗示梁文峰早已设计好“模型当闺女，找流量平台联姻”的剧本，目的是进入AI市场的核心，让自己“再也不可能被剔掉”。</li>
-<li><strong>“我出来融资，两钟到村里散步都抬不起头”</strong>：小苏用极其夸张的比喻调侃DeepSeek的估值。强调其融资100亿美金的规模令人震惊，侧面印证了市场的狂热和“估值不说高点都不好意思”的无奈，暗讽了资本泡沫。</li>
-<li><strong>“梁总第一年心态：别搞我”</strong>：嘉宾复盘了梁文峰的心路历程。第一年面对BAT接触融资，心态是“别搞我，我人畜无害”，通过开源构建生态位自保；但第二年风水流转，人才流失、生态压力，逼得他必须“拿钱来宣布站队”，否则无法向团队和外界解释。</li>
-</ol>
-</div>
-<hr/>
-<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>国产适配这么大的事情，腾讯不做，阿里不做，你为什么dipstick来做？凭什么我去？因为我善吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家都在解读，好像绕过了主打是个很重要的事情。但是人家绕过。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:11]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是为了拿钱的目的，是为了站队。如果我现在不选择站队，那所有人都会把你当成敌人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>做大模型就没办法自己闭环。你短期没搞钱的话，我觉得是没有办法的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不是你他妈不知道你怎么解释，你融个100亿两种到他们村里去散步，他都抬不起头来，对不对？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>小弟我就是有几个问题不太明白，连换方都要融资了，我心想说这是出来融资了，我说这个是为什么呢？这是他需要融资吗？对吧？然后还有一个就是说你看他那个产品说明下有个小字。我说现在是这个价格，但是等几月份华为升腾出来以后，出来以后这个价格会大幅下降。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后论文你稍微扒一下，你就发现他可能也是给国产适配基本上预留了一些空间。我就想说国产适配这么大的事情，你BAT腾讯不做，阿里不做，你为什么deep sk来做对吧？这一个人扛起了国家的使命，所以这是为什么？所以这是一个关于融资的事情，一个关于技术的事情，两位老哥给我指导一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>跟他聊聊，我特别对这个话题特别兴奋。上次你记得吧？咱们聊那个黄仁勋，黄仁勋上节目上那个印度小哥的节目急了，对吧？说人说这个人是loser心态。当时他其实最最核心的一个观点就是说，如果有一天中国的模型跑在中国的芯片上，那就是真正的噩梦的开始。那我们开始了。所以当时那天我听他那个东西的时候，就觉得肯定这天会实现。但是真正看到V4发布，看到V四下面那个小字的时候，我还是真的有点还是有点感慨。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一个就是说职业敏感性，对吧？一个你广东人，第二个加上这个量化基金这个组合。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>再加上模型再怎么样看也不会亏的感觉。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个组合怎么看都不能吃亏了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这一次我觉得说有一个很有意思的是，我们现在都应该觉得晕的是，到底他NVIDIA的那个哭打架构到底是甩掉了还是没甩掉，废不废？对，就是甩到底甩掉了没有？我们三个人看到的信息，我猜估计都不一致。杰哥你看到的是不是都已经甩掉了？你在在海外看到。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>在我印象中，反正我被宣传到的就是说人家已经甩掉了。然后现在真的是重新打鼓另开张，而且说句不好听的话，就是自古华山一条路，我非要给你批出另一条路，然后劈山救母那种感觉。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正太大于楚军心力对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对，但你看在国内我们看到的就是他在公众号特别克制的一个发布。然后告诉你这个东西，可能他会直接说我这个能力，也就是cloud那个so net 4.54.6之间，那个水平点5，高一点我这个价格还要再降低，也得等到下半年生成适配完了才能降低。大概是这样的非常克制，你就觉得好像也不是很强的样子。但是实际上我觉得说他做的特别的聪明，就是国内国外他其实恰恰应该是让我们熟悉的媒体给我们讲了我们想听的故事。对他其实两边都都赚到了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那我怎么说呢？因为我看了海外的news等这些社媒，海外的这些social media包括ready等等这些，他们也研究了我们开他们很务实，上来就是先看我们公布的这些论文的，他直接看论文，然后下载我们的公开的这些版本，然后去复现我们说的东西。然后我们deep sick也是很扎实的，直接告诉他们，我们是比特级可复现。任何一个比特，一个零和一我都是可以复现的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后这里面其实最重要的就是说给你能复现的这个版本，还是NVIDIA CUDA深度工具链绑定版本。这个是全球开发者，你全部都可以拿去用。它就是跟你现在手上的CUDA这个video的资源完全深度调教的，你拿去就能用。但是放出来的这个开源版本是不包含升腾的这些支持。这个没有的，是这个开源版本只支持。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>等会儿你的意思是说他两个版本都做了，就是CUDA的版本也深度适配也做了，升腾的这个版本的这个适配也做了，是吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是你对，其实是双轨这样调都做了，但是开源版本支持的是NVIDIA哭的让大家所有全球开发者拿去马上就能用，而且用的很爽。然后把我的开源star往上一直刷，这个开源的这个get up star继续往上高刷。对，这个是而且让大家用的爽，这个是完全没毛病，对不对？</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后第二个就是升腾这个东西它的调教就是在国内的话，你要想用deep sick去适配升腾，他的调教是没有把关键的那些算子的那些东西的开源出来的。没有的，这些都没有，那这些东西得你自己想办法搞。那那实际上就是这部分是付费的了，就是跟华为是有一个适配的收账的关系的，就是有个partner关系的，我肯定是要收你的适配费的那这个东西的话它不是不会去开源，我相信不会去开源，就至少现在这个阶段是这样的。然后到时候会怎么弄不知道，但是那那下半年价格会大大的降低，我相信是在实验室里已经调通了，应该一些MVP之类的东西，看起来应该是相当不错的，才能现在就明确的告诉你可以大幅相机，但是要到商用。因为我们其实从产品上，我们知道从实验室到最后叫做GA，就是general available，完全大家普遍可用。这个时间你现在算我们刚好在4 5月份这个时间到你下半年的某个时间，可能3到6个月之间，这是一个比较合理的时间。我们知道所有成功的开源平台最成功的，如果从软件层面来讲的话，就是它的开发的生态，还有商业的生态等等的这些东西。然后安全合规就是你作为一家普通的公司，其实是很难做到的那其实还是得有DPC自己这种原厂商来帮你出方案。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>声明一下，deep seek是大厂，对换方是大厂。大家同志们你要先搞清楚一个概念，据不可靠消息，人家一年净利润也五十多个亿。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>也是官方量化，是吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，人家是大厂，谢谢。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，所以就是这么大的厂出了一个这么深度产业链的一个适配的这个东西。所以他这一块儿的话，反正就是现在先告诉你我能搞。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后你说的这个是真的，那我真的得拍大腿了。妈的妈我都老了，这太绝了。你就想一下，就是说一箭多雕，首先就说明为国争光，对吧？然后先把这个起来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:45]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第二点来讲的话，就是海外国内都相信了这是一个成功故事。而且能看到这个开源版的酷带的版本？往前用起来。第三来讲的话，给对方竞争对手增加压力。再加上什么呢？融资，就是下一步咱要聊融资这个事儿，对吧？给融资制造巨大的话题。而且还给大家很一个期待，就是未来价格还能更便宜。哇塞这方案是不是V四自己出的方案？</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一个现在升腾可以先预定起来了，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，是这个预定了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>国产芯片又又亮起来了。哇塞。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个事情我是觉得可能性还是蛮高的。我在两边看，因为外网的老外是直接看我们的论文，然后去复现的。他但是他只能复现NVIDIA套路的这套东西，但人家首先就是对，首先就是大模型的增强。就是你刚才提到了，可能大家现在听起来不痛不痒的什么百万上下文，各种MOE的这个架构，因为这些是标配了，现在大家都有了。那比如说对对对对对，这些大家都有了，所以大家可能觉得不痛不痒。但是这些能力我们之前也聊过，就是你做一个企业级生产，它已经很关键，够用了，就是完全够用了，对吧？你百万级上下文，一个三体几步塞进去，红楼梦塞进去都可以现实实时去检索。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:52]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后可以记问题是那种情况有几个人会这么用，对吧？你这没事。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>为本。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:58]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>的对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是的。但是企业的场景，这就很就是一个很重要的入场券，肯定没有那个不行，就不够对，而且很重要就是说老外他不知道中国的这个升腾到底怎么样，他想搞也搞不了，对不对？对，然后国内这边的话，大家都在研究这个哭打到底绕过去没有。那实际上就某些说法里面有一个误导，就是他大家说绕过了哭打，实际上是它不再扩大这个层面改写，而是在扩大可能更底层一些的编码的部分再去调。但是那个东西很重要，那个东西还是NVIDIA体系的这个方向是最能够看到结果的。毕竟你哭的你没有办法直接绕过它。然后还有这个东西本身是事实的标准，大家很多东西跑在上面，那如果你完全绕过他，很多现成的算力你要怎么办？我觉得商业上是必须肯定要优先考虑的，这个肯定是这样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>反正你要离婚了，你先要打一个预防针。我外面买了套房子了，最近在装修，不好意思，身上有一个女性的头发，对吧？这都不是为。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:03]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>离婚去了，你这是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>为这分财产的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且从另外一个角度来讲，华为最擅长干的是什么？就是这个飞机先飞起来，一边飞一边换飞换这个引擎对吧？这个就是他他常做的事情，我觉得两边都在干这个事，其实就是大家会在解读，好像绕过了主打是个很重要的事情，但是人家绕过是为了解决一些别的问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，你是整天狗仔队跟拍人家说老兄夜不归宿对吧？实际不是这个问题，吧？他都已经离婚了，财产都分完了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，所以又走到这个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>下山路上了。所以是不是有点像国产大飞机或者当年我们合资汽车一样，对吧？就是说我是绕过了很多国产，转化率也提高了，中关键的部分我们也能造了。但是真正到了商业级别，还是像你在说的时候，就是最底层的东西还是那个英伟达的对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>说尤其现在没错，尤其是现在正在跑的更是这样。他他其实有明确的讲，就是有点间接的讲，他没有那么明确他他就是讲的这个东西，就是说他现在的很多东西其实还是要依赖video的这这一套的。而且你去看现在各个地方去部署，我们也去看了好多地方的部署教程，都是在跟你说，你必须得有一个NVIDIA的什么卡，然后再什么内存，然后再有CUDA的某个版本，你这样才能把它给搞搞起来，搞得比较顺。所以这个其实实际的操作可以印证这个事情。就是你现在的版本肯定是我们刚才讲的最就是开源的最清楚的，是为NVIDIA设定的。而且也你能拿起来跑到你的自己的方向的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还是NVIDIA的。这个其实我觉得不需要纠结，这个就是你在技术跟市场之间，你觉得哪个重要吗？你不要说技术重要，其实市场是最重要的。你没有市场，你有技术有个屁用，对吧？你把这一套腾挪的方法，你换到中国汽车公业上面。你大概能够明白为什么当时用市场来换技术对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，在用市场来换技术的过程中，大家有很多质疑，你这个发动机造不出来，你那个什么东西造不出来，对吧？那最后你整个整装能力出来以后，突然有个电的这个方向起来了，对吧？那你不就是腾挪了，对吧？你就这个叫那个叫什么，那个叫那个词。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:21]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>叫什么腾笼换鸟。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>腾笼换鸟对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:25]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>或者说叫济公报报工记，这个也炒了二十多年了。对，后来其实大家最后看案例就好了，都有成功的案例。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，但我还是有一点不明白，就凭凭什么就都让去干国产适配了，你其他家在干什么？阿里在干嘛？腾讯在干嘛？为什么就你一个开源？然后不务正业，人家主业干量化一个deep seek？去去去扛起了所有，这是为什么？</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那你就看这个班里有更合适的人吗？你就说，其他哪个公司，哪个做得起这事的人不是上市公司，不是有头有脸的，哪个输得起，对吧？然后反正我看了一下，就是你你要是班主任，你一看班里头现在有一新项目，新项目咱比如说机器人比赛，然后咱们班有一个有一有一哥们儿上次在校外参加机甲比赛拿奖了，然后那你那你是不是还是让他去比较合适，即使输了对不对？那其他的也不丢人。其他的学霸还是学霸。</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>其他学霸你现在你瞎扯。我跟你讲，你要叫我上，对吧？你叫我去做打手，老师叫我去可以。那我昨天偷人家小卖部零食的那个事情，你不要给我通报。对我干的坏事你别跟我妈讲，对不对？最有条件的我凭什么我去，因为我善吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:43]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，我觉得就咱现咱再说回来一件事，就是说融资这个事儿对吧？那你看这个V4说这个发布好像也跳票了好久了，对吧？从去年年底到这个春节，然后到这个什么，一直来讲都是都在说这件事，什么什么就是对，一会儿就说马上就怎么着，一会儿就说说留给这个dept的时间不多了等等等等各种话。但是你看人家什么叫连攻攻带守，就是咱打象棋也好，咱怎么样，什么叫连攻带守？就是这这这一局这一步棋，咱是攻，所谓攻就说我主要求融资，我听说我不知道，就是说听两位帮我求证一下。我听说当时是说要留融三个亿美金，然后可是现在已经翻到了好像十个亿美金都值都不止。就是追着要投，投deep sick，然后追着要投，只不过就是b sak需要选谁现在不确定。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以我为什么说连攻带守？首先咱举个例子，就是还咱们一就几本书，毛毛主席的毛选是一定要看的，三国也是一定要看的对吧？那三国时期当时就是说这个18路突出和陶董卓的时候，然后到后面这个三分天下，这中间有一大段时间，你就想全国的所有武将想的一件事儿就是我找谁当主公。因为为什么这个判断不是说谁好、谁善、谁地盘大，而是说谁能活到最后。所以我觉得就是现在来讲，咱举个例子，咱也知道在这个BAT时代对吧？现在来讲的话，有一位已经不怎么提了，那是不是就掉队了。然后剩下两位加上现在新上的字节，然后未来小米等等的是不是都要去争这个位置，就是都要去占据这个江山中的一部分，而且中国人都有一个一统天下的心。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:15]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那未来的时候，如果我现在不选择站队，有可能的问题就是说别人就会把我当成对手。这是历史在历史中多次出现的。如果你迟迟不选择选边儿的话，那所有人都会把你当成敌人。有可能你在这个时间点变成了所有人的敌人，都会变成第一个被攻击的目标，把你的这资源先吃掉。刚才小苏也老师已经说到，人是一绝对的一方面，大家都是就都是掀抢人，对吧？那后面对，然后后面你这个你你要说这个资源，那资源包括几方面，比如政府的支持，给你地，给你电，给你那什么，就光电这一块儿你就想，再加上芯片对吧？那华为现在来讲是不是也是？</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:52]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以我觉得就是说所谓连攻带守的意思就是说在这个阶段上我要选一家，而且我要明确表态，这个时候不容不允许你模糊了。所以我更判断他只拿一家钱。如果我是梁文峰的话，我可能会跟所有人都接触，但最后我会明确告诉几家我为什么拿他的钱让你们后悔。这第一可能是抬高抬高身价。第二我明确了两种态度之后，我就知道到底谁是我的敌人，谁是我朋友。而且大概率来讲，即使我不拿你的钱，你也不会把我当成敌人的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我我我想从另外一个角度看，就是说小苏问的是为啥是他？我是从结果现在再倒推一下。因为之前一年以前我们也看不清楚，对吧？聊了好多遍，不知道为啥他深藏功与名。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后现在倒着看的话，你看如果是大厂的话，大厂都有自己的主营业务，对吧？不管是阿里还是腾讯，还有自己大家都有自己的主营业务。而且这一年大家也都各自跑出了各自的东西。阿里的千问很强，在各种地方其实它也是跟dipstick齐名的这个开源大模型基座，大家海外很多都在用。对然后然后字节这一块的这个视频，现在已经杀的大家都快已经快没有对手，对吧？他这个记梦的这套东西纱在外面真的是很厉害。大家会发现什么谷歌的vivo，然后那些其他的那些都感觉就不是他的对手，这些都是大厂。如果是创业公司，因为deep sik还是一家创业公司。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>说到底还是创业公司，创业公司当中的大厂。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其他几家创业公司的问题是大家基本上都要通过做应用或者是说做企业服务。你要比如说现在上市的两家，一个是质谱，一个mini max。那质朴是典型的做企业服务上去的。然后那个mini max是通过全球的同全球的业务的营收，再加上一定的to b然后这样子搞起来应该是七三开，70%是全球的。这些各种各样都有历史包袱。对，就是这一些我觉得他们的生态位是很直接的，就是我必须得做大模型，加上to C2B的应用直接一起做，我才能够活下来。大概就是这么个事情。然后他们也我觉得他们也挺成功的，能上市。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>能把这个钱续上。对，然后他们心想有个傻逼开源的要去适配了，我到时候再恭喜你。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我给你做个证实，对吧？也不能说人傻。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>只不过是他对，有可能大家说不定也都挺熟的，互相也都探过底了，对吧？大家卡在我觉得这个很重要，就是我我觉得很喜欢一个词，就是生态位这个词就是生态位的话就是我觉得说大家找自己的位置。Deep seek的话他在模型的底层的基建上，我觉得他就还是一直很很坚持的在做这一块。他没有直接去碰应用，就是我们可以没有看到任何一个东西是他直接。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>连多模态都不碰。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对他现在连多模态都没，这个也是也有被别人诟病的地方。对，很多人会去垢垢病的。但我们从企业服务的角度来看，我觉得这没有任何毛病，对吧？我干嘛非要多模态呢？对吧？那他的话其实就是很专注在做他的这个大模型。但是他现在这个生态位跑到这个状态，也碰到一个很大的危机。就是做大模型实在是太需要两样东西，一个很需要人才还是很需要钱。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>人才的话，我们知道它里面有一个大将已经跑去小米做这个，做了一个开源模型，就做的很屌了。现在应该是罗孚利。对，就是从dip sick出去的，然后在那边做的也是可谓风生水起，在那边拿到大量的资源，然后小米也给了大量的资源去做。然后他还有很多其他的人才都是也在流失，有很多我们不知道那么知名，但也都很重要的人。对呀对，就字节可能给你开不知道多少倍的薪水，这个不得了对吧？然后那还要留在海外的都有，然后那像这些东西都是流这个真真流血。你想我们meta当时聊meta那边小扎天天挖人都是以亿级起步的，随便挖的这一堆人都不知道花了多少亿，对吧？那那在这边的话，我相信就算不是一级别，也是都是巨巨贵了，也是巨贵了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这要留住这些人还挺困难的那然后大模型本身也要烧钱，因为你你专注这种模型底座，我觉得刚才我们的分析像华为升腾要或者是video的这些全部哪个烧钱都是不得了，对吧？都是一一上来的，那个数量级我们都无法想象。就是这种情况。所以我觉得说他踩他既然踩住这个生态位，那我觉得说到这个时间节点，就是我们如果从创业的这些公司来讲，他们是想的是怎么自己活下来，自己闭环。那我觉得做大模型就没办法，自己闭环。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:24]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就得就不得。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:26]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就得去短期的迭代。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对你短期没搞钱的话，对我觉得是没有办法的。而且这个事情还有一个东西，刚才严哥讲到的国家情怀这个事情我觉得我虽然我看不到，但我觉得国家肯定是有一定程度的去支持这个事情的。而且人家是很大力的去支持他的，一定的不然的话这个事情我觉得太烧的钱简直是无底洞，简直是无底洞。就像ONI随便搞说五千亿多少亿，我要去融融这个钱。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那我国家也支持他，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对他美国也支持了他，但美国那个搞法是什么？甲骨文的拉过来填坑，对吧？那中国我们怎么做？我们其实对我们肯定做法跟他不一样。但是我们相信说这种东西对我们国家也挺重要的对，就是我觉得他好像走起来这个生态位，国家的生态。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对国家支持就开绿灯就好，对吧？你只要什么地方都开绿灯，什么事情都加速，往什么地方都可以先赊着，这就是最大支持了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>靠我我这个我这个突然听老师这么一讲，我就是有感触了，我有感触了。为什么我刚才听不有点不解，在听老师讲这个生态位以后，我突然这个事情，这两年的事情我都想明白了。你看第一年大家看第一年两种的心态，就是我deep sik出来是个偶然。妈的，你们别搞我，谁都别搞我，对谁都脑子都不见，要过来。别别搞我别搞我别搞我，对不对？梁总第一年心想就是梁文峰第一年心想就是你不要搞我。我相信那一年，阿里、腾讯应该都找他谈过了不只是今天要谈融资，当时应该给的估值可能比今天都高时。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>应该就是明确拒绝的融资了，说了不搞不融资。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是我跟你讲，人在江湖飘，对不对？人在江湖飘，不是说你能不拿钱就不拿钱，你说我人畜无害我就人畜无害的那怎么办呢？对不对？那怎么办？我肯定要有一个我自己的生态位。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>如果马化腾今天来找梁总，梁总那那怎么说呢？第一个这个我是开源的。第二个这个腾讯云我可以支持你我可以支持你，我们一起赚钱对吧？哈布在那个deep seek布在腾讯云上面，这个我们可以交流。我是开源的那这个我不做这个我不做那个，我不做应用，我不做多模态，什么都不做。我就是做我这个东西，你也不用投我，反正我就是做我这件事情，大家相安无事。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后腾讯云腾讯去年不就就致敬了一年，对不对？这一个对，狂蹭一年。对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>都是第一时间支持的，都是第一次。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:56]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>本来也是开源的对吧？本来是场不不不。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我跟你讲的那个腾讯这边的一些新的能力，基本上是跟deep sik第一时间。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>放都是第一时间然后把自己的资源都装进去了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个叫什么？这个就是老师讲的卡位。我就在这里，你别搞我，我在这个生态位我不会害你我人畜无害，我把我位置卡好，对吧？第二年不一样的，风水轮流转对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>第二年腾讯也有更高的目标了，阿里这个千问也起来了对吧？然后华为可能也过来说，怎么国产算力要不要搞一下？对，大家都在搞，然后我人也在走，但这个时候并不是说我不拿钱就行了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我可以给你举个例子，就好比说我出去签单，这个客户很大，世界500强我明知道我卖了他，我整个公司会因为他亏整年，对吧？但是我要是签了，我回来就不能跟公司的人说，老兄这课我们不做了，对不对？全公司都干死我，对不对？不是老板公司都做对吧？你也没办法，老兄说根本你不做，我出去开公司我自己做，这肯定不行，对吧？所以你人在江湖飘，对吧？这个有些钱你就得拿了，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我就说到第二年这个生态位我又得卡准了，我还是开源对吧？我优先支持国产算力，我今年的目标都是在为国产算力服务，这个拿上台面我也能讲，然后拿下来你们大家这些脏活累活都不做，我来做。那个马哥两位马哥我很安全的，我在给你们打下手，我在适配国产算力，你们别搞，我要投，我可以可以投一点，投一点，估值不用太高，100亿美金就去入，不然怎么解释？</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>跟OpenAI比，跟那什么author比都太低了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>靠不是你他妈不然你怎么解释，你怎么解释？贤哥你不是你从你的角度你告诉我，你说你这个事情怎么解释，你融个100亿在隔壁，对吧？我觉得说你融个100亿两种出去就到他们村里去散步，他都抬不起头来，对不对？那肯定是有原因的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:10]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得你们刚才说的都是不得不的原因，就是无论是说政府有期待也好，还是说周边的这些生态的也好。我觉得首先第psk当年出来的时候就是个先手。所谓先手就是没有人期待说他出来，对吧？也没有人期待说他在这个公司换发量化能在AI时代造出一个能跟这个国际大模型抗衡的模型，对吧？那就人家本身就占着先手，那咱往后想，就是在他真正出大模型和这一年之间，他有没有考虑过未来要占位或者说替代掉谁。就跟当年这个字节做的时候，字节跳动做的时候，做这个什么头条也好，什么人家本来就想做新时代的这个流量入口，对吧？要跟阿里、腾讯掰掰手腕。但你就想就是换方乱画也好，或者说deep sak也好，当时他真正出来的时候，有没有想过自己就要做中国ai第一名。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:01]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这件事儿来讲的话，有可能就真的想过，咱们这么说，但这个想法能怎么实现？我觉得在他的设计里面会不会就有一天就想就是我先等着最好的时间，就跟咱看电影里面一样，大家先不要开口hold your fire对吧？等到对面的人跑到这个射程之内，然后hold your fire，然后再怎么开枪。那个时候有没有一种可能，咱就想在平宇宙有没有可能就是梁文峰这些东西都设计好了，我就有可能在某个时间点我就要开始站队了，或者说我就要开始掀桌了，这个时间点？</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:34]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>完了有没有可能就是当年我在别人都不知道我的时候，我攒了好多HH80H100的卡，做出了DBCK，让你们知道之后，现在我也很难拿到卡了。但我早就算到了未来我就是拿不到卡。所以我早晚我要跟华为来结合，我就要做出真正自己的这个模型来，再往下想一步，就是说到那个时间点我要不要站队？如果要站队的话，现在由中国来源有几方，阿里肯定是阿里系，对吧？腾讯有腾讯系，那现在还有个字节对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:03]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那我要不要站队？那咱咱咱先把这个弹开一笔，咱就先不说DBC，咱就想想京东。大家回想一下十几年前的京东，当年的时候腾讯投资京东，然后给了给了京东什么给了京东什么？就当年是我在国内亲历，因为当时我正好在北京创业，所以对这件事情是前后关注。就几个东西。第一个，虽然刘强东不是大股东了，但他有绝对投票权，超过50%的投票权对吧？第二个就是微信是个开放一级入口，相当于把自己的那个电商商城等下就把当时腾讯自己也在做，就是微信自己也在做电商商城，就直接融入到京东了，相当于就是白送了，然后给了微信的第一入口。也就是说微信的购物就是只是靠京东了，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后还给钱，这件事儿之后就是说一下双十一。就当年双十一我记得好像是就那一年的双十一就比上一年同比增加了好像是几十倍的情况。就是说这个腾讯流量对他来讲是巨大的，然后腾讯自己也市值也涨了，对吧？就是这一波之后，你知道最尴尬的是谁？最尴尬的是苏宁。当时苏宁和这个京东还能待一待的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一南一北。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:09]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>后面都没戏了。对，苏宁怎么办？只能扭扭捏捏的去找阿里了，然后阿里好吧好吧好吧，我就收你了。结果苏宁背靠阿里也没做起来。最后来讲，整个就是苏宁在这个电商领域上就被边缘化了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:22]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>本来真的是有机会跟京东来掰一掰，当年京东确实也属于惊险一跃，也确实是遇到一些瓶颈。他当时不是刘强东在大量投钱造这个物流，那是真正的硬投入，而且是真正的重资产。那我你就是咱们还回来，咱说回到今天，咱说deep sick。那在deep sak这个时间点上来讲，首先刚才小苏说了一点特别关键，就是是小老邱说的，就是他不靠产品对吧？他就是做模型，所以他没办法直接去做流量。你也可以看到这一年就是deep并没有说在流量上花钱，不像什么元宝，什么字节。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>什么什么都很火。然后梁文峰出来做个人ip。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>有道人家起码没着咱们做节目，对不对？没给咱们送上单来。然后从这咱咱再说回来，没说完，从这角度来讲的话，你看他既不是靠流量赚钱，第二不能靠卖token赚钱，对吧？显然的，完了靠一个自己的量化对冲基金，他又何必这么辛苦的就是那边造钱，往这边花钱，对吧？那早晚就是如果说我是梁文峰这么聪明的人，你你你不可能承认梁文峰不聪明，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:33]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>人家做做对冲基金的，我靠这已经是金字塔尖儿了，那人家能不想这个事儿吗？我做出这模型来，我还把它发出来，我还把它开源了，我到底图什么？所以我的想法就是说也有可能在最开始就已经想明白了，就是在某个时间点，比如说这个时间点我们就划分到我已经可以让国产芯片您部分替代海外芯片的时候，我就要拿国内的这个人的钱。拿钱的目的是为了站队，站队的目的是为什么？是为了真正进入到这个AI市场，让别人不可能再把我剔掉。这个时间点上来讲的话，我就开始选择，我这个时候就发出，我们家闺女18了，可以开始接受媒人的介绍了。能拿出V4来让我们家闺女出来走一走，转一转。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我跟他学过琴棋书画。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>样样精通对吧？样精通。你说这时候你就说这时候这媒婆能不能把鞋跑出跑烂几双，对不对？你说咱不说咱现在咱就以封建古代古代封建这个情况之下，两个家族要讲究门当户对。闺女嫁闺女拼拼就是拼拼这个拼。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>闺女先别成假，没有任何不尊重，就是纯比喻。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:37]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>纯纯比喻就就为了纯为了这比喻。然后那个时候两个家族结婚主要是为了这个联姻，联姻的意思就是资源重整，对吧？那这个时候就是说梁文峰把自己的这个模型拿出来当自己的闺女来跟来来给大家展示完了以后来开始那个联姻。不就是要找这些流量平台或者说产品平台，或者说大的这种互联网公司，然后大家一起携手走到下一个AI时代，这是第一层。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:02]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第二层就是我说为什么不是不得不，而是说当理当如此。你别忘了咱现在咱只谈中美，但不是说全球只有中美能使用AI模型。你大家想过没想过这事儿？就是说现在目前我在北美看到，我觉得我觉得我自我感觉我觉得AI模型已经走入了精英化了或者贵族化了。就是你想用好模型你就得跪，你就得花钱，然后你就得烧token。那个谁模型来讲的话，估值越来越高，这泡沫越来越大，可是谁也不敢戳破它。大家为了什么为了挣钱，还上股市里面继续吹高它，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:33]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>不断note非洲的我们的黑兄弟们要不要用，那他们买得起H100吗？即使不限不限购，不不禁运的时候，买得起，买不起，还有那么多那些那些就是说整个创业嗷嗷待哺的这些企业想用的用谁？那是不是得有替代，那这时候国产芯片是不是有用武之地了，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后这个事情我觉得贤哥我要补充一下，是真的，就是这么回没事儿。就是你忘了我们去年在讲的时候，deep sick已经是好几个国家，法国、瑞士，然后现在还有印度，然后还有好几个其他国家，就是非中美之外国家的开源模型，基本上都是deep seek在哪去二次训练的对，这个事情只是说大家有的明着讲，有的明的不讲。但是因为我们说过了，其实美国的拉马已经不行了，对吧？对，这个早就已经现在都已经闭园掉了。然后欧洲可能有mr有等等等，其他的他们也是有去借鉴deep sick的那在这个时候，当时那tip这个只是软件大模型，那软件大模型训练的话还是跑在这个media的CUDA上面去，这个是没毛病。但是现在的话就是多又多了一个option，对吧？又多了一个选项，你可以跑到华为的升腾上。只是这个事情现在比较模糊，海外可能也比较抵触，可能大家没有讲，但是我觉得特别映衬。就是你现在讲的这个事情，就是还有那么多的国家，他们在中美之外的时候，想要用一个完整的整套特这个技术战的时候，以前还得中美混着用，后面可以真的全部用中国一套。这个事情我觉得。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>说华为是一个道理。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对吧？也是战队的对，这你选择华为就是选择战队了，我觉得这是很简单一个道理。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，那你说咱们说东南亚有多少人？几几十亿人口对吧？在非洲还有多少人，拉丁美洲还有多少人，对吧？那咱就不说欧洲和美国，我把这市场让给你，把北美和市场就是欧洲让给你那我其他的新兴市场我都可以去做，广阔天地大有可为，对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后还是贤哥格局高，难怪贤哥赚那么多钱，我这个就是小肚鸡肠。你看人家贤哥这个就是什么，人家就印证一句话，就是什么把朋友搞得多多的，把敌人搞好的少少的。先分清楚谁是我的敌人，谁是我的朋友。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对吧？这话不敢当，这话这是毛主席的理论高度，不是咱只是蒙眼睛看着对吧？对吧？然后你看我这毛泽东毛泽东选集，您是在手边。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>太猛了，太猛了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你这跟当年拿着。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>尚方宝剑说，皇上在跟我说。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就差衣服打开就是黄马甲了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我红内裤。贤哥这个人民日报评论员的这个高度是上来了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>黑心老板是吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>可以可可以可以可以可以可以。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:24]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>可以可以可以可以。好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们这期节目就到这里结束了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>行，我们也期待看看这个梁文峰到底会选谁加钱，反正我投腾讯一票。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，本期节目由人民日报首席评论员刘步轩同志蜻蜓初验纯。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>腿瞎侃，如有雷同，实属巧合，千万不要上纲上线，大家一定要先叠叠两层甲，顶个锅盖。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我们就是瞎侃，没有干货也是此属巧合。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对，很多听友说你们节目真的是太水了，我说不是正常的吗？如有干货纯属巧合。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:00]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，我们就一人饮水，就是那什么自乐了。好，希望大家也能带来点快乐吧。有什么想法评论区见，大家拜拜了拜拜了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>拜拜了，再见，拜拜。</p>]]></content:encoded>
-            <pubDate>Thu, 30 Apr 2026 12:15:22 GMT</pubDate>
-            <guid>69f34338b39400b493443a50</guid>
         </item>
     </channel>
 </rss>

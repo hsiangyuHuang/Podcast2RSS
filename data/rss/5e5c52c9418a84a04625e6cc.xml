@@ -4,7 +4,457 @@
         <title>硅谷101</title>
         <link>https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc</link>
         <description>分享当下最新鲜的技术、知识与思想</description>
-        <lastBuildDate>Tue, 08 Dec 2026 14:42:14 +0800</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 10:01:48 +0800</lastBuildDate>
+        <item>
+            <title>E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型</title>
+            <link>https://www.xiaoyuzhoufm.com/episode/6b285ef13138cd2ccaa8ffb2</link>
+            <description>12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。
+三天后，12月14日，OpenAI又推出了Skydive——一个看着你的屏幕、听你说话、替你操作电脑的Agent，操作响应速度提升至原来的17～26倍。Altman认为它给人机交互带来的革命性改变，堪比2007年苹果的多点触控屏幕。
+本期节目录制于12月17日，嘉宾还处于“震惊瘫坐”的状态中，却已迅速在电脑前铺好了床，沉浸式研究Computer Use的新用法，并且尝试复刻Skydive，找到它低延迟的秘密。
+我们一起聊聊：当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？通用的语言模型是不是正在吃掉一切？当它能操作机器人、用代码生成视频、做CAD和电路板设计，垂直模型和专业软件还有存在的必要吗？当AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡，我们究竟该如何与它共处？
+【主播】
+泓君，硅谷101创始人，播客主理人
+【嘉宾】
+黄东旭，Llama Ventures合伙人，PingCAP CTO&amp;co-founder
+Henry Yin，MoE Capital 创始合伙人
+【你将听到】
+01:28 千问办公，让工作更聪明
+Skydive带来的交互新体验
+02:39 “震惊瘫坐”：速度提升17-26倍，改口前已完成操作
+05:13 解锁新用法：论文标注、漫画翻译、游戏陪练
+09:48 架构拆解：中等模型，非文本decoder与全双工流式推理
+15:06 OpenAI低延迟“三连击”：GPT Live、Dots、Skydive
+18:49 用爽就要让渡隐私？本地权限、代码库风波与微信“自曝”防线
+22:26 从Skydive平行产品看OpenAI的组织进化
+24:01 以剪音频为例，选择Computer Use还是Coding
+具身智能与物理世界
+28:10 大力出奇迹之后，机器人不需要专属大脑了？
+33:52 通用模型冲击下，投资人眼中的具身投资还剩什么？
+35:33 具身数据生意：海量第一视角，不如高质量边缘案例
+40:12 后训练权重上升，投资标准转向“部署闭环”
+语言模型吃掉一切？
+42:27 GPT-6.3 Astra算力暴力美学：碎纸复原、破解马赛克
+46:33 拆解Astra 6.3能力：多模态理解、视频、Agentic和搜索
+48:52 代码生成视频 vs Diffusion model：可控性赢了但“恐怖谷”仍在
+53:32 语言模型在吃掉一切，世界模型只是副产品？
+57:43 创业机会：广告短片先吃红利，游戏公司或将爆发
+01:02:24 从代码到CAD：工业设计会走程序员的老路吗？
+2026年终盘点
+01:05:28 AI验证难题，或催生保险新业务
+01:09:58 Astra 6.2“不说人话”，是为了和一万个Agent说话？
+01:11:38 预训练速度一直缩短，后训练研究员追不上了
+01:13:31 从订阅基本盘到企业流水：OpenAI的万亿估值怎么算？
+01:19:13 AI接管人类工作后的三套剧本
+01:21:07 开源会成为对抗智能垄断的底牌吗？
+01:24:05 创业机会：网络安全风险与未解的对齐
+01:26:57 2026 AI大事件回顾
+【本期节目由千问办公特别支持】
+千问办公是为工作而生的一站式AI办公平台，将AI能力放进你的桌面。从一个人做事，到一群人合作，再到AI与人协作，我们的工作方式在不断变化。千问办公愿和你一起，共同探索新的职场未来。
+【相关阅读和名词解释】
+往期节目：E256｜Agent、机器人与制药，谁先被GPT-6 Astra改写？
+AI 10X acceleration in 2027 - Elad Gil
+困惑度与智能 - Jakub Pachocki
+MoE Capital：一家位于硅谷的早期基金，主要投资AI基础设施、数据、机器人和AI for Science。取名“MoE (Mixture of Experts)”是因为他们有多位来自前沿AI实验室的研究员做个人LP和顾问。
+Llama Ventures：硅谷早期创投机构，由创业者创立，在运作上深度融入AI原生流程。机构重点支持最早期的技术型创始人，投资方向涵盖AI基础设施、智能体应用、AI硬件以及研究驱动型创新。
+全双工流式推理：指模型与交互端在同一时间窗口内双向持续收发信息，而不是传统“一问一答、等整段生成完再返回”的半双工请求-响应模式。在语音、视频或桌面操控场景中，系统可以边看画面/边听指令、边做局部反馈或打断纠偏，同时在架构上常配合“快慢双层”或大小模型路由：轻量前端负责低延迟接话与动作，重型模型在后台异步推理并回插上下文，从而把体感延迟压到接近自然人机协作。
+System 0 / System 1 / System 2 ：具身智能与机器人控制按响应频率和抽象层级划分的三层架构，灵感来自认知科学的“快慢思考”。
+* System 2 是慢速高层规划与推理层（分钟级任务拆解、目标理解与异常恢复）；
+* System 1 是中速技能与运动生成层（把感知映射到抓取、移动等连续动作或手部目标）；
+* System 0 是高速底层执行层（百赫兹到千赫兹级的关节力矩、平衡与接触控制，更偏“小脑”或反射）。
+【新播客：消费101】
+《消费101》是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&amp;研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！
+【监制】
+泓君
+【后期】
+Amei
+【运营】
+朱婕
+【BGM】
+Trace - Lennon Hutton
+Radar Focus - Blue Saga
+Flickering Torches - Christian Andersen
+Video Knights - Sebastian Winskog
+Now or Never - Mizlo
+【在这里找到我们】
+公众号：硅谷101
+收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐
+其他平台：YouTube｜Bilibili 搜索「硅谷101播客」
+联系我们：podcast@sv101.net
+Special Guests: Henry Yin and 黄东旭.</description>
+            <content:encoded><![CDATA[<div class="episode-summary">
+<h3>内容摘要</h3>
+<h2>主题概述</h2>
+<p>本期《硅谷101》由红军主持，围绕投资人 ali gill 的长文《2027年AI的十倍加速》及马斯克“大体上就是这样”的回复展开，邀请黄东旭（文稿介绍为 CAP 的 CTO 和 o founder）与 Henry in冯军（MOE capital 创始合伙人），从 OpenAI 的 Skydive 和 Astra 6.3 两个产品切入，讨论 AI 能力指数增长与人的理解、部署线性推进之间的“认知差”和“部署差”，以及操作电脑 agent 带来的交互变革、通用语言模型是否正在吃掉机器人、视频生成、3D/CAD 等垂直模型，并延伸到开源生态、收入估值、AI 安全与 2026 年关键进展。</p>
+<h2>关键要点</h2>
+<ol>
+<li>
+<p><strong>“十倍加速”的核心框架</strong>：ali gill 把世界分成三拨人——99% 的人停留在一两年前，1% 的人活在当下，百1‱的前沿实验室人群已提前住进未来。核心判断是 AI 能力在指数增长，而人对它的理解和部署是线性的，于是出现认知差与部署差，“同一个时代的人，大家其实是活在不一样的时间里”。</p>
+</li>
+<li>
+<p><strong>Skydive 改变电脑使用方式</strong>：黄东旭第一时间使用，语音指令可完成“打开浏览器、打开 YouTube、搜索关键字、点开第一集、挂英文字幕”，他说“当我说完这句话的时候，这个已经完全完成了”。他还躺着看论文和英文漫画，让 Skydive 滚动、高亮、记笔记、把中文翻译放在原文旁边。Henry 的第一反应是“震惊看坐”，认为其低延迟和丝滑体验是关键，并称已有公司用它控制双臂机器人，约 1 秒 5 个 frame。</p>
+</li>
+<li>
+<p><strong>Skydive 为什么快</strong>：黄东旭判断它不是超大旗舰模型，而更像“大小脑配合”：小决策模型类似 jeff，只输出 yes/no 和概率，专门做鼠标键盘操作；复杂任务再交给大模型思考。另一个创新是“全双工流式推理”，输出端不必按自然语言，而是直接输出鼠标移动轨迹和 action。他正在用千问开源模型替换 decoder 复刻 Skydive，认为最难的是推理引擎和模型架构，目前尚未跑通。</p>
+</li>
+<li>
+<p><strong>OpenAI 产品线混乱与整合预期</strong>：黄东旭说曾问过 OpenAI 的人为何 Skydive 不与 dots 整合，“他们自己也很 confuse”。他吐槽 ChatGPT 与 code dex 在同一客户端分模块，dots 不知放哪，Skydive 又平行于两者之外，“不是因为有什么深思熟虑，就是因为这个组织进化的太快，不同的人做快速要上线，先浪去了再说”。Henry 认为之后会 merge，类比 cloud design、cloud cover 合并进 cloud。</p>
+</li>
+<li>
+<p><strong>隐私换便利与微信“自爆”</strong>：Henry 直言“你要想 AI 用的爽，对你就要放弃你的隐私”。黄东旭把最不能让渡的东西放在完全独立的 Linux 环境，甚至不跑云端 AI；其他生活类任务则接受让渡。微信是 Henry 尝试的第一个场景，但“鹅厂的这个防自动化做的遥遥领先，立马自爆了”；黄东旭补充，Mac/Windows 微信里截图也可能触发风控，因为害怕截图发给 AI 后模拟鼠标键盘。</p>
+</li>
+<li>
+<p><strong>Computer use 与 coding 的边界</strong>：黄东旭的标准是任务是否依赖行业长久以来的最佳实践软件——剪音频用 audition、剪音乐用 logic pro，就让 agent 用鼠标操作软件；除此之外多是编程任务。Henry 补充，能否清楚描述最终状态、验证成本高低决定合作方式。视频生成上，黄东旭坚定看好语言模型+编程路线，认为每一步可验证、可微调；Henry 用决策树与支持向量机类比，认为未来是规则清楚用 coding、规则说不清用生成式模型。当前 coding 动画先切广告短片等 to b 场景，短剧仍更适合 diffusion 视频生成模型。</p>
+</li>
+<li>
+<p><strong>机器人：速度不再是障碍，但落地仍远</strong>：Henry 讲 coral 会议上 OpenAI 专门 train 机器人模型的团队 booth 是空的，因为 Astra 发布后认为不需要专门机器人模型，把主流模型改一改即可。黄东旭称“robot is just another computer”，并说“我们不需要世界模型，我们也不需要机器人的模型，我们甚至不需要机器人的大脑。我们只需要一个足够快的 transformer”。他判断明年 physical 领域会有“震惊瘫坐”的新发布，但直接拿 Skydive 接机器人做 demo 离落地还很远；后训练更需要 long horizon、复杂 corner case 和偏离分布的数据。</p>
+</li>
+<li>
+<p><strong>Astra 6.3 的能力拆解与验证难题</strong>：Henry 把 Astra 6.3 拆成多模态理解、视频处理（截帧工具、按 square 压缩视频）和 agent/搜索能力三部分，认为碎纸复原、马赛克猜字、笔尖猜 hello world 并非魔法，相关任务有论文和数据，可能进入 training pipeline。黄东旭认为这是组合能力带来的震撼，“他今天其实还没有自己发现新的知识”。CAD/电路设计门槛会降低，但“专家仍然是专家”，信任与可持续编辑是瓶颈；创业机会在提升 CAD 能力和帮助工程师验证模型产出。科研上，基础设施复杂度下降，顶级专家可直接向 AI 表达目标与 insight，但验证会成为大问题——密码学论文量大到顶级密码学家一周看不到 1/5，Henry 说“很快我们会看不懂要证明的命题是什么”。</p>
+</li>
+<li>
+<p><strong>收入、估值与安全判断</strong>：黄东旭称 OpenAI 该轮融资时 GPT6 astra 刚发、to b 收入起得很快，大量 agent user 重度切换到 GPT，第三季度差不多完成全年收入目标；他认为衡量头部模型公司估值应按美国 GDP 百分比算，并称这是“有点极端”的看法。Henry 认同 ali gill 的两个 gap，认为低垂果实已摘完，2027 年收入可能偏悲观，但 2027/2028 会逐渐释放，coding 的泛化潜力仍被低估。安全上，Henry 担心 darl 式“只有我懂 AI 危险”的主导风险，认为开源是对冲；cyber 明年“一定会出大问题”，但头部 lab 可能不会把最强能力产品化，反而给创业公司机会；对齐仍是“on soft 的就没有解决的问题”。</p>
+</li>
+<li>
+<p><strong>2026 年最大进展与非共识</strong>：Henry 选数学千禧年问题的进展，认为数学家、理论计算机科学家可能是今年受 AI 冲击最大的人群；黄东旭选 deep seek v4 开源，因为它是第一次开源模型能力接近 frontier 闭源模型，且可跑在家用硬件上，带动开源生态加速。他的非共识是希望开源生态长出一个与闭源头部模型平行的“新互联网”和更 organic 的生态，不是智能霸权，但“那个世界我现在还不知道怎么赚钱”。</p>
+</li>
+</ol>
+<h2>独家细节</h2>
+<ul>
+<li>
+<p><strong>床上办公的即兴场景</strong>：黄东旭在电脑桌前放了一张床，躺着用 Skydive 看论文和英文漫画，口述“第一段、第二段、第三段”让它高亮并记笔记，或让它把中文翻译放在英文原文旁边；他说基本能跟上看书速度，像“在旁边打草稿”。</p>
+</li>
+<li>
+<p><strong>微信风控的幕后细节</strong>：Skydive 一操作 Mac 微信就“自爆”自动退出登录；在 Mac/Windows 微信里截图也可能触发风控，因为微信害怕截图发给 AI、再由 AI 模拟鼠标键盘。Henry 原本把微信当作 Skydive 的第一个自动化场景，“没想到这个鹅厂的这个防自动化做的遥遥领先”。</p>
+</li>
+<li>
+<p><strong>OpenAI 内部产品困惑</strong>：黄东旭说这个问题“我还真问过 OpenAI 的人”，判断对方自己也 confuse；他吐槽 ChatGPT 和 code dex 同客户端分模块、dots 定位不清、Skydive 又平行在外，“最后肯定他会统一这个产品设计”，现在分开是组织进化太快、先上线再说。</p>
+</li>
+<li>
+<p><strong>coral 空 booth 与机器人团队解散</strong>：Henry 讲 coral 会议上 OpenAI 机器人模型团队的 booth 是空的，因为 Astra 发布后认为不需要专门机器人模型，把主流模型稍微改一改就能解决机器人问题，团队因此解散。他还说听到的消息是 Astra 的 pretrail 没有用到单独购买的机器人数据，这也是大家震惊的原因。</p>
+</li>
+<li>
+<p><strong>Skydive 打扑克与“杀死线上扑克”</strong>：Henry 用 Skydive 线上打扑克（纯记分牌、不赌博），让它帮忙下注、分析概率和玩家风格，并称“线上扑克可能已经被 skydive 这种东西杀死了”；黄东旭补充很多朋友用 Skydive 玩文明等战略游戏。</p>
+</li>
+</ul>
+</div>
+<hr/>
+<p class="transcript-line"><span class="time"><strong>[00:00:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Hello, 大家好，欢迎收听硅谷101，我是红军。这周硅谷的时间线被一篇长文刷屏了，它是投资人ali gill写的2027年AI的十倍加速。我看马斯克也在在这篇长文下面回复，说大体上就是这样。这篇文章的核心判断是AI的能力在指数增长，而人对它的理解还有部署是线性的。于是就出现了两道鸿沟，一道是认知差，一道是部署差。他把世界分成了3拨人，99%的人还停留在一两年前，1%的人活在了当下，还有前沿实验室里面。百1‱的人已经提前住进了未来。同一个时代的人，大家其实是活在不一样的时间里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:00:50]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>如果说这个十倍加速听起来还是非常的抽象，那过去这一周OpenAI它是给了两个非常好的具体的例子。一个是他出的skydive，这是一个直接能够操作电脑的agent，另一个是新模型astro 6.3。黑神话悟空的制作人逢忌用惨绝人寰来形容。我们今天的嘉宾说的是震惊瘫坐。所以当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？通用的语言模型是不是正在吃掉一切？</p>
+<p class="transcript-line"><span class="time"><strong>[00:01:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>本节目由千问办公特别支持。不知道你有没有这种感觉，工作在变，职场在变，整个AI世界每天都在变，新工具新玩法层出不穷。那真正的问题就是怎么跟上，怎么把它变成自己的优势。千万办公和你一样关注职场，无论是用agent把琐事交给数字员工，还是重新思考人与技术的协作方式，他都愿意和你一起去探索怎么样用科技去改变工作还有生活方式。如果你也想体验这种全新的工作方式，不妨去了解一下。千万办公超过5500万企业用户都在用，让工作更聪明，让生活更从容。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好了，接下来就进入到我们今天的正片。我们的赞助仅限口播，内容与选题完全独立，大家可以放心听。今天跟我在一起聊天的嘉宾是lama ventures的合伙人pink，CAP的CTO和o founder黄东旭。Hello, 东旭你好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>东旭你好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一位是MOE capital的创始合伙人Henry in冯军。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:38]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你好，大家好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:02:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们还是来聊一聊最近我们刚刚提到的两个新产品。我看黑神话悟空的制作人冯记，他自己在微博上用惨绝人寰四个字来形容gbt 6.3 astra。他自己说的是他以为他对AI的情绪已经相当稳定了，然后看完这波是测还是很难平静，哪怕只是看模型自己干活的过程，输出也是一种降维打击。今天我们先把这两个产品就一个一个分析一下。但先问一下大家最近用过吗？你们的感受是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:13]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，那个正经瘫坐，那个sky dive一出来，第一时间我就用上了。然后它其实是一个超级快的帮助你去操作mac电脑的一个产品。我觉得它不应该叫做模型，它应该是一个一个产品，就是一个super fast.</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它应该就算是一个agent.</p>
+<p class="transcript-line"><span class="time"><strong>[00:03:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对它算一个agent。但是在这个agent干一件事情干得特别厉害，就是能够根据你的语音的指令非常快的去操作你的电脑。这个也是我觉得大家第一时间用上以后，就会有一种这种演出法所谓的这种感觉。我觉得他对我来说改变了整个使用电脑的方式。对我可以说一下，我一开始拿到这个sky dive了以后，我就让他像我们现在这么对话。然后说打开浏览器，打开youtube然后搜索一个什么关键字什么的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，然后他就全都自己操作了，你不需要键盘了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不需要键盘，而且中间这个过程是不会有卡顿的。让我感觉最深的就是有时候我自己说错了，我想想发现不太对我可能是要要另外一个事儿，但是他在这边已经。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>把他做完了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对，所以我觉得让我非常震惊。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我看了一个数据，他现在其实用的是中档的模型，是GPT6.1 terror。但是它的响应时间跟旧版之前我们说OpenAI它也可以用computer use，它现在是快了17到26倍。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得这很正常。因为你想有没有发现这个模型它不太会说话。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>自己会干，它有多快？你能举一个例子吗？就比如说你壬完成一件工作要多久，然后你的这个快在模型上要多久。</p>
+<p class="transcript-line"><span class="time"><strong>[00:04:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就像刚才说的，帮我打开浏览器，打开到视频网站，然后帮我搜索一个关键字，点开第一集，然后挂上英文字幕。当我在说完这句话的时候，这个已经完全完成了。你就看到一边说他就一边在干活，所以他基本上能做到，反正肯定比人快。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，也就是说我们不需要键盘跟鼠标了，未来我们跟电脑的交互方式会发生变化。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是的，你看现在我第二个应用场景就是它出来了以后，我经常在网上会看书或看论文什么的，以前可能还需要拿鼠标拖动，或者说就一页一页这样用鼠标去点，或者说有些地方想做个笔记什么的，要划线什么。现在我就在我的电脑桌前面放了一张床，然后我就躺着，然后这个屏幕在那看着我说帮我往下滚一点。对，中间这一段你帮我高亮，然后记到我的笔记里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他怎么知道中间这一段是哪一段？</p>
+<p class="transcript-line"><span class="time"><strong>[00:05:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我会跟他说第一段、第二段、第三段，这样他能够理解你的自然语言。所以我觉得这一点还挺棒的。而且因为它的交互特别快，所以哪怕他弄错了，我说别弄错了，就是应该是你的下一段，它其实还是会保持一个连贯的一个思维。甚至比如说有时候我用它来看漫画，有一些漫画它可能没有中文翻译，有些时候我还是需要喜欢看到有一些中文的注释或者翻译什么的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它是英文漫画，日文英文英英文英文。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:19]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后我就躺在旁边，我就说我在看到这一页，你把那个对应的中文的翻译放在这个原文旁边，基本上能跟上你的看书的速度。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是他马上就把英文都翻译成中文了，然后它会覆盖掉之前的那个字迹的那个地方，还是就自然。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你可以让它覆盖，我就让它放在旁边一点，就是两边英文。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>跟中文都保留了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:06:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，因为它其实是个产品，所以它不只是说computer use或者说操作电脑。它其实也可以在把你整个桌面和整个屏幕当成一个画板。所以它并不是对话式的输出，而是想象有一个人拿着你的桌面当一个画板，这个是他的一个交互。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那是不是说以后我自己去看这个英文网站的时候，当我不想看英文的时候，我只要用上这个skydive，它可以实时同步的把它翻译成中文，而且以一种排版好看的方式。对，完全可以。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，这就很像在旁边打草稿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他是不是甚至都可以把这些文章它可以输出成音频给我听吗？还是它的输出是固定的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你可以让他把当前他看到的这一篇英文文章把它拿出来，放到比如说ChatGPT里边，然后翻译，然后念出来。它自己本身它没有办法像直接说话。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不不能说说。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实这跟他的我感觉跟它的原理有关，他可以写字儿，给他背上写字儿。对，这跟它的实现有关。我觉得好好。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那亨瑞你是怎么用的？你对他的感受是什么？我们先总体来一个总体的感受。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>也是震惊看坐。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>和震惊看做加一对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:07:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但我觉得欧派能做到这个事情我是不震惊的。因为它的computer use能力，其实从准确率维度上来说，和它的前一代是大概是同一个水平。但它就是变得非常的快。比如刚才说我们快了17倍对吧？但是模型变得更快这个事情在现在weaker form的RSI已经实现的情况下，我觉得不是那么的让我震惊。我觉得让我比较震惊的实际上是实际的使用体验还是非常的丝滑，这是第一个点。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:15]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后第二个点的话，我觉得就是他在可能给机器人的这些同胞们带来的一个震撼可能是更大的。就是它发布以后很快就有一个好像touter intelligence一个公司，它就是用它来控制一个双臂的机器人，然后大概1秒5个frame，然后就能够操控这个双臂机器人去完成一些任务。所以我觉得这个可能是对我来说和对机器人同胞来说，应该可能是个比较大的打击。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你有用过skydive吗？你会用它会用于哪些场景？</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:41]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>其实我觉得真正说productivity生产力的话，如果我全力在电脑上坐着干活，他肯定还是不如我有生产力的。我觉得它更适合。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>一些。</p>
+<p class="transcript-line"><span class="time"><strong>[00:08:52]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>专业软件，包括躺着办公，比如我是用它打牌，是就是我是线上打打poker，然后这样的话他可以一边帮我就是我可以躺在那儿，然后他帮我去下注，然后还能给我分析这个概率是什么样的，然后这个玩家什么这个风格，对吧？我感觉线上扑克可能已经被skydive这种东西杀死了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是是是，他是线上来钱的那种还是怎么样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是纯娱乐纯纯记分牌，纯记分牌是不不赌不没有没有赌博的OK。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后这种纯记分牌你觉得在skydive的帮助下，它会帮你策略上有很大的提升，还是说它只是一个交互方式更加方便？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得实时的测试类似于翻译，它带智能的，所以它可以其实帮我分析现在的牌局的策略应该是什么样的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那下次我下国际象棋的时候，他是不是可以也帮我出出招？</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>完全可以。我见到很多朋友现在在用skydive来，比如说玩游戏，打文明技术战略什么这些游戏都可以玩。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>刚刚其实我们提到了，skydive的一个核心特征是快，它是如何做到快的？大家对这个有分析吗？东旭其实你是自己复制了一个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:09:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个是我正在复制，但是我对它的实现原理有一点点猜想。首先我觉得它肯定不会是一个特别大的模型。因为如果你是一个比如说这种超大规模的这种巨大的旗舰模型，它不可能这么快。这个物理原理我觉得就是这样。而且我是觉得在这个computers的模型，它跟语言模型可能有点不一样。就是它的输出端就是decoder这一端，它其实不需要按照自然语言来输出。比如说鼠标点击移动，然后拖拽这些东西。其实比起一个文字的输出或者说语言的一个输出来说，它可能更像一个非常灵活的分类器。</p>
+<p class="transcript-line"><span class="time"><strong>[00:10:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我不知道大家有没有回忆起，大概前两个月，特别火的那个决策模jeff这种模型。它之所以能做到这么快，就是用了类似的技巧。它不会说话，他只会回答yes or no和概率。今天在computer use这个场景里边，我怀疑sky大夫也用了类似的手段。他可能是有一个特调的决策模型，专门用来做鼠标键盘操作，这是一部分。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>第二部分它肯定不是一个模型搞定的，他肯定有一个类似大小脑配合的这么一个架构。所以有时候你会看到你让他点鼠标或者说理解屏幕，这完成的非常快。但是你要让他去做一些翻译，或者说让他去做一些排序分析，什么时候他其实还会告诉你我在working，他其实在那时候会去把这个任务交给一个大的模型去做思考，再回来的时候再去触发那个小的模型，行，就做具体的鼠标或者移动。所以我觉得在今天其实这种旗舰的模型里边，我觉得有一个趋势，就是你可能完成这些日常的工作不需要这么大的模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:11:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我举个例子，像muse是吧？其实muse背后mul sark并不是一个太大模型。包括千问，你看现在千问4 35B的参数，这样一个能跑在自己家用的显卡上mac上的一个模型，几百token每秒的吞吐，基本上已经能干非常多。日常的这些总结邮件、翻译什么，包括编程都能干。我觉得今天是说你不一定要这么大的模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先它保证了一个基本的吞吐的速度。第二，当你的输出，就像刚才我说的那个decoder，又是一个不用语言的输出，那你的速度还能再进一步提升。参考jeff，我觉得这里面有还有一个创新。</p>
+<p class="transcript-line"><span class="time"><strong>[00:12:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>可能大家注意的比较少的是它的推理的框架。我觉得过去OpenAI或者ChatGPT的推理，我觉得当年这个OpenAI出来的时候，他把tax complete选那个API定成请求跟回复这种模式其实是一个非常对话式的模式。但今天skydive我觉得开启了一个新的推理的赛道，叫全双工流式的推理。我觉得这是更自然的，它不是对话式的，它不是我给你发一个，你给我返回一个。但是过去业界你想包括今年很火的agent，还是以这种对话式的方式为产品形态。我觉得核心就是因为底层的语言模型对外暴露的API是这种对话式的。但我觉得未来随着这个skydive的越来越普及，外边也有越来越多公司会跟进。在推理层面，这种新的这种流式推理，这种全双工的多模态的输入，我觉得会变成一个创新。我觉得这是一个可能技术上有意思的东西。</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，所以我总结一下，一个是他有一个类似于jeff的决策模型，然后同时他用了一个中等大小的模型，它不是一个最先进的模型。然后它还有全双工流式推理的这个部分。你自己在复制这个sky dive的过程中，你复制到哪一步了？你觉得这个中间技术门槛最高的是哪一步？</p>
+<p class="transcript-line"><span class="time"><strong>[00:13:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得技术门槛目前最高的是那个推理引擎内部部分。因为你相当于你自己要去再做一个新的推理引擎，而且这个过程中你可能还要去改变你的那个模型的架构，不然的话你可能你就不能支持这种。所以我现在的做法就是我先拿一个开源的一个基础的模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>用的谁家。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:07]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>的千分，然后把它decode给换掉，先把这个输出给做上去，就相当于让他第一给他去做那个图片，视频，流失的这种截图和桌面的输入。第二，你把底层的输出，把它的那个文本全都去掉，然后变成一个鼠标的移动轨迹和action的一个输出。先把整体的吞吐给做上去之后，再去看看需不需要再把前端的这个输入和这个网络架构跟新的推理引擎拼在一起。但这种纯个人兴趣爱好的这个OK，我觉得可能也不一定真正能做得出来。但是这是一个挺不错的练手的机会。</p>
+<p class="transcript-line"><span class="time"><strong>[00:14:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>现在因为skydive才发布没多久，不到一周。我们今天的录音时间是12月17日星期四的晚上，应该你尝试这件事情也没多久。现在他的速度跟比如说skd f比，你自己复刻。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>的这个怎样跑通的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还没有跑通。好的，加油。对，期待你的新消息。Henry我们聊一聊你觉得在快方面，就是他为什么快？然后从你的角度，你觉得还有哪些方面的原因？</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得open其实历史上是非常擅长做这件事情的，不是第一次了。能给大家一个这种实时的体验。之前的话GPT live其实就做这么一件事儿，对吧？它其实就是一个大模型和一个小模型。它有一个前端，他也是全双工，他有一个前端一个小模型和你说话。如果小模型能够把你的问题回答了，那就不需要去麻烦后面的大模型了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>如果小模型不行的话，他可以向大模型发送请求去求助。他在求助的过程中等大模型去推理的时候，他自己可能会还跟你聊聊天儿，然后给你有点反馈，然后让你觉得这个不是在空等，对吧？然后大模型可以再把它的结果插到小模型的这个上下文里面去，然后给你一个比较好的体验。</p>
+<p class="transcript-line"><span class="time"><strong>[00:15:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>它这个架构其实非常聪明，一方面是它可以实时的能够支持这种比较好的用户体验。另外一方面它后面的大模型可以随时换。所以当他们去做企业部署的时候，他们其实可以后面把这个大模型或者agent的换成企业他自己已经用的agent。所以他在GPT live做过一次这个事儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:09]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>同时我不知道大家有没有用过他们现在的这个个人助理叫做dots。我对对我其实一开始我是一个meta muse的用户，这是我的个人助理的第一站。后面的话我用过instinct的cloud duet，最终是落在了dots上面。因为它的这个实时的体验非常好，它反馈速度极快，它这个小模型和大模型双层的架构。这样让我感觉就是刚才东西说的，低延迟本身是个杀手级的一个功能或者说产品。这个东西给我的体验是非常好的，就是我去开始使用dos这个心理上的负担极低，俘获了我的这个点。所以我觉得就open已经干过，相当于是第三次像我们deliver一个非常好的一个实时体验。就之前是g life后面是dots，然后现在是sky dive。</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>一句话解释一下全双工是什么意思？</p>
+<p class="transcript-line"><span class="time"><strong>[00:16:59]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是它同时听和说，而不是说我只能听，然后说听说。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后你刚刚提到了OpenAI，它自己也有das这样的云端助理。它的这个dos跟meta muse它的核心区别是什么呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>其实我一开始是觉得这些大家是没有什么太大的用户的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没什么差距。对，所以就是meta muse instinct还有OpenAI的dots，他们都算是这种云端的助理。就是我理解用户是在本地去输入，但是比如说他模型的推理跟他云端每个人是有一个自己的内存。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>内存条我们稍微解释一下，就是模型本身都是模型，对吧？你用ChatGPT也好，用rock也好，其实都是模型肯定是跑在人家家里的。因为我们今天讨论刚才那几个产品，其实都并不是一个本地模型。他我觉得特点就是过去我们谈agent的时候，你需要给agent的一个工作环境。就像用过小龙虾的可能配过小龙虾是吧？买。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:17:59]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后用过muse的也是。你在本地得给他一台计算机。那好，云端的这些personation他就发现对于普通用户来说，你给他配这些浏览器，配这些工具，其实是普通人是不知道怎么配的那一定得是在云端。如果给一个agent在云端提供一台电脑或者一个房间，他来根据你的这个需求和对话和记忆完全记下来存在他的这个小房间里。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就不用存在我的mac mini上了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>大家就不用对自己。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:30]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>配一个硬件了也不用存在我电脑上。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是的，同时像一些用户体验的卡点，比如说去连接你的邮箱，连接你的这些社交网络，这些东西它相当于它帮你管理好，所以就相当于变成了一个非常好的一个产品形态，而不是说一个纯聊天助手。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:18:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那skydive他是跑在本地的，他是跑在自己的个人电脑上的，他并不是跑在云端的，就是他一定需要一个自己的电脑。是的，你再把电脑的权限交给一个agent的时候，我理解大家电脑上可能都存有很多的文件。是的，agent会扫描你们没有经过你们允许让他去的这些文件吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:12]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好好问题。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:14]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>还有你你先说好像之前国内这个质谱好像是不是出过事儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>出过事儿，它是没经过用户同意的情况下，把code base整个上传上去了。但我觉得你没办法，今天你既然在你的本地运行了一个ChatGPT的客户端，拥有着整个你电脑的最高权限，其实你事实上你早就给他了。就简单来说，如果你的open a想看你的东西，他早就看完了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:19:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>他除了你的本地的文件，他会看你的邮件系统。因为严格上来说，比如说大家的电脑这个邮箱，它都是一直长期保持着登录状态中的。甚至大家的微信可能有时候挂在电脑上，它也是在登录状态中的。那也就是说一个人所有的隐私，包括邮箱，包括微信，全部交给sky dive了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>交给skydive，全部交给没问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但我觉得现在的现状就是你要想AI用的爽，对你就要放弃你的隐私。是的，现在是只能选一个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:20:18]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这么说我就反过来说，今天如果你用mac上的微信客户端打开，如果你用skate微信就马上会自爆。你知道自爆是什么？就是自动退出登录。因为微信确实是真的是把用户的人来操作，或者隐私真的放在很高的位置上。它它禁止任何这种自动化和agent的操作。有一个挺有意思的梗，就是说你在现在如果是用一个截图，在微信里面截图，我说的是在mac端或者windows端这个截图里面包括微信自己的话，微信的风控就会触发说你不能截图，因为他害怕你是把这个截图发给AI，然后AI来去模拟鼠标键盘的操作。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>了解。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是这个用户体验的很不好。我就会觉得，虽然微信非常隐私，非常重要，对任何中国人来说，但是真的在绝对的用户体验面前，有时候就像刚才Henry说的，你想用的爽，那你就没办法了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我想问两位，你们都是愿意让渡隐私来换取方便的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个是这样的，我自己的实践是说我有一些最不能让夺的东西，我会在一个完全独立的环境上。那个环境可能甚至都不会跑什么windows .</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>mac可能我们需要一台新电脑干净。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>的那是的那是的，我会有一台linux然后还有一些完全没有任何云端AI的介入的一台东西，上面跑我一些我觉得特别重要的东西，但其他关于生活相关的总结邮件，看看日历，这个没办法。对，写写文章什么的这些对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:21:59]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>Henry我觉得我的为了便利已经放弃了我所有的隐私。我觉得微信其实是我试的第一个应用场景。因为我所有的这些，比如说我的短信，然后whats up这些东西，之前都有官方的自动化的渠道，可以把这些加入我的模型上下文只有微信之前不行。所以这次sky dup出来以后，我就心想这次是不是行了呢？然后没想到这个鹅厂的这个防自动化做的遥遥领先，立马自爆了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那为什么skydive跟OpenAI的docks没有整合呢？你们觉得他有必要整合吗？还是他就是两个产品，它两个产品的定位不一样？</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你知道这个问题我还真问过。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>OpenAI的人。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>怎么说？我自己的理解是他们自己也很confuse，就是我觉得这是有有无数的历史原因。因为OpenAI你别看它挺大，但它也是个创业公司，他做的这个产品也不完美，我能吐槽的点非常多。</p>
+<p class="transcript-line"><span class="time"><strong>[00:22:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你想ChatGPT我们都说在电脑的客户端里面，为什么你ChatGPT跟code dex要在同一个客户端里面分成两个不同的模块呢？反正你既然都已经在本地了，对吧？好，那你又引入了一个dots，这个dots到底是放在ChatGPT里面，还是放在code dex里面呢？你不知道了。今天如果你又引入了一个sky I dive，你会发现skydive这个产品的层级是平行于这两个东西之外的一个东西。他自己本身是非常乱的。然后我觉得最后肯定他会统一这个产品设计。我觉得今天他之所以分开，不是因为有什么深思熟虑，就是因为这个组织进化的太快，不同的人做快速要上线，先浪去了再说。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我觉得之后会merge的。因为这个我们已经看过很多次了。比如说你看之前cloud design merge了进cloud，对cloud cover merge了进cloud。然后之前chat VT里面还有这个child experience和work experience，后来就是一样merge。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>现现在还没味儿。</p>
+<p class="transcript-line"><span class="time"><strong>[00:23:56]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>现在还没味儿味儿。对，所以就是我觉得会闷儿的对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我也觉得刚刚大家。</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>讲到这个sky dive的场景，还都是基础的一个用户用电脑的场景。比如说一个工作的场景，就拿我的工作举一个例子，就比如说今天我们录制的这期音频节目，然后如果我们要剪一个音频，如果我们把这个音频交给agent的话，它有两种方式。一种是我们把它给sky dive，然后你让他按照一个传统的方式去剪。比如说你把音频导入到这个audition的软件里面，然后你再根据不同的音轨一刀一刀的去剪，这个是一种方式。那还有一种方式就是说我在后台直接把这两个音频甩给我的AI agent。然后我让他直接在后台用他自己coding的方式？写个代码解决掉。我不知道大家有没有用AI去做过类似于这些创意性的事情。如果这两条路径去剪一个音频的话，你们会选skydive还是用模型直接用coding的方式去剪辑。为什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:24:55]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得可能有一个标准是这个任务是不是能很好的描述到你最终想要的那个状态。如果是一个你能够描述到你最终想要的状态，我可能倾向于我去描述一个我到底想要什么东西，把它描述的很好，然后交给A去做。如果说这个最终的状态不是那么好描述，需要我和AI合作在中间去一边做一边看我可能会更倾向于和这种交互式实时的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>AI去合作。所以你哪些场景我说的是工作跟复杂任务，你会交给sky def，哪些会直接交给coding。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>比如说这种验证的成本非常低的任务，比如说像那种什么数学难题，对吧？他跑一下令你就能检测出你做没做对的这有可能更倾向于交给这种的去跑这个persistent mall去做对吧？像那种比如说更富有创意性的，可能我会和AI去做，看这个是不是符合我想要的效果。</p>
+<p class="transcript-line"><span class="time"><strong>[00:25:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我的标准是这个任务它是不是需要用到在这个行业里边，长久以来的最佳实践要用的软件。比如说你P图，你用photoshop就能P得很好，这个是一个标准的最佳实践。你做三弟建模，3d max这个软件就在这儿。我自己有个理论，就是AI其实脑子里对完成一件任务，他是脑子里是有个心智模型的。这个只是在大量的训练数据里，比如说剪音频就应该用，我不知道你们专业剪音频。</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>用什么软件，我们就用adobe .</p>
+<p class="transcript-line"><span class="time"><strong>[00:26:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>audition OK。我可能有时候，比如说我剪音乐用logic pro在音乐制作这个领域里边，这个就是最标准的工具。以前是因为模型的computers能力不太行，你没办法，你只能说我写个程序去干这个事儿。但是如果他有一个非常高效的操作软件的这个能力的时候，或者说能够理解这个界面，理解这个软件使用。我是倾向于在这种类型的任务里边，你就不要重新发明轮子了，你就用鼠标就好了。除此之外它全是编程任务。因为我本身是程序员，所以我自己的工作大量的都是编程。所以正好就到coding a gentle。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:01]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这里面可能有两层，东旭说的是说我们是用coding还是computer use，这是一层。然后在computer use下面又有你需要实时和非实时，比如说你有一些computer use任务，你交给muse去做，它实际上是一个异步的对吧？它在你那上面点点点skydive的话，我觉得是它两层是相当于第一层你要选computer use，然后第二层你还有实时。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就比较适合操作。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>是的，所以你有用这个sky deb帮你做过音乐吗？你觉得效果怎么样？目前还没有为什么还不用。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我可能很快会用，因为这两天正经瘫坐还没来得及。但是GP6出来了以后，astra的时候我就尝试在用它了。因为你知道那些专业软件，真的那个UI学起来就非常复杂。我不是说不会用或者不想学，而是真的你要学习这些软件本身，你明确知道你想干嘛，但是你又不知道这个按钮可能藏在什么位置。</p>
+<p class="transcript-line"><span class="time"><strong>[00:27:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>可以A真他自己去学跟研究，对，研究的比我们快。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，这就好。但是你想过去，如果他没有computer use的话，我告诉你，你点这个菜单，下面的这个菜单，再加上那个菜单，我就好烦。既然你都知道怎么点了，那你自己去点不就完了吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我注意到刚刚Henry你其实还提到了一个很值得关注的点。就是有公司demo他用skydive去操作机器人。然后我看业界还有一种讨论，就是说他会对机器人的影响很大。你现在看到的是怎么样的？因为我记得之前就是在astra 6刚刚出来的时候，也是对机器人的冲击会比较大。但是当时核心的问题还是他的操作太慢了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后skydive他现在对机器人的影响表现在哪些方面？因为我们看到他computer use的能力，就是它的速度在提升。但是它操作机器人上它速度提升了，就是它这个中间它的关联性是怎么样的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:28:54]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得可以先给大家讲一个故事，就是最近这个机器人学界有一个比较著名的会议，叫做coral CORLO en I。本来在coral是有一个boost的来展出他们的或者帮他们招人。但这个boost的人是空的，原因是啥呢？是因为open a他之前有一个专门train机器人模型的一个团队。但因为他们发布了astra以后，他们发现不需要了，我们好像不需要专门出一个机器人的模型。我们只需要把我们的主流模型想办法让他稍微改一改，然后就能解决机器人这个问题。所以相当于把这个团队给解散了，所以这个团队没有了，所以他们当时这个boost是空的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:29:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当时就是有传言说OpenAI可能12月份会发一个对于机器人特别的一个模型。当然我们现在可能还没有等到，但是我觉得就是skype dive已经给我们展示了。之前很多人认为astra永远不可能会取代机器人模型的一个重要原因，是因为aster永远不会那么快。对，但我们看到现在已经完全可以做得很快了。并且我觉得机器人和计算机这两个事情的边界是非常模糊的。就有的时候可能你会认为就是robot is just another puter，你如果能做computer use，你也可以做robot use。其实可能没有差那么远。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我就说一下原理超简单。比如说你面前是个GAB，你啥模型都没有。但是你把这个GAB的所有的自由度变成API，然后就放在那儿，然后封装成MCP，然后让sky大夫去调，同时要给他接视觉。你这样视觉了以后，你就会发现他自己先会去做一些标定，就感觉适应一下这个手对之后，他就可以干活了。对，这真的是跟这个小孩在学东西其实很像。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以你们觉得他对机器人的影响大吗？是skydive的影响更大，还是astra 6.3的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:30:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>影响更大我觉得太短视了。就是当时GPT6刚发出来的时候，我就发了一条朋友圈。我当时说，首先第一我们不需要世界模型，我们也不需要机器人的模型，我们甚至不需要机器人的大脑。我们只需要一个足够快的transformer，需要一个足够快的一个比如GPT6。现在我觉得我们不应该看这么一两个模型，而是说至少这两个模型和产品证明了这条路是work的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>然后你要说今天真的有人直接拿一个skydive接到机器人上能做点demo，但是离落地我觉得还很远。所以它可能这个市场既不是6.3也不是skydive的。但是我觉得明年一定会有一些在physical领域里面震惊瘫坐的的新发布出现了。对嗯所以physical .</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>intelligence它的价值是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Physical intelligence它不就是intelligence吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:40]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是你说的是那家公司派。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，因为他们其实是做模型的大脑的，看起来现在OpenAI它正在取代垂直领域的机器人的大脑的模型层。</p>
+<p class="transcript-line"><span class="time"><strong>[00:31:52]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>你们认同这个判断吗？我觉得大方向应该是看起来是一条正路，现在还有很多问题没有解决。比如说在robot在上面对吧？它有72个需要做接触的实验，现在的正确率是0%。对，但是我觉得这个大方向，我觉得应该是很多人，包括很多之前做robot learning的人都会认为可能这个才是未来的方向。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对你就不评价具体公司，但我说一下我对这整个大的AI的一个看法。我觉得今天我们看到所有的AI的进步，它本质上最后其实都是这个transformer神经网络模型相关的对吧？你把上面所有的这些机器人也好，agent也好，东西全扒掉，你就要回归为本质。</p>
+<p class="transcript-line"><span class="time"><strong>[00:32:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，那模型本身的这个关键要素是什么呢？我觉得这三样算力，算法和数据，谁拥有最大的算力？就是那几家算法我觉得已经过去好像这一年也没有什么大突破，就recipe很明确了？还是大的transformers加上这个后训练强化学习，唯一的变数是数据。其他很多我觉得physical AI的公司当年的这个猜想就是说好，我可能不需要一个这么大的数据量，也不需要这么大的算力。我靠视频或者说一些物理世界的数据，我可能能走一个不一样的训练的方向。但是今天又一次证明了大力才是出奇迹。因为你像现在旗舰模型基本都是多模态训练的对，就是当你的多模态的数据足够多的情况下，在语言的这个空间里面，它自然就会诞生对物理世界的感知。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你根本不需要去说我，当然这可能我并不是解法的这个粉丝。对，但是我是更相信scaling law的。如果说我看好谁，那我肯定看好谁拥有最大算力，最多数据的公司了。对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为两位也都是投资人，你们现在还投机器人相关的公司吗？如果投，你们投哪一类呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:33:59]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们还是继续在看机器人这边的，就是觉得首先我们可以看一下open anda虽然他们的这个word action model team解散了，对吧？但他们的硬件team没动，所以我觉得hardware is always hard，这个还是有很多可以做的。然后包括最近即使比如说system 2或者说even system one可能被这个extra攻破了，那可能更下面还是需要一些专有的模型。比如说最近12怕他们不是也发了一个碳和skydive，用skydive来操作他们的system 0的模型。所以还是有一些离硬件比较近的东西需要来做。然后未来的话模型问题解决了以后，除了硬件的话，还有实际上去deploy对吧？还是有很多事情可以做的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:34:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后包括还有前面的数据了。刚才因为东旭提到数据，就是我觉得诺贝尔奖得主，之前做offer four的john jumper，其实讨论过bitter lesson是否何时成立的一个问题。就是说当这个数据比较scarce，就数据比较少的领域里面，你可能就是没有办法通过bitter lesson去skill你这个数据。你可能就需要更多的去利用这个领域里面的结构，或者说一些先验来train你这个模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>他可能认为alpha d之前就是这种情况。因为像这个蛋白质这个数据库我们攒了几十年，可能一共就那么几十万个对吧？之前可能我们认为机器人也属于这种的，就因为我们没有那么多互联网级别的数据来串联机器人。那现在看来的话，可能这个判断是错误的。就是说我们现在已经有的这些multi model这些数据，然后可能再加上少量的一些现实世界素材集成数据，可能就能够有比较好的效果。所以我觉得这个可能是我一个主要一个takeaway。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你觉得机器人需要怎样的数据呢？现在我看现在比较主流的是大家都在收集这个egocentric的数据。就是很多人带着一个头显的这个设备，然后去拍他自己。比如说每天在穿针引线，或者在工厂上做这样的事情，这是机器人现在就模型派收的一类的主流数据。</p>
+<p class="transcript-line"><span class="time"><strong>[00:35:58]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>首先就是astra它发布的时候open a那个时候他已经购买了大量的机器人的数据。不光是eco 3TIC还是说这个的ops但是我听到的消息是它的astra的pretrail里面是没有用到他的机器人单独购买的数据的。所以这也是为什么大家如此震惊于astra在没有使用它购买这些机器人的数据情况下，能有这样的效果。但是可以想象的是，他买了一些数据不会放那不用对吧？所以后面的话如果再加入这些专门为机器人这些任务收集的数据，我相信他能力还会更上一个台阶。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你刚刚提到了，比如说在机器人领域里面，硬件很重要，然后就是最后跟这个模型的结合的一些地方很重要。第二个部分我有点没有听懂，就是硬软件结和的那一部分，它是哪一块儿，就是你觉得还有机会。</p>
+<p class="transcript-line"><span class="time"><strong>[00:36:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>比如说拿sharp a那个模型举例，它叫craft net，然后它有system 0，system 1到system二三个level。System 0就是每秒100赫兹，可能输入是这个中音的angle，然后最后把它变成脑小脑。对这个层它当它的这个demo是结合了skydive，然后不用他自己的system one和two，但是用他自己的system 0做出来的一个demo。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为你有的时候，比如说像机器人，你有很多的动作，你是要实时决策的。你不能说我在远程连到一个云端的推理半天，然后再给你一个结果。比如说你要接一个什么东西。我觉得那个是system 0跟system 1要做的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>解释一下system 0跟system 124乘0就是刚才说的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:29]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我觉得就是快快，但是它不做推理，就有点像一个球丢在你面前，你会这个手就接住就行了，对吧？就像skydive一样，它输出的可能并不是语言和什么计划，它只是一个action。所以其实我刚才想补充一下，刚才你提到那个问题，就是这种legal sanctions c的这个数据到底，我可能说的比较极端，我觉得这条路可能是走错了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:37:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就是我觉得数其实这样的，你可能100万个小时叠衣服，对吧？我觉得第一，哪个人是通过看100万个小时叠衣服，学会叠衣服的对吧？我觉得这是第一个点。第二个点就是当你学会了叠衣服这个概念的时候，你其实你不需要去看叠衣服，你其实应该就会叠衣服。这是为什么？我坚定的相信就是语言模型这边，他一定会打通对物理世界的认识和他先要对这个世界有理解，然后再加上一点点这个视频的辅助或者说学习，然后你自然这些东西就会了。所以第一我就觉得之前的那些路线可能都还走错了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:38:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>而且数据这个行业，我觉得它会变得越来越难做，为什么呢？普通的数据其实在语言模型这一层已经发生过一次了。比如编程这件事情。一开始大家可能手上拿着一个github里边的这些开源软件的这些代码数据到处卖？标注什么的。但你后来发现低质量的数据或者说大家都有的数据，你不能一个数据卖十个模型，对吧？因为一旦这个数据被模型消化了以后，它之后要再提升，你用原来符合这个分布的数据就不会再有太多的提升效果了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以还是要高质量的数据。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得是要偏离分布的数据。Corner case对corner case越多的corner case。如果我们现在是基于这种强化学习和这种后训练为主。</p>
+<p class="transcript-line"><span class="time"><strong>[00:39:26]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我觉得今天的模型后训练对模型本身的提升的幅度是比喻训练要大的。但你想后训练的时候，它不需要这么大量的数据。它其实需要的是刚才我说的这种long horizon复杂的corner case。可能一条数据对这个模型的在一类任务上的能力就提升非常大。所以这就是意味着如果我们哪一天，比如说physical，可能没有physical AI这个说法了。就是OpenAI在机身领域突破了以后，你要想持续进步，那确实需要一些更复杂，更在真实世界里边的这种反馈。所以反正至少对我来说，这回来肯定是要投的，未来几年肯定是一个最重要的赛道。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>什么样的公司是你现在觉得还可以投的？</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>首先我知道我什么不投，我可能不会再打扰这个仅个人意见了，我可能不会今天再去投一个new lab，在physical的new lab我可能会更看重deployment。就是你是不是能够签到合同，是不是能够有运营能力，然后产生一些实际的价值。因为我觉得你只有产生价值了以后，你才有现实世界的反馈闭环。因为未来如果今天都不是终局的话，那唯一的变量就是谁能拥有持续的高质量的数据。</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Henry，你认同刚刚东旭说的后训练对机器人的提升可能会更大吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:40:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我没理解错吧？是这样的，不是机器人，我觉得没有机器人这个东西。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>没有机器人对它可能是一个世界模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:03]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>它是一个模型。模型本身我是觉得至少从最近这半年，你想头部模型的发布速度越来越快。对他能做的事情就是逻辑上推理来说，一定是后训练占比会更高。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得我再补充几个点。一个的话是我们可以看到，现在网上有一些sky fail的失败的例子。比如说一个skydive去拿这个芬达，然后嘣儿夹爪一夹，把那芬达给夹爆了，对吧？就是你这个没有这种反力反馈。对，所以就是说我觉得现在的模型可能还缺一些模态，可能是需要我们加入的。相应的模态也需要相应的传感器，所以不管从硬件到模型都有一些需要解决的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[00:41:43]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>其次的话，刚才我觉得就是咱们提到system 012。对我觉得可以拿最近派发布的派一他们做饭那个例子，可能给大家举个例子，就是比如说我要做一道菜，那我可能要切、洗、做烹饪。可能整个system 2就是agent这个级别，它可能是以分钟级的做规划和failure recovery。然后system 1的话可能就是说我具体比如说切，那我需要把这个手动到什么位置。System 0的话就是说我要守这个位置的话，我具体怎么去转我这个关节。所以就这样的话就大概是012。现在的话看来就是说一和二的话就是说盖的，或者说这些open I的模型可能能做的。现在system 0的话可能还是特有的一些模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:42:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好，我们刚刚聊了skydive，我们接下来来聊一下astra 6.3的发布。然后我看astra 6.3它新增的是原生的看和听，然后生成册，它还是只能输出文本和代码。我们刚刚聊的是震惊瘫坐的skydive，然后为什么这个extra 6.3惨绝人寰？我自己在网上也看了一些demo跟例子，我觉得这些例子确实挺震惊的。我看网上有一个例子，就是大家发的这个微信，把这个微信的马赛克全部打上，然后让这个模型猜打上的这个马赛克是什么字，有几个屏幕，它是根据你打的这个色块的深浅来推测出你打的字是什么。甚至比如说他不小心在一句话里面打错了一个错别字，错别字都能够还原。这个是让我很震惊的一个例子。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得那是不是没有隐私了？就像刚刚比如说我们在录播课，然后你们在来之前我就刚好拍了一张这个会议室的照片。我突然想到这个照片一发出去了，大概我这个桌子上很远的还是虚的一个采访提纲，可能就会被26.3给猜到了。这个是有可能的对吧？就是以后这种场景是有可能的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:43:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后还有一个例子就是有人他把4份用碎纸机切碎的文件拍成了一张俯视的照片。那astra他大概是用了20分钟把它拼回了原样。它其中是有发票，有税表，还有一张美国的社保卡。那作为对比，其实2011年美国的dpa它是举办过一个碎纸复原的。这个挑战赛的参赛团队，他大概是用了600个小时才复原。然后我们对比今天的astra，它是20分钟。</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>还有一个就是大家可能在网上也是一些疯狂传播的视频。就是我用这个笔跟纸去写字，但是他只能看到我的笔的上半部分，然后他就可以猜出A写的字是hello world，这是我看到的一些非常让我震惊的视频。然后大家在不管是你们看到的demo或者是你们使用中的demo中，你们自己对astra 6.3的感受是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[00:44:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得是很强，但我觉得这个也不是魔法。就比如说我们刚才看了几个例子，就是说看笔的尾部，然后看他写了什么。这个其实之前是有论文的，2024年的时候就有那个叫那个论文应该叫WHW。然后dash spy是完全就是这个任务。所以说你可以认为这些都任务它是有数据的。既然它是有数据的，就是有可能会进入open and training的这个流程的。包括另外一个拍的这个视频，去看手机的背面。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后你去去猜密码。对对对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以这个也是有数据的，所以说这些数据的话我觉得都有可能会进入open的training的pipeline。所以我觉得它肯定是模型现在的多模态的理解能力变强了，但我觉得它也没有达到魔法的程度。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它能不能复现是一个问题，对吧？它有可能是一个极端的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>正好正确了一些。比如说像刚才你说的微信的那个马赛克如果你真的拿一个黑块儿就盖上去，我相信他肯定也猜不出来。所以本身这件事情以前也是有解的，只是以前的人不会把自己的算力花在去就比如说你可能这个密码能破解，但是需要搬一座山过来才能破解。那以前像这个是完全不划算的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:45:45]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是今天AI编程能力已经巅峰，造极了已经比这个世界上最强的程序员都要强几个数量级的水平。以及他有无限的耐心，以及他有无限的据库。可以对人类来说，我肯定是不能看到某一个犄角旮旯里边有一个人分析说子的这个算法怎么回来。这可能需要一些研究员研究一辈子去干这个事情。但现在AI马上各种东西都是融会贯通的。所以我觉得这还是一个组合带来的这种震撼，而不是他今天其实还没有自己发现新的知识。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但他已经比人强了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>比人强的东西太多，对吧？你想在算盘的时代，你看到一个计算器，那太强了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我在想这是不是也是一个比较取巧的方式？因为我们说它如果要在科学推理上，它跟cloud它的favor系列去比的话，你去比很多文字跟科学问题的东西，他可能给人的感受没有那么直观。但是一个多模态的东西，他给人的感受就是非常的有冲击力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:46:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>确实我觉得其实我们可以把这个extra 6.3的能力可能稍微分解一下。它其实是几个能力组合在一起，最后那个效果他第一个的话就是他就给一张图，他看这张图的这个理解能力变强了，可能能够做一些更好的一些猜测。第二点的话其实是它的视频处理能力变强了。但它之前不是原生处理视频，它其实模型的API还是接收图片。但是它在处理视频的时候，它这次有两个改进。第一个是他会用一个新的去读取视频的工具。这个秃扣它可以说我要截哪秒到哪秒，每秒我去截几帧，包括我还不是整个视频，我还可以去截取这个画面中的一部分。这样的话它可以非常低成本的去处理视频，对吧？以前我给你一个任务是五块钱，我现在变成26美分了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对对对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:47:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>然后第二个的话就是视频下面我觉得还有一个小点，就是说他还会去压缩视频了。之前的话你可能是一个frame，然后几个frame，你可能是四个frame，就是token翻翻四倍对吧？他现在的话就是他把一个frame给你翻成很多小的square，然后你这个没有变的square就跟视频压缩的原理是一样的，它就不变了。这样的话它可以看很多frame，这样他能看出来这个动作是什么样子的，这个motion它就出来了。这样的话他也有助于他去猜这些手机这个人type密码到底是什么样的，包括这个笔尖儿，最后笔尖尾部动怎么动的都是这块是它的视频的能力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:48:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>最后的话是它增强了这些agents的能力和搜索的能力。这是他的我觉得可能三个部分，就是这个多么太理解视频，然后再加上它本身的这个agented和搜索的能力。然后每一个我们看到这些非常厉害的demo，它可能用的不一样。比如说我们看那个碎纸的，它没有视频，所以他完全没有用到视频那边的增强的能力。它主要用到的是第一个和第三个，就是说它这个多模态的理解能力和他去agency去长城去执行这个任务的能力。然后那些看笔写字，然后跟猜密码，可能就会用到头两个可能比较多。所以我觉得是一个组合，几个能力都提升了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:48:53]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们也可以把他这几块的能力拆分开，一个一个来讨论一下。我看了一下，我觉得他影响比较大的一个领域，一个是3D还有一个是我们刚刚讨论了很久的机器人，还有代码生成视频可能也是一块。另外就是我们可以看看他做科研的能力怎么样，这是我想到的几个大的领域。然后我们先来解读你说的这个生成视频的能力。就是我理解OpenAI它现在生成视频的方式，它应该是用coding去生成视频，对吧？然后还有一种生成视频的方式，比如说c dance，他们的技术路线是他这个应该怎么称呼？算是像素视频还是怎么样？Diffusion model. 对他这怎么精准的概括这两种方式呢？</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>视频生成模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>视频生成模型。那open I这个。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:42]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>叫啥OPI它还是语言模型。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它是用语言模型去生成视频。对，然后它语言模型里面用的是coding的能力。</p>
+<p class="transcript-line"><span class="time"><strong>[00:49:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>纯扣顶纯coding纯顶。就是将来说你想象一下一个视频它在一个画板上，这个画板动画对吧？你连续画N多真无非就是不同的像素点的一个移动的轨迹。就比如说这一帧到下一帧，每一个像素点我到下一帧应该怎么移动。一个最极端的情况，你可以针对每一个像素或者说每一个多边形，你去给它编程，去实现它的行动轨迹，那就是就事实上生成了一个动画。</p>
+<p class="transcript-line"><span class="time"><strong>[00:50:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我个人觉得，我是更看好前面这个代码生成这个路线的。当然这是在一个程序员的一种执念上。而且像今天的头部的模型，它的编程能力是非常好的，有点像你在这个方向已经积累了一座高山这么大的能力。你最后如果打通的话，你可以把这座高山能力都用在这个上面。而且我觉得在代码里边能表达的事情，它有个好处，就是每一步都是可以验证的，而且每一步都是可以微调的。所以今天你看c dance这样的模型，它可能参数量没有那么大。但是你就需要去抽卡，或者说前后一致性这种问题，你就得靠人或者说反复的去重试去解决。但是如果是一个代码生成的这种动画也好，或者说图片也好，那你这个微调的本身的可解释性或者说控制力其实是更好的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:51:18]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这两种如果要是做一个类比的话，其实有点像。如果大家学机器学习的话，就是老一辈的这个决策树和支持向量机的区别。决策树的话就是说你类似于写代码，你所有的东西你是可以有一个规则，你可以说得清楚的。你只要能说清楚，我就能写下来，最后就能变成代码，然后来执行。然后这个像支持向量机的话，其实是我是给你很多例子，我可能自己说不出这个规则是什么样的，但是我能通过给你展示很多例子，你能学出来这个规则是什么。我觉得这个就比较像是我们现在生成式模型，它其实是很从例子里面来，比如说我要捏一个人物对吧？我觉得可能还是说有一些例子，比如说我给像这个人一样，但是稍微那改吧改吧，这可能会更好一些。未来可能是一个结合，我觉得就是可能规则能说的清楚的，我们用coding来做。规则说不清楚，但是用例子说的比较清楚的，我们可能用生成式模型来做对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:52:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以我理解就是语言模型它来做视频，它的优点是它的一致性比较好，然后它是比较可控的。但是现阶段我们看到他的缺点是这个人物他的肢体动作还稍微僵硬一点。然后他的表情还有一些，比如说人物的眼神，他还有一些恐怖谷的效应。当然最开始diffusion model他也会有这些问题，就有可能这些问题在未来也都是会解决的。然后我们说基于这个diffusion model做那个视频生成模型的，可不可以理解成他的优点是因为他就是学这个生动的世界，他生成的东西它是更加的生动的。但是他的缺点就是他的一致性会比较差。大家在生成视频的时候就要抽卡，就这样总结是对的吗？</p>
+<p class="transcript-line"><span class="time"><strong>[00:52:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得很难把这两个东西平行的放在一起比较。我就举个例子，就是你现在玩游戏，比如玩什么黑神话、悟空，或者玩一些3A大作。你就会发现他有很多东西跟你在电影里面看到的已经很像了。但是它是用代码写的，它是个游戏。但另一方面就是比如你去电影院看一场真的电影，是真的人演的光影，然后摄像机把这个人捕捉下来。所以刚才你的问题有点像说到最后，我能不能通过像黑神话或者说这个游戏的开发，我们以后就不拍电影了，完全就是把每一个视频当做一个3A游戏大作再去生成。</p>
+<p class="transcript-line"><span class="time"><strong>[00:53:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这点说得好。接下来是我真正的问题了，就是我在想多模态的模型跟视频生成的模型是不是还是重要的一个足够强大的语言模型。刚刚我们提到了它有缺点，还有恐怖谷的效应，但是它只是开始一个足够强大的语言模型，他是不是已经可以覆盖掉多模态甚至多模态它是不重要的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:53:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得可能要把多模态理解和多模态生成放开，多模态理解是很重要。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:01]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>理解是重要的。多模态生成就是大家说到的diffusion model去做视频的模型，这个路径还重要吗？就是它还是一个应该坚持的路径吗？还是大家应该在语言模型上用语言模型去生成视频。甚至这个语言模型因为它已经可以操作机器人了，它就已经可以变成一个世界模型了。我在想是不是现在通用的这种语言模型，他开始在吃掉一切的垂直模型。比如说机器人模型，比如说视频模型，就是哪一条技术路径它是对的，或者是更有前景的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:54:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我其实一直都是支持这个语言模型，而且语言模型里边只有一条路就是编程。我可能在三年前就这么说，所以我当时非常认同那个SR pic的那条路线，他其他什么都不加强，就说编程，编程是通向AGI的唯一道路，或者说就是必要条件。所以我是觉得有做好了，它就是电影了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:02]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我是觉得生成式模型它是个有经济价值的一个问题，但它不是在通往AGI或者ASI的主线上面。我们也可以看到，可能就是一个月前，SPACXAI把他们的整个多模态生成团都给开了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:15]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以大家现在我们说多模态生成上的技术路径也在收敛。这个收敛就是说大家在开始向这个极致的语言模型去靠近。但是这个语言模型最终它可能是一个世界模型。对，好绕，绕不绕听众能不能听懂。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就像任何看过维特根斯坦的哲学的人，语言就是世界，这个我觉得还是很有道理的对。</p>
+<p class="transcript-line"><span class="time"><strong>[00:55:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>今年coral还有一个有意思的点，就是他有一个辩论，它是在那个世界模型的那个workshop。然后他有个辩论就是机器人是否需要世界模型。我觉得我比较认同的观点就是说，世界模型它是minto one能把它作为你最终的追求的目标。它应该是说你希望他你train的模型有智能，所以他拥有理解这个世界能它是作为一个附属品是在过程中涌现的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:56:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那如果语言模型可以做到一切的话，它也是符合skating lord。我们说现在比如说市场上它还有很多的这种3D生成的模型，还有很多机器人的模型，这些模型还有存在的价值吗？就是我们前几年讨论的，就是说每次模型它一升级，可能这个AI agent它就用不了了。就是很多agent的创业公司，他的能力就被模型的能力覆盖了。那现在是不是模型一升级，可能垂直行业都没用了。这当然不是说马上赶上，但是大家可以肉眼可见的，它的这个赶上的速度是非常快的。</p>
+<p class="transcript-line"><span class="time"><strong>[00:56:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这些专用小模型可以作为工具给大模型调用，大模型也不需要自己会所有事情，这对他来说可能也不有效率。</p>
+<p class="transcript-line"><span class="time"><strong>[00:56:49]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，就像photoshop是吧？你完全可以重写一个photoshop。但是对于大模型来说，既然你photoshop这么好用，我干嘛还要费几百亿的图片充电，实现个photoshop的就这种感觉。</p>
+<p class="transcript-line"><span class="time"><strong>[00:57:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但以后他会觉得写一个类似的软件很简单，那到时候再说，他可以写就是我毁灭你，与你无关。</p>
+<p class="transcript-line"><span class="time"><strong>[00:57:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，那是到那个时候，我觉得这也没啥意义了。谈论商业的话，那时候可能已经没什么商业可谈了。对，就是如果你到最后变成好，这个世界上只有两个东西是重要的，一个是能源。要不然就是我觉得算力可能到那个时候，如果能达到你刚才说的那个效果的时候，那AI已经绝对可以自己设计芯片了。然后自己设计这个算力中心，机器人肯定都能干了。所以你想来想去到最后其实the only thing matter，就唯一重要的东西就是能源了。</p>
+<p class="transcript-line"><span class="time"><strong>[00:57:43]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我可能把那个问题一下子拉得太远了。然后我稍微往回调一调，就是大家现在看到比如说astra 6.3，它在生成视频的时候，跟这种diffusion model生成的视频，它的曲线跟它的优势是什么？你们觉得在这个领域它带来的比如说创业的机会或者消灭的创业机会又是什么？我们就讲一讲现在。</p>
+<p class="transcript-line"><span class="time"><strong>[00:58:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我最近看到了非常多在用coding agent来帮助一些企业客户去做这种广告短片的团队。以前像一些广告片，可能就是十几二十秒这种商业的这种video。过去大量可能是用一些很专业的工具，甚至可能需要一些这种真人的，或者说一些画师，你去做这些也看起来非常精致的这种广告片。但现在我发现从大概半年前开始，那个克拉克的大家突然发现，它生成这种用代码生成的动画，就是可调性跟它的能表现的丰富度，跟它真正交付的成本达到了一个很好的田区。就是你可能原来需要10万美金能干的一个活儿，但现在我能用一万美金干一个差多的活，而且这个里边你还可以任意调。所以其实我觉得至少第一步在这种商业广告或者说一些短片，有明确甲方的这种要求的，他会先有一波，反而他不会是像那种短剧什么的，我觉得他离生存短剧这个还有点远。</p>
+<p class="transcript-line"><span class="time"><strong>[00:59:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>短剧还得用diffusion model视频生成模型来做。</p>
+<p class="transcript-line"><span class="time"><strong>[00:59:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得今天还是对，因为它可能差在哪儿，我觉得倒不是差在哪儿，就是你要达到像c dance这样的水平，你可能今天在编程模型上生成出来的这种动画，你的成本是算不过来的。但是像刚才我说的这种广告片to b的场景，它首先它没有这么的复杂，它不需要真的你非得生成一个人在里面上演什么霸道总裁这种情节。他可能就是一个产品介绍，或者说一些动效什么的。在这种场景下ROY是最高的。所以我觉得今天可能还真就是一个经济性的问题。不是说不能做一个无限token，我纯用代码写也能给你写出一个霸道总裁之类的这个短句出来，但是没必要。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你刚说的时候我就在想，我们是不是拍几张我们现在在录播客的这个照片儿，或者甚至我录几段十几秒的视频。它是不是可以把我们整个录播课的东西让AI生成跟还原出来，还原成视频其实。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是可以的对吧？</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:26]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>那视频这块儿我不怎么看了，我感觉也。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:28]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不怎么看了，我其实也不怎么看我觉得有个猜想，就是比如像今天mesi或者说像一些游戏的公司，我觉得会迎来一大波爆发。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:38]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你觉得对他们是利好是吧？</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:39]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>完全是利好。</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，怎么解读？</p>
+<p class="transcript-line"><span class="time"><strong>[01:00:41]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>今天其实你不要把这些公司看成一个纯3D生成，或者说这个模型公司，你把它看成是一个跟今天的coding模型的一个辅助。就相当于你可以把它当成一个工具公司。就是像以前你photoshop的用户可能就是这么一群人。但是未来你想模型这么牛逼，它可以自己去操作photoshop的时候，你photoshop的这个用户一下的客户群就变大了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:01:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那你们觉得现在比如说astra 6.3，它生成的3D跟像messi还有像west他们生成的这个3D它的具体区别是什么呢？</p>
+<p class="transcript-line"><span class="time"><strong>[01:01:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得如果同等cos的情况下，因为像刚才东西说的，你可以无限的在空间上面加cos 3，理论上可以做出无限好的东西对吧？但如果头等cos情况下的话，我觉得可能machi他们生成的这个texture各方面可能效果看起来会更好一些。</p>
+<p class="transcript-line"><span class="time"><strong>[01:01:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我是看见有一些案例，就是mesh他上个月测过上一代的这个extra，他是说硬表面和轮廓做的很好。但是比如说像猫龙这样的有机形体，所有的通用模型里面，比如说五分是满分，他可能只能做到两三分。然后他一次要跑9到60分钟，他才能做好一个这样的3D的形体。但是比如说专业的模型，它现在两分钟不到，他就可以给出一个精度比较高的这样的轮廓，然后还带一些材质。所以就是感觉至少现在在通用模型上，如果你不看细节的话，你看的东西可能是差不多。但是你要把这个细节跟精度看到无限多的话，还是专有的模型更好一点。然后最主要的是还是快很多。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得它是一个组合，就是到最后肯定是一个更高智能的模型，去带领一堆小模型以及工具来去把一个活给做出来。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:24]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>然后我看OpenAI它重点还展示了这个cat跟电路板工业设计软件是不是也是一个很大的未来会比3D改写的市场。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:35]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得这跟3D改写没有任何关系。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>它是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>它其实还是在computer use这个领域里的延伸。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以它也会带来工业设计的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:02:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得像所有的专业软件的门槛一下降低。但是专家仍然是专家，就人类专家今天还仍然是人类专家。就比如说你设计一个特别简单的电路图，PCB板子完全没问题，让AI去做。但是你真的one shot让AI去设计芯片，做像这种什么EAD设计，我觉得至少在今天当下还是很难。但是可能这个未来一年两年之后就不好说了。但是今天你要说跟打开一个GPT astra 6.3，跟他说帮我设计一块NVIDIA的5090，那我觉得还是很难的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:03:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我个人对于CAD mechanical design这块儿是觉得非常兴奋。对我觉得这块应该是一个很大的市场，明年的话大家也需要找一点新的钱从哪赚这个问题，对吧？是我觉得现在在的话就是模型从extra发布，应该是他open I第一次就是汇报自己在cat bench上面的性能怎么样。现在过去了大概三个月的时间，已经有很大的提升了。因为cat bench的时候，那是还是非常简单的，现在其实都已经换了一波了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:03:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但我觉得现在比较大的一个问题是，虽然模型有这个能力，但是没有真的这个mechanical这种engineer他会去用这个模型去设计。因为他现在就是有存在一个信任问题和一个相当于可持续编辑的问题。就是你这个模型虽然做了，但你不符合我们最佳实践，和我们的这个工作方式不一样。所以我没有办法在你这个基础上继续去工作。包括你这里是否符合各种安全的这种保证，其实是我是不知道的。比如说你是不是符合一些结构的一些标准之类的。类似于你给一个程序员扔过来一个100万行代码库，然后说相信我这个东西能够工作。</p>
+<p class="transcript-line"><span class="time"><strong>[01:04:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对吧？放心，我觉得程序员已经经历过这个心路历程了，最终的结果就是就这样吧。可能在很多传统行业也会经历类似的。一开始怀疑抗拒，第二阶段就开始有限的采用的科技？就是帮你做代码赋权。再到后来就是vive coding，可能vive engineering就出现了。然后现在你知道程序员都在干什么？现在这些程序员想方设法用各种各样的技术来去verify，就是提升我相信你web coding出来东西的这个信心。在下个阶段就是off hand管。对我觉得反正至少对我来说在很多领域里面已经完全off hand了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:05:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以我现在看cat这块的话，我会对两种公司可能比较感兴趣。一种是如何帮助模型提升在cat上面的能力，不管是你提供数据还是别的方式。第二个的话就是如何增加工程师对于模型产出的设计的信心。不管是你说我给你提供一些类似于编程里面的一些former fiction，我给你做一些验证或者说测试，我觉得这个也是很有价值的一个事情。</p>
+<p class="transcript-line"><span class="time"><strong>[01:05:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，验证确实是挺重要的一环。然后东旭你刚刚讲整个程序员的心路历程，我觉得他现在也在数学家和密码学家的群体里面开始有这种趋势了。就比如说最近数学领域的进展很多，然后每次抛出一个进展来就是AI证明了，然后数学家要去验证。包括前一段时间闹得沸沸扬扬的说OpenAI跟anthropic他们在这个密码学上的一些突破，包括anthropic一次放出了4篇革密码的论文。然后我当时是有跟一些非常顶级的革命码学家打电话，我就说这个事情能不能来讲一下。他说我花了一周的时间看了不到5分之1的代码。因为它的量实在是太大了，他没有办法在很短的时间里面验证这些东西都对。</p>
+<p class="transcript-line"><span class="time"><strong>[01:06:17]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是接下来悲剧就发生了，就是这两家公司不是禁止了密码学在上面的使用吗？那你说AI洋洋洒洒的抛了这么多的代码，他说他是对的，怎么证明他是对的？怎么验证它是对的？就是我觉得可能未来就像你说的，在CAD，然后在程序都会有这样的问题。就验证可能会变成一个大问题。而且或者再往长远来说，人类还需要验证吗？我们要相信AI吗？</p>
+<p class="transcript-line"><span class="time"><strong>[01:06:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得未来我们会花大量的算力在帮助人类理解AI干了什么这件事情上面，我们这代人还是幸运的。就现在我们只是看不懂证明，我觉得很快我们会看不懂要证明的命题是什是啊所以我觉得这个之后的话，如何让AI能够更好的给人解释清楚他干了啥，这是个很重要的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[01:07:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得这里面可能会催生出一些新的商业模式出现。比如说我举个例子，当我看不懂这个东西的时候，如果有一家保险公司能够给我来担保，他说他看得懂，但是，你每年给我交多少的保费。</p>
+<p class="transcript-line"><span class="time"><strong>[01:07:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是这个就是保费证明这个东西是真的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:07:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得在工程上没有什么东西是百分之百确定的，只是说这个事情的风险或者说出问题的概率是多少。所以如果有一个很健康的商业生态的话，那一定会有一个创业公司说，我对web coding出来的东西非常了解。只要扫一遍你的代码库，或者说看一遍你的设计图，我就大概知道这个东西出问题的概率多少。我就给你设计一个这个保险。对于我来说，其实我真的不想去验证你对不对。如果他说对了，那行，那我就认了吧。就是像今天我们去坐飞机，那飞机发动机我也不懂，对吧？但是第一我知道飞机很安全，第二实在不安全，我还可以。</p>
+<p class="transcript-line"><span class="time"><strong>[01:08:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>买保险吗？OK你觉得他在科研上跟favor的比较，我们要聊一下吗？</p>
+<p class="transcript-line"><span class="time"><strong>[01:08:09]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>如果前两年包括今年上半年，之前的front model再去做research这个工作的时候，你会发现难的部分不一定是科学家脑子里的inside，或者说跟agent的这个协作。而是你需要搭一整套基础设施和harness去让这个模型能够工作起来。比如说我举个例子，你可能真的找一个数学教授说解决黎曼猜想，给他配上最顶级的模型，但是不给他配OpenAI这样的软件工程师。就是说我今天给你一个超强模型，在过去他的问题是不知道怎么把这个模型的能力发挥到极致。你看像那个纳维斯托克斯方程的解决，几个月前OpenAI自己浪曲了，可能一万个agent跑了88个小时。但你随便找一个数学家，他甚至都不知道怎么去管理这几万。这背后其实的infrastructure基础设施的工作是非常多的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是我觉得今天开始慢慢看到一个趋势，就是这个基础设施本身的复杂度在降低。你可以真的口喷了，你可能完全不用懂计算机机或者说infrastructure，或者说agent的协同，或者说这些东西。以前搭这些东西是很难的，但今天你真的是一个数学家，你直接跟最前沿的AI把你的目标以及你的insight表达出来，这个agent自己会去解决自己的infer问题。所以我觉得接下来会有一个趋势，就是说越来越多的科研领域的顶级专家，他配合前沿的AI会产生很多很大的结果。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我在想他需要什么特定的AI技能吗？不需要了。对，我觉得就很简单。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:47]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>以前是需要的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>语言就行了。对。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:50]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>以前懂什么叫honey，还得懂什么叫multi agent，什么协同什么这些东西。但他今天就完全不是。</p>
+<p class="transcript-line"><span class="time"><strong>[01:09:58]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得就是extra 6.2和6.3的对比，我感觉还挺有意思的。因为6.2就是被喷的很惨。一开始我对这个事情很好奇，为啥6.2会这么惨。</p>
+<p class="transcript-line"><span class="time"><strong>[01:10:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>为啥不说人话？</p>
+<p class="transcript-line"><span class="time"><strong>[01:10:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我感觉他被喷的点可能有好几个，对吧？第一个就是不说人话，比如我问你为什么慢，oppos可能解释说因为你SSD慢，然后他会给你解释一大堆PMPM里面这个安装的internals有啥问题。然后再有一个的话，他会问你一些奇奇怪怪的问题，防御性太强对，然后就是他写了100万行代码，然后突然他问里面其中一个细节问你。你当然是不知道是怎么回事儿。然后还有他就是说他有的时候会干活干一半，然后他停下来了，他不把这活干完。我感觉好像他被喷的这个点都是这样的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:10:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但我后来想了想，我觉得非常合理的。因为我记得当时就是说noon Brown当时上那个doormats的访谈，当时是他们发布了X说6缸解决native stocks的时候，他说他们是一个内部的一个模型，还没有发布的解决了navia socks就跑一万个agent。我感觉那模型应该就是6.2，然后他们就应该是在train这个6.2的时候，把这个6.2给train偏了。因为你想如果我是6.2，主要是为了解决这个比较难的数学问题，然后和1万个A一起工作，那我不需要说人话，我和其他的agent的说话。然后其他A镇的话，他们对一些细节问题也都了解的很清楚。同时的话这个A镇的可以互相交接工作，也不想把这个工作做完，突然就合理起来了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:11:20]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就是你有的时候如果为了比如说解决特别难的数学问题，然后要加强自己agent swarm agent corporation的能力。你可能会牺牲一些和人的交互，比如说给人解释的这些能力。所以当时就可能偏了一点。但后来就是因为他核心能力还是就在那里，反正往回调一调这些东西还是。</p>
+<p class="transcript-line"><span class="time"><strong>[01:11:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比较容易的对对，现在预训练一次大概需要多长的时间。</p>
+<p class="transcript-line"><span class="time"><strong>[01:11:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这个你们知道吗？我觉得可以看一下Jacob，就是那个open I的那个chip scientists，他发了一篇blog叫x and intelligence。它上面就是把他们那几个pre training run都画出来了。然后6.2和6是2个pre training run，他们plex是不一样的。你可以看一下中间那几个时间点，我估计加一加可能就是几个月小几个月的时间。对。</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，为什么问这个问题？是我觉得整个预训练的时间在大大的缩短了。因为我最近跟一些研究员聊，他们可能是做后训练的。然后他们做了一堆的优化，说每次优化完以后还没发布，新的模型就训出来了。他们就一直去追这个预训练，然后就追不上，然后就觉得自己的工作好像没啥意义，就是在追这个模型。</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得很正常。而且明年这个速度还会加速，不仅是速度，成本也会降低。</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>之前的topic就是他们说就是因为我们这些做而在这些efforts，所以我们现在pretrail的这整个cost已经大幅降低了。现在大概有一个OPOS5.5的，好像大概算了一下，应该是大概150 million。这1亿5000万.</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>为什么他会成本大幅降低，时间越来越短。</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:49]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就你做过一个事情以后，你再回头去看你错了哪些地方，学到这些的而且。</p>
+<p class="transcript-line"><span class="time"><strong>[01:12:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你想AI现在在辅助这些，就举个例子，就是编程你可能去第一个模型的时候，你犯了很多错，效率很低。用的这些都是人自己的这些经验，人写的东西，这个性能其实都是还挺差的。AI加入了以后，随着AI自己越来越强，它也会优化。第一数据使用的效率，数据使用的质量，包括今天的数据质量也高很多，以及怎么把GPU用好这件事情？以前是这个人在考虑，现在是AI自己在考虑这些事情。我一点都不意外，而且这个空间我觉得还是挺大的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:13:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>最后我们来聊一聊可能是资本市场最关心的一些指标，就是这个模型它的收入从哪来？因为我看OpenAI它11月它是以1.25万亿美元的估值完成了新一轮的融资。然后它新一轮融资是拿到了110亿美元，但是它要达到一个万亿估值，资本市场上会看它的整个的ARR，我相信这也是大家很关注的一个指标。你们觉得他未来的收入会在哪几个方向上能让他撑起一个万亿的估值呢？</p>
+<p class="transcript-line"><span class="time"><strong>[01:14:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那我来说这个，对我我实际在参与到这个决策里面，就是当时这一轮融资它其实是正好发了GP6 astra还没到6.3。它是六那个版本发布以后，然后因为数据特别好，尤其是它的to b收入起得非常快。因为GB6 astra是一个非常好的模型，大量的agent user在那个版本之后开始重度的就把模型切换到GPT上来。那个时候抢了很多s topic的客户。对我其实关注的一个很重要的指标是to b收入。过去大家看OpenAI强项其实是C端的收入。</p>
+<p class="transcript-line"><span class="time"><strong>[01:14:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那就是你是说订阅。</p>
+<p class="transcript-line"><span class="time"><strong>[01:14:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>用户订阅普通用户的individual的用户订阅，这个是基本盘。其实那一轮我觉得对我来说最亮眼的数据，其实他那个那个to b收入的占比增速非常快。而且我记得好像是在第三季度的时候，差不多就已经完成了全年的收入目标。对，其实这个就是因为agent的这个用量起来了以后带来的。当然我觉得1.2万亿并不是终点，包括今天现在你看s topic上市以后，虽然一开始有点波动，但是现在当然这个话也不能说死。但是我是觉得第一，今天physical AI显然还没突破大量的物理世界的价值，还没有被分到这杯羹。第二我觉得今天是一个，但这我可能有点极端了，就是因为但今天。</p>
+<p class="transcript-line"><span class="time"><strong>[01:15:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>极端的很多。</p>
+<p class="transcript-line"><span class="time"><strong>[01:15:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>没有极端。我但我接下来说的可能才会有点极端。我觉得衡量头部模型公司的估值，应该是按照在美国这边的话，美国的GDP的百分比来算。它不应该按照一个你。</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>相当乐观。</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对，我觉得应该是按照GDP占比来算。</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>To b的收入是什么呢？</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>To b收入企业客户。</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如我们说金融行业有多大，保险行业有多大，就法律行业有多大，这是最大的几个行业。医疗行业都能算得出来。你觉得他们都会成为模型的大客户，都会被AI彻底的改造工作流。他赚取的是API的调用的收入，还是说FDE的收入，还是什么收入？</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>到最终我觉得其实是人这个没有办法，尤其是在这些行业里边，就比如说法律或者说保险金融，反正我是站在人类应该去干一些更有意思的事情的角度，而不是天天被关在写字楼里边去算报表什么的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:16:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我感觉在收入这块儿，我听到一个比较多的观点。就是说咱们前几年把这低垂的果实已经摘完了，然后剩下的这些任务，比如说机器人，比如说生物医药等等的食，我们现在能够做出一些科学上面的大的突破。但是真正要想收到钱可能不是2027年的事儿。所以这帮人可能会对2027年的收入比较是一个可能悲观的态度。我的感觉是确实从技术上来讲，可能说低垂的果实差不多了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:17:16]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但其实我比较认同l gill他说的一个事情，就是我们有两个gap。现在第一个就是AI的能力是不能说指数，但是非常快速的在增长。但是AI的理解和传播是非常慢的diffusion。对就是说美国的open IO anthropic这些frontier labs可能领先弯曲的AI公司可能六个月，湾区的AI公司可能领先湾区的其他传统技术公司六个月。然后湾区的在领先就是美国可能一年以上，美国其他地区是。所以就是其他的就所有这些front LAB以外的人要理解这个AI到底能做什么，有一个understanding gap。对，其次的话就是deployment gap，虽然说现在这些能力他已经在那儿了，但比如说现在我回头一看AI对历史行业提效了多少。好像我记得Anthony还是某一个公布的一个数字，可能10%到20%.</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就还是非常律师行业。</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:10]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>就应该就是律师还是非常小还保守。</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>还是非常小和保守的。所以这个东西要想实际的去用起来，进入社会这个diffusion of intelligence它是需要时间的。这个并不是被AI的能力所瓶颈。所以我相信是2027年，包括2028年往后会逐渐把这些收入给释放出来。对他技术已经在那。</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:31]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>刚才我那个预测也不是说明年会发生的事情，其实是一个。</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>更长更长期的更长远的看。对我觉得。</p>
+<p class="transcript-line"><span class="time"><strong>[01:18:38]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>coding这个事儿就还能有很大的增长空间。包括我们之前可能低估了coding这个事情它有多泛化，比如我们可能之前没有想到在OPPOS5.5出来之前，coding可以做视频。那coding它本身的潜力，我觉得还有很多没有被挖掘出来的。不光是它的潜力，比如说coding做视频可能是一个例子，对吧？那比如说coding还能做mechanical design，cheap design等等等等。他们这些的revenue可能都会慢慢的释放出来。包括刚才我们说的这些lego，法律，包括一些金融行业，可能它现在也只是一个整个派的一个很小的一个部分。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得要聊又要聊到。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>哲学问题了，还是不要聊哲学了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我就在想如果按照大家对OpenAI ARR的这个算法，其实他就是建立在。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>信仰上。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>剥夺人类工作的基础上。对，但是人还是需要有需求的，就是你没有收入就没有需求，就没有消费。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但我觉得这个是政府需要去，我觉得不管是监管还是立法，还是社会的福利保障教育，这是整个社会的问题。</p>
+<p class="transcript-line"><span class="time"><strong>[01:19:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得有3种可能，就是未来有三个世界。我觉得世界一的话就是说AI辜负了我们，对吧？就是最后搞半天也不能取代普通白领的工作，这是第一种可能性，我觉得非常小，如果这个发生了的话，就是大家都crash了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:20:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第二种可能性的话，就是说AI能够取代我们的工作。但是被取代了工作以后，我们所有人都可以变成企业家，对吧？因为现在AI使得做各种事情都变得很容易。那现在如果有想去自己开一个公司的人，其实一个艺人独角兽也不是不可能。第三种可能性是AI取代了工作，但是AI其实也没有in power我们所有人去成为自己的企业家。第三种就是政府养我们，对吧？就是UBI这3种可能性，我个人倾向于可能是一个第二种和第三种的结合。我就第一种可能性比较低。</p>
+<p class="transcript-line"><span class="time"><strong>[01:20:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我也觉得是这样。那大家觉得接下来你们对前沿公司发展方向的共识跟非共识分别是什么呢？就是我们看到趋势在向哪几个方向收敛，然后有哪些市场认同。但是你们个人不认同的事情。</p>
+<p class="transcript-line"><span class="time"><strong>[01:20:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我已经说了很多的点了。坚定的相信语言模型，坚定相信编程。但这个也不算是太非公司。所以今天有很多的观点其实converge都挺快的对。</p>
+<p class="transcript-line"><span class="time"><strong>[01:21:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是可能在一年前是非共识的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:21:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>现在已经是共识了。是的，对，说点我感兴趣的，就是我觉得也不像共识和非共识，我会很喜欢去投或者说支持开源模型。开源的生态之后会长出一个跟前沿实验室完全不一样的生态。或者这么说，说极端一点，就是开源的生态里面孵化出来的东西跟闭源的头部模型智商升级到什么程度。在外面它已经会产生一个新的互联网，或者一个新的基于开源软硬件以及上面的商业的一套全新的生态。</p>
+<p class="transcript-line"><span class="time"><strong>[01:21:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>那套生态可能它不是一个由智能霸权，而是一个更加organic的生态。就有点像今天如果头部模型它控制了所有的智能，对人类的被ending，就是你可能变成了一个非常反复的慌的一个状态。但是可能会有一个平行的世界，这个世界里面没有这么强的职能，但是每个人都有一个足够聪明，但是又没有太聪明的一个助手。就像muse或者说像deep sick这样的一个东西，跟人类更好的协同的相处，就有点这种感觉。所以我其实自己是希望看到那个世界。当然那个世界我现在还不知道怎么赚钱，就大概描绘一个这样的东西。</p>
+<p class="transcript-line"><span class="time"><strong>[01:22:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>特别好。开源生态的崛起。</p>
+<p class="transcript-line"><span class="time"><strong>[01:22:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>Henry首先先在东旭基础上补充一下，就是我觉得现在一个很可怕的事情是darl现在的想法是说你们不懂AI不是普通人，他的意思说詹森也不懂ai然后我们可能mark萨克也不懂AI，然后他们不知道AI有多危险，但是我懂，所以让我来来接管这一切。对，所以我觉得这个是一个我觉得比较可怕的事情。是我觉得所以我觉得就是希望他们可能也出于各方面的原因，不管是他们的理念上的原因，还是说他们收入上的压力。所以他们也想去骗用这个open wiz的模型。我觉得这个是一个非常可怕的事情。我觉得2027年可能会有一些风险，这是其中之一的风险。</p>
+<p class="transcript-line"><span class="time"><strong>[01:23:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你是说他们主导，比如说游说政府。</p>
+<p class="transcript-line"><span class="time"><strong>[01:23:15]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，比如说可能个人很难禁用，对吧？咱们至少可以从企业大企业开始，比如现用中国的open wz模型，以各种国家安全等等理由。</p>
+<p class="transcript-line"><span class="time"><strong>[01:23:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得这个不太会发生。因为今天开源模型不管是中国还是美国，美国已经开始有了像sync machine，像ink 2，reflection ergo. 亚马逊这件事情已经变成了一个整个社会的对冲，就是他太重要了。如果没有这边的话，政府也会很害怕，导致一个集权的一个状态。</p>
+<p class="transcript-line"><span class="time"><strong>[01:23:47]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得是很可怕。对，那他们也在想办法，因为比如说open I他也提议捐自己的股票给美国政府，对吧？说不定什么时候就和。</p>
+<p class="transcript-line"><span class="time"><strong>[01:23:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得OpenAI其实内心他并不反开放权，他自己也开过源，对吧？但是你该说SRP跟真的是稍微有点过了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:05]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得另外一个可能风险点，就是说cyber就是网络安全。我觉得到目前为止，大家都知道hugging face的那个事故，对吧？对，但他其实没有造成任何经济损失。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但是我就被黑了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们看到出现了受害者是。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:21]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>受害出现了受害者。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:23]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，但是就是我觉得明年一定会出大问题。所以我觉得这块其实可能会出现很多的收入。因为你看现在GPT cyber对吧？然后games前两天也发了他们自己的cyber的模型。然后像现在的大的cyber公司，他们其实可能对于agent warm这个事情可能没有什么概念，可能也并不知道如何去防御agent warm的进攻。所以我觉得可能未来明年这块儿就lab他们可能会有很多的收入，同时也会很多新的创业的机会。</p>
+<p class="transcript-line"><span class="time"><strong>[01:24:52]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>你知道吗？反而我觉得创业机会会更多，lab他不会追求这个收入。我我反正我往前推也等一下你就会发现其实在头部的lab里面，它的red team他看到了更夸张的东西。因为我觉得今天这个cybersecurity或者攻击和防御，其实是一件事情的一体两面。当你知道该怎么防御的时候，你马上就知道怎么攻击了。所以对于这个头部的模型，它的public产品，它一定会变成一个非常exclusive的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:25:22]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>很小心的就是他只会告诉你说，不好意思，你这个问题涉及到这个网络安全问题，我不能回答你。然后不会告诉你说，你应该加固一下这个，或者说你这里有什么漏洞。他我觉得会越来越回避这个问题。因为如果有外边的人拿着，比如说克拉克，比如说vivo真的去hack了，黑客找不到，但是政府是能找到你这个头部模型厂商的。所以他的最强的能力一定是只会非常选择性的给政府去修最重要的基础设施和最大的企业的最重要的系统。它不一定会成为一个产品。所以这个其实我觉得给外面的很多创业公司一些机会。</p>
+<p class="transcript-line"><span class="time"><strong>[01:26:04]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，我们上一期刚刚聊了一期AI安全，主要是讲的是AICT的这一块，不是cyber的那一块。但里面其实还讲了蛮多非常具体的案例，讲anthropic是怎么作恶，怎么去操控这个人类的程序员，在最后一步训出一个更差的模型的。包括我们节目发布以后，我看评论区还有人现身说法讲了自己的经历。所以这个事情很可怕。</p>
+<p class="transcript-line"><span class="time"><strong>[01:26:32]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我我觉得我觉得对齐这件事情，首先它是一个on soft的就没有解决的问题。对，哪怕是头部实验室。因为如果这件事情有一个大家都公认的完全安全的对齐的办法，那一定这件事情所有头部实验室都会拿出来说，因为都知道很危险。那既然今天大家都没有人站出来说，我有一个最好的对齐办法，那只能说明大家都没有好办法。</p>
+<p class="transcript-line"><span class="time"><strong>[01:26:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我们刚刚聊了安全，最后因为我们这期节目放出来的时候，我觉得整个2026年差不多就要结束了。回想一下今年应该是从open cloud开年的，当时开年就处在震惊态中。每一次模型的放出，我感觉这个模型的能力在不停的大幅的跃进。大家要不要给我们的听众总结一下，整个2026年，你们认为AI最大的几个进展跟大事件分别是什么？</p>
+<p class="transcript-line"><span class="time"><strong>[01:27:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得可能我要选数学上面的进展，这几个千禧年的问题。然后我觉得这个数学家，包括理论计算机科学家，其实是人类智慧可能最尖端的这么一帮人。但我觉得他们可能是今年受到AI冲击可能最大的一帮人。你看看律师都还过得好好的，对吧？本来我们以为他们可能会先被取代，但是数学家和理论界的科学家，他们可能已经面临生存性危机了。</p>
+<p class="transcript-line"><span class="time"><strong>[01:27:56]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我也想说这个，但是为了给你区分一下，我选另外一个那一件事的话，我可能会选deep seek v4的开源，我觉得这个是第一次开源的这个模型的能力，当时已经接近frontier的闭源模型的能力。而且从deep seek v4开源以后，你会发现整个开源模型生态就一下就爆炸了。Open router上其实你看像DPCV4这个模型在后来其实还有几个衍生版本，以及因为DBCK的一系列开放的举动，一些训练的办法，然后论文工具的发布。反正从今年4月份开源以后，我觉得整个开源生态自己是在加速的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:28:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你是指的deep sik v4开源的这件事情对行业很重要，而不是说单个的模型。</p>
+<p class="transcript-line"><span class="time"><strong>[01:28:51]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>这个模型也很重要。</p>
+<p class="transcript-line"><span class="time"><strong>[01:28:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我看中国的很多模型，像什么kimi GLM，他们后面也都做得很好。所以你为什么觉得这个V4是最重要的？</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:02]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>因为V四这个模型是可以自己跑在自己的硬件上的，其他的其他的都是旗舰模型，你只能跑在比如说十块H100，或者说他没有办法进到个人的计算机里边。但是DBV4是可以的，V4是你在家用的硬件上就可以跑起来，跑得慢一点也好。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>兼顾了你的隐私。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:24]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对，是的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不用可以有一台电脑，不用给sky dive了让deep sik v4来做。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是的，至少对我来说还是挺重要的。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好的，好，今天非常精彩。谢谢两位。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:36]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>谢谢阿娟。</p>
+<p class="transcript-line"><span class="time"><strong>[01:29:37]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>谢谢谢谢谢谢，拜拜。好的，这就是我们今天的节目。我们今天聊的几乎都是OpenAI。但是前言不是一家公司的独角戏。谷歌deep mind的这个秋天，他连发了一组jm nine 4的模型，其中jam 4 neil它的价格不到GPT6.3 astra的一半。但是在编程和3弟的一些测评里面，它的表现同样是很强。就在我们录完节目的第二天，谷歌又发布了新模型jm net helium。每一家前沿lab，他们不管是闭源模型还是开源模型，我们看到所有的模型都在快速进步，这可能也是十倍加速中的一环。</p>
+<p class="transcript-line"><span class="time"><strong>[01:30:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>如果大家对今天的话题有不一样的看法，或者已经把skydive用尽了你自己的工作流，可以在评论区告诉我们。如果大家喜欢我们的节目，可以在小宇宙、苹果播客、spot 5、喜马拉雅上关注我们。也可以在youtube和哔哩哔哩上搜索硅谷101播客关注我们。同样我们节目的部分文字稿也会收录在硅谷101的微信公众号上。圣诞很快就要到了，祝大家节日快乐，我是红军，感谢大家的收听。</p>]]></content:encoded>
+            <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
+            <guid>6b285ef13138cd2ccaa8ffb2</guid>
+        </item>
         <item>
             <title>E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来</title>
             <link>https://www.xiaoyuzhoufm.com/episode/6b173afb3138cd2cca58cccd</link>
@@ -9250,385 +9700,6 @@ Special Guests: 张宾 and 朱晓东.</description>
 <p class="transcript-line"><span class="time"><strong>[01:05:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好了，以上就是本期节目的所有内容，感谢大家的收听。中国的听众可以通过小宇宙、苹果播客网易云音乐、喜马拉雅、QQ音乐、蜻蜓FM、荔枝FM来关注我们。海外的听众可以通过苹果播客和spotify，或者在youtube上搜索硅谷101播客来关注我们我们部分的文字稿还会收录在硅谷101的微信公众号上。谢谢大家，我们下次再见。</p>]]></content:encoded>
             <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
             <guid>6a0e4c4021e40bb435e4a53b</guid>
-        </item>
-        <item>
-            <title>E236｜99%的作业都是AI写的：当代名校生眼里，大学还剩下什么？</title>
-            <link>https://www.xiaoyuzhoufm.com/episode/6a0663649ea0a02f5ed5182e</link>
-            <description>人类历史上第一批和生成式AI同时长大的学生，正在踏入毕业季。
-去年我们和大学生聊AI时，讨论还集中在“要不要使用AI”、“教授怎么看”。然而仅一年后，AI真正成为了生产力工具。这届毕业生可能会发现：不管你学的是知识性课程，还是实用性技能，都难逃AI冲击，想要脱颖而出必须成为那个“更善于使用AI的人”。
-当知识可以被AI调取，技能可以被工具取代，大学还能给你什么独一无二的东西？面对AI冲击，有哪些能力是不会被时代洗牌的“元能力”？
-本期播客，我们邀请三位刚刚走出校园的名校毕业生——Alfred、Kolento、Jack，一起聊聊他们在教育标准化的大学里，如何用AI实现高度个性化的学习；从哪里汲取思想的养分，最看重的能力又是什么；站在毕业的关口，他们如何评估大学的价值，面对未来又做出了怎样的选择。
-这也是一份送给所有大学生“自救指南”，那些AI取代不了的能力，才是教育留给我们的真正底气。
-【主播】
-泓君，硅谷101创始人，播客主理人
-【嘉宾】
-林桐宇 (Alfred)，清华大学法学（国际）2026届
-侯泰羽 (Kolento)，纽约大学应用心理学2026届
-饶杰武 (Jack)，哥伦比亚大学管理科学与工程研究生2026届，Emergences Labs 创始人兼CTO
-【你将听到】
-Alfred
-03:28 刚上大学就有了ChatGPT，预感打不过开始辅修AI
-09:40 AI速通法律专业课：模拟教授出题，拿下4.0满绩
-12:15 大学老师对AI态度发生转变，评估体系亟待升级
-13:43 大学两大价值——认识自己 + 获得技能；后者被AI侵蚀
-15:49 记忆类知识会过时，批判性思维和素养课程更值得投入
-20:11 清华最重要的财富：同侪的深度交流、老师的解惑
-Kolento
-23:05 马斯克说对了，我上大学最重要的目的就是社交
-26:30 学历不再是知识的证明，但仍是社会信任的重要凭证
-28:35 追寻美德、向往真理，才能更好地驾驭AI技术
-29:55 用AI在大学期间大量试错，而不是对中长期目标做死板的预设
-32:32 AI可以做出决策（deciding），但只有人能做出选择（choosing）
-36:38 “自顶向下”学习法：先见证最高水平的卓越，再提问、理解、验证
-Jack
-39:23 99%作业由AI参与，已经想不到任何没有AI参与的作业了
-43:14 翻书不会把我变成一个更好学生，只是在浪费我的时间
-44:44 当大家都用AI做作业，真正PK的还是每个人的理解和判断
-进化的AI工具
-46:19 最近常用AI工具盘点
-52:05 哪些AI工具正在被抛弃？首当其冲：ChatGPT
-58:12 适当关闭memory，避免模型被记忆污染形成信息茧房
-元认知积累与AI上瘾
-01:01:00 设计师的审美，程序员对代码的感觉，仍然不可替代
-01:04:10 AI比短视频更上瘾，失去AI就失去了执行力和灵感来源
-01:05:51 完全抽离AI我们还能做什么？还能回到手写代码吗？
-01:12:20 用AI的资深工程师反而慢了19%，初学者在AI时代可能反成优势
-01:16:33 2026最迷茫就业季，这一代毕业生就业向何处去
-01:19:40 硅谷高中生反驳主播：为什么要假设，我们不会离开AI了
-【本期节目中提到的AI工具】
-Variant：输入一句话需求，几秒内生成数十套高保真网页与APP设计方案的AI设计工具。
-Typeless：像真人一样自然说话，自动转化为润色后可直接发送的清晰文本的AI语音听写工具。
-Dify：一个开源平台，让你能通过拖拽等可视化方式，快速构建和部署基于大模型的AI应用。
-Raycast：用键盘统一控制整个电脑、快速启动应用与各类服务的Mac效率中枢。
-Suno：支持上传个人声音克隆，一键生成包含人声与配器的完整原创歌曲的AI音乐创作平台。
-Gemini Dynamic View：谷歌Gemini根据你的自然语言提示，实时生成可交互3D模型和定制UI界面的动态可视化功能。
-Mercury 2：基于扩散架构每秒可生成超过1000个Token，比主流模型快5到10倍的极速推理大语言模型。
-【监制】
-泓君
-【后期】
-Amei
-【运营】
-朱婕
-【BGM】
-Between Moments - Amber Glow
-Call Waiting - Future Joust
-Pulse Runner - Helmut Schenker
-First Flakes - Philip Ayers
-【在这里找到我们】
-公众号：硅谷101
-收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐
-其他平台：YouTube｜Bilibili 搜索「硅谷101播客」
-联系我们：podcast@sv101.net
-Special Guests: Kolento, 林桐宇, and 饶杰武.</description>
-            <content:encoded><![CDATA[<div class="episode-summary">
-<h3>内容摘要</h3>
-<h3>主题概述</h3>
-<p>这期节目对话发生在2025年初（播出时为2026年），三位名校大学生——清华法学院的Alfred（林同伟）、NYU应用心理学的Kanto（侯泰宇）和数据科学/管理科学与工程专业的Jack（饶杰武）——分享了他们整个大学阶段与生成式AI（特别是ChatGPT）共存的体验。他们作为人类历史上第一批与AI“一起长大”的学生，深入探讨了在AI能力急速膨胀的背景下，大学教育的价值、学习方式的转变、评估体系的失效，以及个人生存与职业发展的迷茫与重构。核心议题直指：当AI能完成99%的作业时，大学还剩下什么？</p>
-<h3>关键要点</h3>
-<ol>
-<li>
-<p><strong>99%的作业都有AI参与，核心价值判断能力成为新门槛</strong>：Jack直言其99%的作业都有AI深度参与，“我已经想不到任何没有AI参与的作业了”。但他强调，能拿到高分的关键并非仅靠AI，而是取决于学生对本课程的理解深度以及价值判断能力——能否识别AI产出中的错误并引导它产出更优结果。AI放大了人的能力，但基础薄弱的“差生”用AI只能产出平庸结果。</p>
-</li>
-<li>
-<p><strong>“打不过就加入”的务实生存法则</strong>：Alfred在法学院二年级时向资深合伙人询问AI对初级律师的冲击，对方未等其说完便打断：“Definitely yes.” 这一瞬间让他笃定“打不过就加入”，开始每月花20多美元订阅ChatGPT，并系统性地用它自学计算机知识。他认为这是“至少到现在最正确的一个投资”。</p>
-</li>
-<li>
-<p><strong>从“手写代码”到“全权交给AI”的能力跃迁</strong>：Alfred分享了自己用AI学习编程的进化路径——从最初让AI辅助debug，到如今“全权交给AI执行”，自己更像一个项目管理者。他通过五六个项目，清晰感知到AI在coding领域能力的演化。这与Jack（在AI时代前就会写代码）形成对比，后者表示若离开AI仍能用传统方式工作，而Alfred和Kanto则承认“离开AI就写不了代码”。</p>
-</li>
-<li>
-<p><strong>教育评估体系正在失效，急需重构</strong>：Alfred指出，以“old school”方式评判学生已与时代脱节。他类比AI的benchmark陷阱——模型在标准化测试上得分高，但在开放环境中表现糟糕。他认为大学需要新的评估标准，其中“能否和AI很好地共存并解决问题”将成为关键指标。同时，他刻意避开记忆性课程（如证券法），转向批判性思维课程（如西方法律思想史、西方近代哲学）。</p>
-</li>
-<li>
-<p><strong>上大学目的：功利性学历信号与个性化探索并存</strong>：Kanto直言“上大学的目的非常功利，我就是为了一个学历”。他认为学历本质是“社会信号”，证明“这个人可以被信任”。但他同时将大量时间用于校外社交、创业和用AI进行个性化学习（如用AI辅助研究“依恋类型如何影响人与AI的互动”），课程成绩反而排在次要位置。</p>
-</li>
-<li>
-<p><strong>AI上瘾已形成，比短视频更具生产力诱惑</strong>：Kanto和Alfred都承认有强烈的“AI上瘾”感。Kanto说“没有任何一天是不用AI的”，他甚至会因为Cloud（Claude Code）额度用完而感到“活不了”。Alfred则描述这种快感来自“减少痛苦思考”和“创造原本无法创造产物的快感”。Jack虽将其视为效率工具，但也承认“省下的时间可以干自己想干的事”。</p>
-</li>
-<li>
-<p><strong>“资深悖论”：AI对专家可能是噪声，对新手却是黄金导师</strong>：Kanto引用了一个随机对照实验：16位资深工程师在有/无AI辅助下做任务，用AI的人实际慢了19%，但自我感知快了20%。结论是AI的及时反馈造成了“生产力安慰剂”，资深专家高度优化的路径被AI的泛化建议干扰，而初学者却因AI填补知识空白而获得显著提升。Kanto认为，初学者的“无知”在AI时代可能从劣势转为优势。</p>
-</li>
-<li>
-<p><strong>未来大学的核心：社交、信任与批判性思维</strong>：三位嘉宾都认同马斯克的观点——未来大学的核心是社交，但给出了更复杂的解读。Alfred强调深度一对一的社交与建立信任的能力是“不可被替代的亮点”。Kanto认为大学的本质是“评估”和“筛选”，而AI时代留给人的核心能力是“价值判断”（Choosing，而非Deciding）。Alfred则从哲学课中悟到，批判性思维和“我是谁”的探索，是AI难以触及的领域。</p>
-</li>
-</ol>
-<h3>独家细节</h3>
-<ol>
-<li>
-<p><strong>“施天涛替身”</strong>：Alfred为了通过公司法考试，将教科书的全部内容“喂”给AI，并将其命名为教授“施天涛替身”，通过多轮对话模拟与教授本人的学术讨论。这个极具画面感的私人故事，生动展示了学生如何创造性地将AI转化为“个性化导师”。</p>
-</li>
-<li>
-<p><strong>“降智”与“AI驱虫”</strong>：Alfred提到，在老师最抵触AI的时期，学生为了通过AI反作弊检测，会花时间“让代码看上去不要那么AI”，比如刻意制造语法错误或错别字。这种学生与检测工具之间的“猫鼠游戏”，揭示了早期AI使用中一种荒诞又真实的场景。</p>
-</li>
-<li>
-<p><strong>没有Cloud的两天是“难受至极”的体验</strong>：Kanto讲述了自己购买200美元Max计划后，Cloud额度在周六用完，需要等到下周二才能重置。在那两天里，他“完全不知道该怎么干活了”、“感觉不知道该干嘛”。这种极度依赖引发的焦虑感，比“上瘾”更具体，直接映射了AI工具对大脑工作流的深度嵌入。</p>
-</li>
-<li>
-<p><strong>法学院结课时的“Definitely yes”</strong>：Alfred描述那位资深白人律师时，用“娓娓道来”来形容他平时的和善，却在AI问题上“话没讲完就打断”，斩钉截铁给出肯定答案。这个细节不仅冲击了Alfred，也极具说服力地展示了行业内部对颠覆性变革的快速确认。</p>
-</li>
-<li>
-<p><strong>读哲学后的“恍惚”与解构</strong>：Alfred在分享自己上西方近代哲学课（读《第一哲学沉思录》）后的感受时，用了“整个人是有点恍惚的”来形容信念被解构的瞬间。他认为这种“解构”并非导向虚无主义，而是让他摸到了批判性思维的边缘，并与AI难以替代的“瞬间”产生了共鸣。这种极具私人性的精神顿悟，是公共讨论中难以获取的。</p>
-</li>
-<li>
-<p><strong>用AI做音乐、写哲学</strong>：Kanto除了编程，还会用Suno做自己创业公司网站的主题曲，并感叹Suno V5对风格识别的准确性。同时，他在回答“人生目标”时，明确表示他在探寻“什么是一个好人”这种形而上概念，并认为“文科通识教育是培养美德”。这些细节完整塑造了一个技术工具与人文思考并存的个体形象。</p>
-</li>
-</ol>
-</div>
-<hr/>
-<p class="transcript-line"><span class="time"><strong>[00:00:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你觉得你有多少作业或者论文是AI帮你写的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:04]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得是99%。</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>2022年11月30日，ChatGPT上线那天，在我们本期访谈中出现的三位名校生，jack在NYU读大3，他在帮一位教授做科研项目。Alfred和kanto，一个在清华的法学院，一个在NYU的应用心理学，刚刚开始他们大学的第一个学期。三年多过去了，在我们这期节目播出的前后，他们正在陆续从大学毕业。他们身上有一个共同点，就是整个的大学生涯都是跟AI一起度过的，也是人类历史上第一批和生成式AI同时长大的学生。所以我很好奇，在他们的眼里大学是什么样子？</p>
-<p class="transcript-line"><span class="time"><strong>[00:00:56]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当我的话还没有讲完，他就立刻打断我，yes, ChatGPT. 类似的科技会对至少法律的初级的应届生带来的各种各样的冲击。我就意识到说OK秉持着打不过就加入我的心态，所以就开始去积极的拥抱AI不避讳的讲。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:12]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我上大学的目的非常的功利，我就是为了一个学历。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:15]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>现在基本上有任何作业或者是任何课题，任何内容，我都会先问一下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>AI你会有一种AI上瘾的感觉吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:23]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>这个必须得有，就是疯狂上瘾。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:25]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比短视频会更上瘾。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:26]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我觉得是的，因为我没有任何一天是不用AI的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>如果我带着现在的知识回到大一的时候，我肯定会想拼了命的去社交。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:33]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我已经想不到任何没有AI参与的作业了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:01:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>马斯克最近说未来大学的核心就是社交，因为知识会过时，学历会失效。但当我们真的把这个问题抛给三位跟AI一起成长且重度使用AI的大学生时，他们的答案比马斯克更复杂，也更扎心。欢迎收听硅谷101，我是红军。这集我们就来聊一聊AI时代在名校学生的眼里，大学还剩下什么？今天跟我在一起的也是三位大学生，要不要大家自我介绍一下？童宇，不然从你先来。好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>大家好，我叫林同伟。Alf在清华大学之前在校内承担清华大学的学生创业协会副主席，并且也在manner做过agent产品的实习。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>很高兴认识大家。彤宇您是学法律的对吧？</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:33]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对的，我本科学的是法学专业，但是之后就开始去minor和CA相关的方向，并且自学了很多的相关的CS和agent engineer相关的一些比较hard court的技能。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你是今年毕业对不对？对对对，OK, 克兰特是我们播客的老朋友了也跟听众简单介绍一下你自己。</p>
-<p class="transcript-line"><span class="time"><strong>[00:02:53]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>Hello大家好，我叫克兰特侯泰宇。我刚刚从纽约大学毕业，我的本科学位是应用心理学，我主要主攻的是神经科学和临床心理学。对我现在是一名创业者，刚刚毕业。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>欢迎格兰特回来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:08]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>Jack hello大家好，我是jack饶杰武。本科在纽约大学读的是数据科学的，主修硕士在哥伦比亚大学读的是管理科学与工程。之前也有一些在AI公司，像在minus实习的经历。去年底刚毕业，最近也在创业，算是AI创业者。</p>
-<p class="transcript-line"><span class="time"><strong>[00:03:28]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我注意到大家学的专业都各不一样。比如说像Alfred他是学法律的，jack是学数据科学跟管理学的，plan to是学心理学的。但是大家其实现在也都在用AI做编程类的东西。大家正好在进入大学的时候，又是ChatGPT刚刚出来的那一年。其实从你们开始上大学的时候，AI就已经是你们生活跟学习中的一部分了。我对Alfred非常感兴趣，因为你的专业是法律，就是你是一个标准的文科课程。然后现在首先是你也是一个AI的重度使用者，其次是你自己也会用AI去学编程。</p>
-<p class="transcript-line"><span class="time"><strong>[00:04:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，其实当时来到清华大学，虽然学的是法律，但我始终记得我的个人文书personal statement当中就写说为什么选择清华？因为我是希望可以在下一波浪潮来的时候，是lead the wave，就是引领这个浪潮，或者说在浪潮上面冲浪，而不是被浪潮淹过去的那群人。虽然我学的是法律，但其实我的老本行学的特别不好，基本上大一有空的时候，我就去辅修计算机相关的课程。大概二年底二三年初的时候，我们就看到ChatGPT出现，它真的太神奇了。他再去完成特定的一些法律，不论是法律条款的分析，或者是这种文书的撰写，比我好太多了。我看到的一个未来是两三年后我毕业了。那个时候AI肯定已经比现在更强大了。而那个时候的我可能跟现在的水平差不多，也不会好到哪里去。那我要承担什么样的一个角色？我还会被需要吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:03]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以你一开始就觉得等你毕业的时候，你学到的法律知识可能你干不过ai对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:08]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>而这件事情是通过什么样的一个方式被确认的呢？我们有一位律师，他是在美国的一个律所担任合伙人，担了十几年专攻并购这个方向的。他是一个非常好的典型的美国白人的那种老爷爷，为人非常和善，他上课的时候也非常的娓娓道来。但有一次在他的那门课结课的时候，我就问他一个问题。那时候应该是二三年中的时候，我说rose PH他的名字，你会觉得说ChatGPT会对未来的junior律师以及paralegal这些职业带来很大的冲击吗？当我的话还没有讲完，他就立刻打断我，definitely yes.</p>
-<p class="transcript-line"><span class="time"><strong>[00:05:49]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>他是这么回答我的他就开始阐释说为什么他认为ChatGPT类似的科技会对至少法律的初级的应届生带来了各种各样的冲击。其实那个时候我就很笃定，我所看到的未来不仅仅是只有我一个人推敲出来的。而是说这也是一个拥有几十年资深的行业专家，他所看到的一个未来。我就意识到说OK秉持着打不过就加入的这样的一个心态，所以就开始去积极的拥抱ai当时我觉得我做的一个至少到现在最正确的一个投资，就是我坚持每个月花二十多美金去用HPT。其实在当下是一个非常不合理的存在。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对学生来说还是。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>非常贵的对对，所以当时就开始每天跟HHP泡在一起。</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你用它干嘛？</p>
-<p class="transcript-line"><span class="time"><strong>[00:06:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我其实用它做了件很有意思的事情，因为我觉得打不过就要加入，但你加入你要先了解他，你了解他不能只了解他的，比如说行业概览，它的一些overview。你要从最fundamental的或者说最基本的理论去了解AI是怎么被构建的。它为什么经过这一系列的迭代之后，变成了我们现在看到的样子？为什么17年18年的AI和现在2223年的AI虽然我们都在讨论NAI但是对用户的感知和行业实际的应用是不一样的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:07:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当时我就带着各种各样的问题，就用ChatGPT去学ai当时我请他帮我去规划我的学习路线，同时把我的知识背景。因为虽然我自己辅修了很多相关的课程，无论是在B站还是说在youtube上面有stanford和MIT的开放课程。但是我在学习那些开放课程的时候，不懂的地方我会实际去请教HPT。我当时就感受到他对于教育也是一个很大的冲击。说句实话，我在本科上学的时候，很多老师他们非常厉害在科研上面。但是在教学上面很多时候我会发现他们可能不是那么擅长教一会一个事情，但是HHPD不一样，它就像是一个非常了解你，也知道你现在的水平，因材施教，循循善诱的一个老师。我会很明显的感受到，这比我去学校里面直接去选择一门完整的一个学期的课程，它能更快加速我去学习这个领域的整个进程。</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是你的辅修，你觉得有多少是从老师那里获得的？有多少是从网上的公开课加AI工具获得的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:08:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我觉得这个比例其实是30来自于课程，70来自于与AI的对话，以及最关键的就是基于项目的实践及复盘。30%是什么？就是你必须知其然。Python的语法是什么？这些编程的最基础的一些know how是什么？包括计算机的一些基础的原理，这些我会理解说是学一个学科领域的common sense，不一定是那种非常高深晦涩的理论，但是它构建了你对一个学科的基本认知。我觉得这很大程度上来自于不论是教材还是公开课，以及我在学校里面take的课程。但是更应用一点，70%我觉得还是来自于一方面跟ChatGPT多轮的对话，非常深度的交流，一轮比一轮还要深。同时一个更关键的来自于自己去做项目，并且基于项目边做边学，做完之后再去复盘。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你做了多少个项目。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:06]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>五六个都有了。我还记得当时第一个做的项目还是在手写代码，偶尔会请AI帮我去抵个bug，或者是说请他帮我去写一段具体的代码。到现在已经是我基本上可以完全不用看代码，全权的交给AI帮我去执行。真的就像是一个程序员。我做的每个项目当中我都可以很明显的感受到，至少在coding这个领域，AI它能力上的演化，每一次感知可能都来自于这个项目做了多久，它的完成度有多高，它最后带来的经济价值有多大而决定的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你刚刚提到的是你的辅修课程，我好奇对你的主修课程来说，就是法律，你会有多大程度上去用到ai我的天哪。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这个比例其实是非常高的。我永远记得二三年秋季那个学期，那是我第一次拿到4.0满级的学期。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>拿了满分。厉害。</p>
-<p class="transcript-line"><span class="time"><strong>[00:09:58]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，因为我其实学的很烂，你可以看到我的心思根本不在法律上面。但是在一些专业硬课上面，比如说什么公司法、宪法、普通法这些，我其实当时很大程度上靠的是AI帮我去复习。我们当时在学英美法的case law，我就把我case law所有的课件丢给他。我就跟他讲说想象你是老师你会怎么出题，他就真的给我出了两三道题。然后那个时候因为刚好也是GBTS出来的时候，所以你就可以专门去把所有的context封装在一个folder里面。你就可以在这个photos里面跟他一来一往的对话。通过这样的方式，它确实加速了我在那个时候去吸收这一门科目的效率。</p>
-<p class="transcript-line"><span class="time"><strong>[00:10:38]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当时我在学公司法的时候，还做了一个很有意思的尝试。就是我们把我们的教科书，也就是我们的上课老师，同时也教科书的作者，他的那本著作全部喂给AI虽然那个时候context window还是非常有限的。这位老师叫施天涛，施老师也是一名非常德高望重，在公司法里面的学者兼教授。我就把这个GPDS命名为施天涛替身，然后我就开始跟他对话。因为我那个时候公司法其实学的不是很好。但是就是通过这样跟他对话的过程当中，我就get到了他针对这门学科的一些他的学术的一些观点和重点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>也帮助我可能今天在考试的时候，因为其实在法学的考试它不是客观题，它更多是主观论述题。你怎么去把你的this is给撑起来，你的reasoning是什么？你的支撑的法理是什么？再对应到具体的法条，这个整个论述的链条其实就是我在和AI的一对一的沟通当中，就帮助我更快的理解这个领域最精华的方法论以及知识。虽然我现在已经离二三年的那个秋季学期很远了，但是我依旧觉得我有用到AI去辅助我学习的那两门课程里面的一些关键知识，到现在依旧是在我脑子当中比较浅层，可以去。调用的部分，这就意味着说可能还学的还不错。</p>
-<p class="transcript-line"><span class="time"><strong>[00:11:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个经历也很有意思。你们考试是现场论述，还是说可以用AI交作业来完成？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:02]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，那个时候其实非常的原始，我们还是要出现在教室，老师会发给你考试用的答题卷，你得用笔去写。</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>现在的考试形式有变化吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:12:14]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我已经好久没有考试了，我觉得是这样的。确实我也会看到至少在国内的大学，包括清华，有针对作业考核方式去做到一些调整。尤其是我刚开始在清华学python，那个时候老师其实非常抵触用AI去写的代码。那个时候的学生在交作业的时候，他们大部分都会用AI去写代码。但是那个时候学生其实很需要的一个工具是什么？就是让你的代码看去不要那么AI。所以他们可能花了不少时间在让这个AI看上去比较笨一点，或者说有一些type，有些错别字，甚至可以去用到当时很多这种AI驱虫的工具。但是到现在我所看到的一个转向，就是越来越多的学科其实是积极鼓励的去使用AI甚至在一些考核的关键方式当中去用AI。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:07]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个变化是在计算机系发生的，还是在法律系发生的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>在法律系现在我没有看到一个很明确的转变，但我在计算机系确实不会那么严苛的去限制你。至少不像当时有可能你做了，你就是学术欺诈，你就会被挂的这样的一个非常可怕的一个后果。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以老师也是有转变的这两年对我。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:30]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>可以很明显的感受到，在国内这两年老师对A的态度，其实从原本的漠不关心，持稍微的保守，甚至有点负面的态度，到现在非常积极去拥抱开放的态度。</p>
-<p class="transcript-line"><span class="time"><strong>[00:13:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我好奇如果大家比如说代码都是用AI写的，然后老师出一个题，大家都可以写出一手漂亮的代码，反正也都是用工具。你觉得现在整个计算机它再去评估学生的成绩跟评估一个学生他掌握的怎么样，评估标准会发生哪些变化吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:00]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>至少站在现在这个节点，再去以老的old school的方式评判一个学生，很明显已经和这个时代脱节了。我们急需一套全新的评估体系。我们在训练AI其实会教出一个好学生，我觉得有些时候异曲同工之妙。比如说我们今天的AI的能力的提升，很多时候是基于benchmark的牵引的。至少到现在，虽然很多的AI模型在benchmark上面有非常好的表现，但在实际的一些更开放的环境的任务上面，他做的一塌糊涂。用人类的语言去理解，就是他可能是一个考试成绩非常高的一个学生。但是你把它丢到一个完全开放的环境当中去解决一些实际的问题，它就会碰到很大的挫折。也会让我思考在大学阶段它的价值是什么？如果我们不去思考这个问题，我们很难去牵引出我们这个评估体系和所谓的价值指标。</p>
-<p class="transcript-line"><span class="time"><strong>[00:14:52]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>曾经的大学有两个价值共同存在。一个价值就是知道我是谁，我的热情在于哪里，我要去向哪里。这些非常基础的一些大问题。同时也要承载一个，更重要的就是你要成为一个有价值的人。这个有价值是说你的壁垒，你的专项知识，你的技能。这些可能当你在社会被招聘的时候，能帮你养家糊口，能帮你赚到钱的。这些技能同时承载着一个是对个人而言的价值，一个是对社会而言的价值。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:21]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>但是我很明显的感受到，在我所感受到大学就是会更着重的去强调后者。甚至在清华当中大家更多的去思考，不是我是谁？我究竟想要的是什么？我擅长什么？我不擅长什么？我的偏好是什么？这些可能很多人就算大学毕业的那一刻，站在领奖台上，他问这些问题，他可能没有办法有一个很明确的答案。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:45]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得很多人活了一辈子都没活明白这个问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:15:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以从某种程度上来讲，我太着重于后者的情况之下，你会发现说后者这套体系已经被轻视了。因为我们以为我们在大学里面所获得的这些有价值的技能，其实AI做的比我们好，它甚至比我们更便宜，24小时都在线。尤其是针对曾经的这种接收信息、去处理信息，去输出信息的这些知识工作者来讲，是更为致命的。对应的行业就除了刚刚讲的程序员、法律、金融等等等等。因为我在大学的当中，我很幸运的是我在北大上一门课有点类似西方的这种博雅教育，去训练一个人的批判性思考的。从此之后开始了我在选本科课程的时候，我刻意会去避开一些记忆性的东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>举几个例子，什么是记忆性的课程？什么是批判性思维的课程？</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>比如说记忆性的课程，以法学院的角度来看的话，就是证券法在资本市场的实物应用。再比如说国际贸易仲裁。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>实战性的课程跟使用离得特别近的课程。</p>
-<p class="transcript-line"><span class="time"><strong>[00:16:48]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对对对，也包括一些比较专业的一些专业课。比如说国际法、贸易法这些很明显就说你学出来你肯定会有对口的专业，他甚至可以拿到不错的薪资。如果你是要在这个行业里面去深耕的话，但是我可能在学本科的教育的时候，我刻意去避开那些我不感兴趣的，而把更多的精力投入到一些更注重于培养有批判性思考的课程。比如说法学院开设的一门课叫做西方法律思想史，还有法理学、宪法学。</p>
-<p class="transcript-line"><span class="time"><strong>[00:17:17]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>在法学院之外，很幸运的是我选上了门课，并且非常努力的上完了一门课，是清华大学新雅书院的西方近代哲学。这整门课程其实就在讨论一本书，叫做第一哲学沉思录。我记得我实际阅读这份原著的时候，我读完之后我整个人是有点恍惚的。因为你会发现说你所认为的世界可能不是你所认为的世界。这就意味着说你开始带一种批判性的角度去审视你周围的所有事情，而在接触的第一瞬间的时候，对个人的信念是解构的。但是这并不是意味着直接导向一种虚无主义，而更像是说你在对所有的事物开始去解构，开始都认为是无意，开始都认为是可被怀疑的时候，你至少会发现说有一些事情它是始终存在的。当我摸到那个瞬间的时候，其实我多多少少会感受到这个瞬间其实很难被AI替代的，也慢慢摸到了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:13]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>可能我们之前一直在素质教育强调的批判性思考这样的一个关键素养的边缘。当我有了这样的意识，去选择我的课程，去选择我的读物，去选择我怎么和这个世界交互的时候，我会发现说感觉不是继续那么的迷茫随波逐流。感觉不是说随着AI能力的不断迭代，我可能很有可能在社会上无立足之地的这样一种感觉。</p>
-<p class="transcript-line"><span class="time"><strong>[00:18:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>就像我刚刚讲的，我觉得大学有两个重要的价值。我在那个当下我触碰到了第一者的价值。而从那个时候它就像是一个零开始慢慢的升一升二再升三让我在剩下的这段时间当中，不断的去触碰第一层价值，就是我是谁？我为什么在这里？我要去向哪儿？我喜欢什么？我不喜欢什么，我擅长什么？这些问对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个就是哲学的魅力，很有意思。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:03]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>所以我觉得现在的至少我所经历过的本科的评价体系，我认为在下一个时代是需要被重构的。他更应该去承担一个对于学生本能潜能探索的一个场所。在这个衡量的体系当中，你能不能可以和AI很好的共存，去解决问题，是一个很重要的指标之一。不是你用不用AI已经不讨论这个问题了。而是说在不得不用AI的情况之下，你能不能把AI用好，以及真的是解决你想要解决或者说社会需要去解决的这样的一个问题。</p>
-<p class="transcript-line"><span class="time"><strong>[00:19:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>特别好，对一下，把我们的博客讨论深度升级了很多。因为刚刚其实你提到在你刚刚进入法学院的时候，你就跟资深的前辈问了，未来一个junior的律师会不会被AI冲击到？他给你的答案是一定会，你想去知道被冲击的这个工具是什么。然后你去学了AI的这门课，然后你现在也学了编程。但是其实我们从现在的这个节点来看，初级的程序员也是会被AI冲击的很大的这样的一群人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>同时你刚刚也提到了，在整个大学的过程中，可能工具它也不是最重要的，学到了什么实用性的东西它也不是最重要的。你觉得清华大学给你最重要的财富是什么？所有你的这些职位或者说一个个的任务，它都是可以被替代的那你不可以被替代的点是什么？你觉得你有想清楚这个问题吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:32]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得首先我并不认为任何人是不可被替代的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者说你独特的点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:20:38]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我非常感恩我的母校，虽然我还没毕业，我觉得有两个点。第一个点就是绝佳的环境，就是这种同才。第二个点就是极佳的师资，第一点就是在于说你的同才。当这些五湖四海不同专业的同学聚在一起的时候，你们可能是因为兴趣而聚在一起。跟这些人交永远是一种享受，你永远能让他们学到很多东西，尤其是当我大一刚进来的时候，我高中的时候我是全校的前第一二名，但我一进来清华，我立刻变成了后50%。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:11]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>当时我就思考说我是不是不应该在这边，我就像是一个垃圾一样在这边。但其实转变一下心态，最大财富。其实你的同学他们虽然比你优秀，但这也意味着说他们也可以是你的朋友，亦是你的老师。我觉得这对我个人来讲是一个很宝贵的财富。</p>
-<p class="transcript-line"><span class="time"><strong>[00:21:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第二点就是老师在进化当中，我遇到几个很关键的老师，我会经常的跟他们用office一对一的去交流很多事情。这种程度上跟同学的学习又不一样的点是当一个有学科知识积累，有一定的社会阅历经验的人，跟你去交流一些事情的时候，它能让你提前的去看到一些事情，并且避免踩到一些不必要踩的坑。我觉得不可被替代，或者说我一个长处，一个亮点是什么？我觉得更关键的一点就是这种people connection，你怎么去建立信任。在这个当下，当其他的技能开始褪色，显得没那么被不可替代的时候，建立信任并且去说服他人的这种能力，我觉得是更显得重要的。因为这样才能更好的去最大化你到了一个新环境后，你所获得的东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你这个也让我想起了最近马斯克在接受访谈的时候，他说他觉得未来大学的很多知识会过时，然后学历失效基本上就是一个趋势。未来其实教育的核心就是要培养AI无法复制的特质，比如说好奇心、创造力、批判性思维。他甚至还说未来大学就是社交，我觉得其实也挺。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:39]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>有道理的对对，如果我带着现在的知识回到大一的时候，我肯定会想拼了命的去社交。这种社交并不是意味着说每天花天酒地的去泡吧儿，去参加各种各样的活动，而是说我会期待有更多的一对一的深度交流。</p>
-<p class="transcript-line"><span class="time"><strong>[00:22:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我觉得其实你已经做的很好了，至少其实你会有意识的去跟导师约one one。说到社交，接下来我要call一下clan to了。我记得我们第一次认识，其实是你当时从纽约来湾区做一些拜访。很快格兰特介绍了很多同学给我们认识。然后我们当时是一起录了一期播客，就是我们上一次讲大学生如何使用AI的博客。</p>
-<p class="transcript-line"><span class="time"><strong>[00:23:23]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我知道在这个过程中，克兰托跟硅谷的非常多的创业公司的founders，包括投资人是长期在保持联系的。同时他也一直在我们的选题会里面，他会给我们提供非常多好的想法。然后他用过的好的工具，包括很多行业的进展。然后我同时知道在这个过程中，你也在很多的公司实习，自己也在做agent。基本上我觉得我认识了很多非常年轻的air founders，他都是非常熟的。而且每次我们提到一个工具的时候，他都已经使用了。所以克兰托你现在大学的一个状态，你觉得你有多少的时间是在专注于自己本身的课程，有多少的时间是在自己做agent的研究或者社交。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:06]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>其实大部分时间更多的不是社交，也不是在完成课程，更多是在做我自己想做的事情。它其实是在学校之外的。刚才马斯克的那个观点就是大学就是社交，这句话出现在我大学申请的文书里。因为我有跟NY有讲，我说我认为上大学对我的最重要的目的就是社交。</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:22]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>怎么理解你的这个社交？</p>
-<p class="transcript-line"><span class="time"><strong>[00:24:24]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>因为我认为环境是非常影响一个人如何学习，以及一个人如何去进行社交，所以我选择了纽约大学。我最开始其实是想考虑多伦敦大学，因为jeff hendon他在那边当教授，但后来我了解到他也不是经常教课，所以他的学生杨丽坤就在纽约大学当教授。所以我就选择了jeffrey hinton的major。然后以及杨丽坤现在所在的大学，平时会去旁听他的deeply的这个课程。但是很反差点在于当我来到NYA的时候，并且在我使用GPT的过程中，我依照其实这种拆包的形式，这种所谓的AI早就已经出现了。比如说大家耳熟能详，它可能是差不多在GPT出现的11年前就已经出现了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:01]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>但为什么GPT感觉比思域强那么多呢？我觉得本质上来说，思域的底层逻辑它还是先识别意图，然后再给你匹配到一个预设的执行路径中。但GPT底层逻辑是不一样的。因为大家如果了解transformer，GPT的这个最后一个T就是transformer的意思。GPT的这个底层架构，它其实在一个概率分布上做对下一个token的预测。也就意味着它的训练数据几乎覆盖过人类写过的所有东西，也就意味着任何话他都可以接。所以他的能力边界并不是工程师的设计，而完全是人类书写的一种总和。所以这种不可验证性，这种对于开放问题的解答，让我意识到我必须要深度去学习什么是AI我必须要把我更多时间花在跟AI相处上了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:25:43]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>可能了解我的同学或者说我在NYU的同学们，他们应该知道，平时我基本上上课时间都是在看论文，或者说在做自己的产品。只有很少的一部分时间去学课上的内容。因为就像我说过的，课上的内容它也是被预设好的，因为它的目的是做一个标准化的教，但并不是为每个人个性化而设计。但我觉得在AI时代非常重要的一个点就是个性化的学习。每个人可以把AI当成自己的老师。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:08]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对你觉得你在大学的目标是什么？就是因为你刚刚提到你上课的时候在看论文，比如说你的本职的专业，像应用心理学学得好不好，这个事情对你来说重要吗？还是说你对自己的大学就是你有一种更加清晰的规划。因为你刚刚说了，你给学校的申请文书，就是说你去NYU就是为了社交。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:28]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>对的，不避讳的讲，我上大学的目的非常的功利。因为我觉得我就是为了一个学历，而且我也并不觉得AI时代学历会消失。我觉得这个问题被大家经常讨论，而且网络上有很多种说法，一种说法说学历会随着AI的普及贬值，因为知识和技能可以被替代。然后另一种人就会讲OK学历永远不会被贬值，因为它代表的是人的质量，而非技能的存量。但是我觉得这两种观点他都抓住的只是一部分真相，他并没有说清楚背后的结构性逻辑。</p>
-<p class="transcript-line"><span class="time"><strong>[00:26:57]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>因为我觉得想回答清楚这个问题，你必须要先搞清楚一件事情，就是学历到底是什么。我认为学历它不只是你学会了什么的证明，它是一种社会信号，他在向市场传递OK这个人可以被信任。我觉得教育本身也是一样的，他不是在让你相信你学会了什么东西，而是让社会相信你学会了什么东西，让社会相信OK这个人可以被委以重任。所以对于我来讲，学历不是个知识证明，它是一个必须有的信任的凭证。但是可能很多人讲，有很多反例，对吧？就是很多人skip他可能跳过了。大学也获得了很好的成就。我觉得这是一种幸存者偏差。因为教育的本质对我来讲，如果用一个词概括就是评估，或者说我想要在大学里学习的能力。抽象来讲，我认为就想学习什么是评估。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>怎么做好评估。这个很有意思。</p>
-<p class="transcript-line"><span class="time"><strong>[00:27:44]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>对，因为评估本质上是一种价值判断。而在AI时代，大量的执行类的工作，执行类的流程已经被AI替代掉了，那剩给人的就只有评估了。但如果大家反观历史上的各类学校，历史上第一个学校应该是苏美尔那个时候做的一个叫泥板学校。他们的所有目的都是很功利的，都是为了一些外部奖励的验证。比如说我要培养出什么样的人才，我要培养出什么样的工匠，我要培养出会使用机器的人。在工业革命时代有一个学校，就是工业学校，就专门培养出那些可以使用机器人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:16]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我觉得不管在任何时代能够长久保留下来的教育体系以及教育的制度，都是跟筛选、跟评估、跟人才高度相关的。所以对于我来讲，获得一个文凭，获得一个社会对我的认可是蛮重要的。在你对未来有高度不确定性的情况下。</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:34]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>既然你说到了你上大学就是为了这个文凭，那就代表其实你已经比较清楚自己想做的事情是什么了。那对于你的人生而言，比较特定的一个目标是什么？然后你是怎么样去达到你的这个目标的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:28:48]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我觉得我的人生目标现在没有一个非常具体的。因为我非常喜欢西方哲学，不管是AI时代还是科技时代，我认为virtue美德这个事情都非常重要。我对美的没有定义，我特别想追求的到底什么是美德，到底什么是美，到底什么是德，到底什么是好在AI时代我不知道大家会不会觉得我们对于很多的技术主义，很多人是很乐观的。但我总感觉我们应该居安思危，我们应该保持足够的警惕性。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:15]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我觉得文科通识教育的意义就是培养人的美德，而非只是单纯的计算。因为我觉得只有人清楚的知道什么是好的，以及什么是坏的，才能够更好的驾驭AI技术。所以如果你问我活着的意义，其实我是非常想探寻这种所谓形而上的概念，到底什么是一个好人，我们该如何成为一个好人？但我始终没有答案，因为我觉得这种东西你很难有答案。因为所谓好，它是一个极致的概念，就好像柏拉图所说的，它在可知世界，它是一个极致的概念，它是抽象的，你也看不到它，但这并不意味着我们就不应该去追求它。虽不能至，心向往之。所以我觉得可能我活着的意义就是想去追寻这种真理的答案。</p>
-<p class="transcript-line"><span class="time"><strong>[00:29:54]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，所以我稍微把我们的话题从这种抽象的哲学拉回到现实一点点。在你自己学应用心理学的过程中，你觉得你现在的目标是，比如说以最小的时间让你得一个高分，还是说以最小的时间他能学到东西就行。然后你愿意把更多的时间花在对AI、对哲学的这些探索上。</p>
-<p class="transcript-line"><span class="time"><strong>[00:30:17]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我认为一定是后者。当然我讲的话非常有偏见，但我认为所有的学生都应该花大量的时间使用AI，体验AI，跟AI对话，去寻找到底你喜欢什么，到底你想干什么，或者说到底要不要上大学。因为我自己是一个好奇心极其旺盛的人。当我把所有的精力花在跟AI对话，跟AI去一起体验一些事情，跟AI去探索我人生的目的的时候，我觉得这个太过于值得了。我在大学里面做了非常多的，不管是创业产品还是实习，我觉得本质上是一种试错。我特别喜欢一本书叫design your life，是stanford的一个教授写的。我觉得里面有一个概念非常影响我，就是你不要为自己的中长期目标做一个强预设。更说的是你在短期要不断的做出大量的尝试，然后知道自己想要什么。</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>在2025年我们在聊这样的一个话题的时候，我自己的感受是那个时候大家其实还集中在我们要不要用AI教授的观点是什么。但是我觉得到今年就是2026年了，现在大家所有人都能感受到，一个是AI他的能力在大幅度的提升，他能做的事情远远比我们想象中做的更多更好。然后我相信学校在这个层面上，就克兰to其实我们两个也讨论过很多跟教育相关的选题，他们也有很多的新的行动。就比如说有一些学校在积极的拥抱ai你觉得整体上从你接触到的你的这些教授给你的反馈来看，他们在这一年的过程中，甚至在今年刚刚开年，他们的改变大吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:31:46]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我认为两极分化非常严重。首先我的专业课apply psychology里面有一门课是必修，你要去写一个论文。在我毕业的那一天，最后一节课老师给我们所有人发了一张贴纸，然后上面的中心的贴纸就是不要使用GPT，我觉得特别搞笑。就是反差的点就在于我的另外一门课，这门课的内容是教你如何去做一个网站。我上课的第一天，老师跟我讲说，抛弃你们之前所有的coding软件，你们要开始使用core code了，你们要开始使用rap，你们要开始使用lovable。然后我觉得这老师太帅了，这才是我想上的课。就是你应该教学生如何能够跟进时代最新的工具该如何去使用，而不是一味的去限制学生对工具使用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:31]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>刚才可能有人提到，到底人最强的能力是不是使用工具能力？我认为不是。因为工具它一定会不断的进化的。我觉得持续我们的竞争力还是来自于你的价值判断能力。</p>
-<p class="transcript-line"><span class="time"><strong>[00:32:42]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>这里我还是想说的，周四wom他是一个逃离纳粹德国的一个犹太人，他后来在MIT做CS professor，他做了一个产品叫做eliza。这个eliza应该是目前学术界第一个chat bott。他在写论文的时候，他提出来一个很重要的观点在于，他说我们要区分两件事情，一件事情叫做决策，一件事情叫做选择。决策英文叫deciding。Deciding的definition是有标准答案的推理过程，也就是我给定一个条件，然后按规则推导。比如说下棋，比如说诊断一些病，然后计算出来一个最短路径。而这些the deciding的任务都是机器人可以做的，甚至可以比人做的更好。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:19]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>但是Joseph他认为choosing选择，他指的就是在没有客观标准的情况下依然要做出判断。他不是推导，它是一种取舍。而这些判断本身是无法被计算的。因为它根植于你的价值观，你的经历，甚至你对他人痛苦的一种感受能力。然后他举的例子就是法官去判刑了。就是你可以给机器输入案件和所有事实，但最后决定一个人的生死，决定一个人是不是要坐牢，还得交给人。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:44]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>所以我觉得也许在AI时代，老师不要去摒弃继续培养一个学生他的判断能力。判断能力本质上在教育学上，我觉得更像是一种元能力，一种meta skill。就好像你如何学习一样，这种技能本身是一种元的能力，经过任何时代，人的原动力是不会改变的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:33:59]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>但是你外面的包装纸是要改变的，就好比工具是要持续进化的。所以我在想，也许教育界甚至是可能从2026年开始，NYU就会有大量的老师去提倡你使用AI来解决问题。那很有可能你的考试题就不是以前的笔试了，可能是口试，或者说你的创作空间可能并不是在纸上了。你的创作空间可能是在你给AI chatbot的那个输入框上，你可能创作的是prom，创作的不是最后的一个文章。比如说NYU刚刚成立了一个新的学院，是主打推崇AI这个专业的。包括stanford，他们实际上把之前的很著名的一节就是coding ink改成了现在的web link，基本上都是在做出相应的改变的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:34:36]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我们刚刚讲到的，我觉得所有的在如何检测，大家掌握了一门课程没有，就是我们可以用到很多的AI但是我自己有一个感受是我觉得AI只是能够帮你放大自己的能力去快速完成一些任务。但是它并不会加速你的理解过程。我的这个加速指的是，比如说你花同样的时间阅读一整篇论文跟AI，快速的给你很多问题的答案。你的大脑其实在单位时间里面学习的东西是有限的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:09]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我其实有一个相反的观点，红军姐因为今天AI来了之后，我觉得第一件事情是信息爆炸了。我有大量的信息媒体要看，但人的认知带宽是有限的，所以AI可以帮我筛选出我该先看什么后看什么。甚至很多时候应该可以告诉我什么对我当前这个context是最有利的。可以先看这个其实是在辅助加速我理解的过程的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:35:31]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这点我同意它是在宽度上增加了，但是我说的是在一个特定问题的理解深度上。就比如说你学应用心理学的课程，你踏踏实实的把一个课件消化到。不管你用什么方法，你整个的大脑去消化跟理解它的深层的原理，你还是需要那个单位时间的，就是AI并不能帮你的大脑加速，它只能给你提供更好的资料。但是当你已经非常清楚自己的问题是什么，我就是要弄清楚这一个问题，而且是非常深度的弄清楚。我觉得这个AI是很难去加速的。因为是是你的大脑的处理速度，你就是得学。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是为什么我非常认同刚刚Alfred说的，博雅教育非常重要。我们对每一个事情，包括你对哲学、对法律，它的历史理解的深度跟它的由来，它非常重要。这个最后又反过来会决定你能把AI用到多深。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:27]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>挺有意思。对，这个像科学研究，因为你有一个明确的研究方向，然后你想把它做到更深，那现在显然AI在科研究上做的还是不够好的。我想设一个我自己用AI学习的不一样的方法。因为我觉得传统的教育其实更像是bottom up自底向上的，就是先打基础，然后再往上走。这个问题就是大多数人可能走到一半就迷失了，他不知道自己为什么要打基础，他不知道自己最终想走向什么地方。但是如果说我们回到刚才说那个点，AI能够直接给你答案的话，那其实你是有一个优势，就是你能够看到一个真实的锚点。</p>
-<p class="transcript-line"><span class="time"><strong>[00:36:58]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>一般我会怎么给这个AIR prop？第一个步骤是我先学习在这个问题上最顶级的人都怎么想的。比如说我想学习某一个概念的原理是什么？我可能会直接问AI，说这个概念一般你觉得谁解读会最厉害，然后以及它的发言人是谁？我先接触大量的顶级作品，训练我能够感知到好坏的差异，然后才开始动手。所以我觉得还是源自于评估，你得先给自己建立一个最高的评估标准，让你能够不断的见证更高水平的卓越，在这个基础上你再去进行深度的学习。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:28]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>如果你在生产能力还没有之前就已经有了鉴赏能力，你可能会对自己的产出极度不满意，而这种不满意会驱使你去持续迭代。但是问题就是你该怎么找到这个好的感知。我自己给自己的一个心智，就是你要找关键的区分点，而不是学全部。因为我觉得top down最大的陷阱就是你看见了顶点。你以为需要学顶点的所有东西，然后你就被信息量给压垮了。但真实的情况就是有顶点和次顶点之间，往往只有少数几个关键决策点是不同的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>能举个例子吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:37:58]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>比如说你想学习说的原理，我觉得传统路径就是你先学数学，然后你学什么linear algebra，学习machine learning。但我当时学习的时候，我让AI帮我组织一个最顶级的专家团。他可能组织的什么jeffrey enton、杨丽坤恩这些人，还有john my Candy帮我讲明白transformer它的原理都有哪些。然后我直接针对里面不懂的问题，我让他给我最好的定义，以及让他给我一个例子。对，这就是我想说的，就是你其实更多的关键区分点，不是你顺着一条别人给你预设好的路径，而是你直接顺着自己的感觉走。你的目的就是为了去理解那个答案。所以中间你哪块没理解，你就直接问他那个问题就可以了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:38:36]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>然后在问问题的过程中，我会做两个处理。一个是因为你得判断他给你答案是不是对的，所以一般我会让他上网搜索，让他给我一个可以验证的link。然后第二种方法就是我会去问真的人。比如说像这种transformer，我可能真的会自己上网查查。或者是我问一些我身边非常懂的朋友们，他们会给我一个科研中的奖励。所以我觉得就是你要先有一个顶点，这个顶点是专家们给你的，然后你去从中找到个性化你不懂的地方的这种关键区分点。然后不单问问题，利用网络以及利用你身边的你认为是专家的人，给你一个可验证的奖励，告诉你你应该是不是往前继续走。</p>
-<p class="transcript-line"><span class="time"><strong>[00:39:09]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>所以我觉得这样产生的学习路径跟正常路径是完全不同的。因为这项路径其实是一种教材设计者认为合理的路径。但逆向路径其实是更个性化，是你达到那个具体目标所需要的最短路径。</p>
-<p class="transcript-line"><span class="time"><strong>[00:39:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好的，聊到这里我想问一下jack，因为你跟Alfred还有kanto是不一样的。你是2020年入学的，你在XTP出现之前就已经开始学编程了。你能不能讲一下你最早是什么时候开始用上AI的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:39:38]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我其实是在22年底的时候就开始用AI因为那个时候我在帮纽约大学的教授做一个科研项目，涉及到做一个前端的网站出来。但是我当时是学数据科学的，数据科学的课程里面其实是没有交所谓的计算机科学相关的。当时正好GPT出来的时候非常惊艳，我就正好拿ChatGPT1块做这个所谓的网站出来。我记得很长一段时间都是ChatGPT去主导了唯一的AI工具，然后直到后面像cloud和perplexity这样的东西出来。</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>近期的话再用一些coding agent比较多。当然在前段时间可能用一些通用一些的，比如说像menus and jens mark。最近的话用cloud是最多的，包括像codex也会有。因为最近在做一些跟创业相关的，所以也会用一些更全栈，包括像设计类的会有接触到。</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>数据科学跟计算机感觉是最相关的一个行业了。那你的同学他们是用AI的比例高吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:37]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得是挺高的，但是他们可能使用的会比较单一，特别是如果你跟非数据科学或者是偏文科的一些同学来说，可能他们绝大多数还是在用ChatGPT会多一些。</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你觉得你有多少作业或者论文是AI帮你写的？</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得是99%。那1%.</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>不能完成的是什么？</p>
-<p class="transcript-line"><span class="time"><strong>[00:40:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>1%不能完成的，我觉得它不是完全不参与，而是就像我要录个presentation一样。那只能我来说AI可能未来连说话都能帮我顶了。但是现在来说的话，可能没有一个特别好的工具能做好这件事情。但是这个作业本体，我已经想不到任何没有AI参与的作业了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这个是从什么时候开始发生的？就是99%的作业都开始是AI写的了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:23]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得不是AI写的，就是AI会在其中有很大的占比。我觉得可能从22年底二三年初，当时就非常重的AI参与，我觉得实在是非常好用。可能是我的切入点比较合适。因为我当时做一些CS相关，就比如做过网站或者是做一些代码量比较大。他的现在基本上有任何作业或者是任何课题，任何内容，我都会先问一下AI看他想法怎么样。</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>老师或者你们的教授，他对学生用AI去交作业，他们是一个什么样的态度？</p>
-<p class="transcript-line"><span class="time"><strong>[00:41:55]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得肯定也是有一定的转变。像最开始其实是非常抵触这件事情的，直到最近一两个学期，可能很多教授也是会很接受，说你可以consult with LM，然后你最后为你的产出去负责。</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，会有教授用什么AI反作弊软件去监测。大家说你们不要用AI写论文写报告。</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:17]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实这个一直都有，比如说turning in这种，其实我觉得每个大学应该都算是标配。可能还有更多这种工具，可能之后会有一些更加细分或者更加好的这种AI监测的工具。但这个不会是一个让人完全不使用，或者是重新让人远离AI的这个趋势，可能只是为了更好的让人跟AI一起协作完成一个任务。</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:42]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说你觉得怎么样是一种更好的用AI的方式，你能举个例子吗？大家可能都会用AI去写作业，那AI写出来的作业水平也分好跟不好，这个怎么判断呢？</p>
-<p class="transcript-line"><span class="time"><strong>[00:42:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得作业可能分两种。有一种作业是可验证的作业。比如说你写一个数学题，这个就是有一个标准答案的那更多的任务是一种非可直接验证的。比如说写一个论文或者说写一个网站教授批改，他也不会说你这是对的，你这是错的。可能往往就是他说这个是比较好，或者这个比较差。</p>
-<p class="transcript-line"><span class="time"><strong>[00:43:14]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>如果我有这种作业，我会先问模型，这是我的课程，这是我的作业要求。你觉得我们应该从什么角度思考这个问题？先做一个作业的需求拆解，做完这些之后，我就大概知道我第一件事要做什么，第二件事要做什么。但如果有些课题是我比较熟悉的话，我可能就先开始自己的赛道。比如说之前有一些机器学习的课，可能写一些轻量的代码，那我很自然的我就会开google collab，再切换一些运行时去做好一些设定。</p>
-<p class="transcript-line"><span class="time"><strong>[00:43:44]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>但可能有一些任务，可能这个课程本身我自己不是特别了解，那我可能会更加大程度需要依赖AI去帮我把这些前序的东西都做得更好一些。但我觉得始终没有变的是在思考的过程当中，可能我之前会更愿意翻书或者上网自己搜。这些过程其实有些是没有把我变成一个更好学生的，他只是在花我的时间，AI它只是更快的把我把一些东西给索取到，我觉得这就是增加了我的效率。</p>
-<p class="transcript-line"><span class="time"><strong>[00:44:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以现在从你同学教的这种开放性任务水平的高低，包括作业成绩，包括论文成绩的高低来说，你觉得现在大家PK的是真正你的学术能力，你的底层思维，还是你用工具的能力。</p>
-<p class="transcript-line"><span class="time"><strong>[00:44:27]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我觉得现在还算是两者都有，就是看你对这个东西有没有一个价值判断的能力。可能我压根就没学这个课，我也不知道AI写出来是对还是不对，然后我就这样直接交了。大概率来说，这可能就不是一个特别好的产出。如果一个学生特别会用一个AI工具，再加上他对这个课程本身又很了解，那他大概率从AI产出的内容就已经是很可用了。如果他这样直接交上去，再把一些AIV给去掉，能过最后的AI的check的话，那可能交上去就是80分，甚至90分更高分。对我觉得这还是个综合能力。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以基础前提还是大家对自己学的课程的理解，对不对？对，理解深度就是你理解的深，不管你手写还是AI写都能写的更好。但是如果你不懂的话，其实你不知道AI给你的对不对，他可能是在胡说八道。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:16]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对，其实我觉得这也是AI一个现状。他可能会给你几个选择。举个例，他给你写个网站出来，他给你三个方案，甚至10个方案，各有各的好。这个时候如果你问，那你帮我挑一个，任何一个他都可能会说是好的方案。所以最后的价值判断还是会落到人身上。</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:35]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以现在有了AI以后，你用于自己学习跟思考的时间以及跟AI交互的时间会发生什么变化吗？就是你会把更多的学习跟思考的时间交给AI.</p>
-<p class="transcript-line"><span class="time"><strong>[00:45:46]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>不会留给我学习跟思考的时间，我觉得是更多了。因为我觉得之前有很多的时间都是浪费在了搜一些东西。它可能藏在互联网的深处，可能要花好长一段时间才能找到正确答案。但是有了AI可能很多事情我问他一下，他马上就能帮我找出来，找的现在肯定是越来越准。我觉得我在一些无关紧要的步骤上省掉的时间，我都可以拿来去跟她思考。甚至我可以跟AI交流做脑暴之类的，反而让我学习跟思考能力会更多的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，因为2026年了，整个AI工具进化的也很快。大家要不要各自讲一下，你们现在在用一些什么样的AI工具。然后你觉得从去年年底到今年以来，你觉得在整个AI的使用方式，甚至思维转变上，甚至是工具给你的冲击上，大家最受震撼的一点是什么？Jack你要不要先来？</p>
-<p class="transcript-line"><span class="time"><strong>[00:46:40]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>好，对我来说我自己最近用的比较多的工具模型层的话，可能就是像cloud和OpenAI，像codex的这些coding agent。我日常可能有很多时间是要去写代码的，做设计，比如说做一些动画啥的。我最近经常会用一个叫variance的一个工具，他就给你单独生成几个动画方案啥的，然后你可以直接把代码拿下来去沿用。</p>
-<p class="transcript-line"><span class="time"><strong>[00:47:06]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>还有一些像typeless，它是一个语音输入这么一个工具，我觉得非常好用，尤其是在wipe coding的一个场景下非常适用。因为很多时候我是没有办法一下子就很准确的像一个精准的prom那样，把一个需求一下写下来。往往我可能只是支支吾吾的把我大概想要的东西给说出来。但是如果是typeless在中间帮我做一层传递的话，他们往往把我想要的意图以书写上更规整的形式传到prom里面，给到AI我觉得这点非常好，我越使用它就越了解我，然后我的个性化什么的会变得越来越好。然后可能再往前用过比如说迪菲去做一些工作流，非常适用。而且我觉得他可能对一些探索场景会非常好。我之前会读一些论文，比如说在论文里面有一些架构，这个时候就可以拿Tiffany做些实验。</p>
-<p class="transcript-line"><span class="time"><strong>[00:47:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>啥的那Alfred.</p>
-<p class="transcript-line"><span class="time"><strong>[00:47:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我分成三大类，分别是chat bolt提效类以及long horizon agent。Chat bolt族最常用的是jm lad的网页应用，提效类有type list和request。我觉得typeless有一个很棒的一个点，就是比如说今天我在微信当中，我想要跟一个人回复一个比较长串的信息。当你按住在那边的之后，如果你说的不是那么的有结构性，它可以帮你把一个on structure to structure的过程，非常丝滑的融入到这个产品体验当中。</p>
-<p class="transcript-line"><span class="time"><strong>[00:48:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以它算是一个输入法，对不对？在手机跟电脑。上都可以用的一个语音输入法。就是以前我们跟电脑的交互都是直接打字的。现在我们可以跟他说一大段语音，然后他还会从我们的语音中挑重点，然后再来输入。所以他可以帮我们写邮件，写prompt的词。</p>
-<p class="transcript-line"><span class="time"><strong>[00:48:45]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>可能今天我说了很多内容，但是我知道我说的内容它是有非常多的冗余的口水词，甚至我说的时候它也不是那么的有重点。那types我觉得这个过程当中，它就像是一个桥梁，把你口头的表达以一个非常丝滑的方式转化成一个书面表达的一个形式。无论是写prompt写邮件。</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，太适合帮我去回邮件了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:08]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>第三个是long horizon agent，分别有三个。第一个是open cloud会作为我日常高频生活问题的处理。同时它也会是一个agent on strain layer，会去去调度其他的一些long horizon agent。那就分别是我要提到的第二个产品就是menus，主要是在做一些deep research和designing。最后就是call code，这也就是在进行一些软件开发的时候会用到的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你每个月大概会在这个AI产品上花多少钱？因为open class minus加上cloud这些都还挺贵的。我记得你刚刚说OpenAI一个月20刀，对学生来说就。</p>
-<p class="transcript-line"><span class="time"><strong>[00:49:44]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>已经很贵了。对，那个是二三年的，我现在我已经远超这个数值了。现在使用AI一个月可能都在两百刀往上。但是我今天愿意为他花200刀，不仅仅是因为我是一个真的是会对新的AI产品希望一定要上手去实践的一个人。更其次的点在于说它是在每个月能带给我大于200刀的效益的产品的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:10]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>那clan to其实我有一个很直接答案就是cloud or work。我认为没有任何AI超越过他，在去年无敌的产品。但是我想讲另外两个，就是我觉得也比较惊艳，我但是还是比不过考work的产品。一个是苏东做音乐，我觉得苏宁太有意思了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:27]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>苏诺很好。对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:28]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>苏诺我前两天还在用它做我们start up的landing page的主题曲，我觉得它比我之前用它的V一还是V2要强很多。我现在用它的V5 preview非常的强。因为我自己是考过很多音乐的考级，然后我自己也写歌，我以前觉得这玩意儿是没啥用的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:46]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你还有这一面？</p>
-<p class="transcript-line"><span class="time"><strong>[00:50:47]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>是的，然后我觉得他不太能帮我创作，最多就是给我点灵感。我觉得之前可能连灵感都给不太了，但是这次让我觉得他不但能给我灵感，而他对更多的不同风格音乐，在我给他这个prom的识别上极度准确。包括当我给他上传一些别人写过的歌，即使是那些比较小众的，他都能直接识别出来说这是别人写过的歌。说明他的数据源集的更多了，他就不会去犯这种侵犯版权的问题，这是苏宁。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:12]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>然后另外一个是gay的，有一个功能叫做dynamic view，有点类似于你给他一个prom。它可以给你生成一个生成式UI的界面，是非常炫酷的。它当时乱吃过一段时间做P我觉得它比我用任何web of的agent做前端页面都要惊艳。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:30]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>第三个，前两天上线有一个产品叫mercury 2，它是inception lab发布的。这个产品有意思点在于它特别快，它自己的数据显示它比GPT4o mini要快十倍左右。就是我给他一个prom，他可能3秒之内就给我弄出一个前端界面了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:47]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>结果怎么样？好看吗？</p>
-<p class="transcript-line"><span class="time"><strong>[00:51:49]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>还OK，因为他用的架构是diffusion LM对，是一种新的架构。这个东西其实最早我觉得应该是oodle提出来的。Google有东西叫做the fusion。他也许我觉得以后能够打破我们对速度和质量这两者之间鱼和熊掌不可兼得的悖论。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，刚刚大家都提到了你们会用什么minus j park。但是在open cloud出来以后，尤其是Alfred，你刚刚提到了你会用open class，你们还会用像minus，还有James park这样的agent。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:20]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我个人其实还是会的。比如说一个网站它的交互设计做的特别好，我就会让你就是你去brother use一下你这些商业浏览器，你好好看一下他怎么做的。然后我觉得像mac je这种agent产品，它把很多技术给打包好，成为一个用户更友好的一个产品。我一下就能马上给用好了，我就不用再自己去set up很多东西。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Alfred虽然。</p>
-<p class="transcript-line"><span class="time"><strong>[00:52:45]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>open call出来了，但是很遗憾的是在特定任务上面它的表现以及它的最后交付的结果，以及当中在执行任务的效率都不及现有的很成熟的A醇产品。但是它的可交互性以及在IM视窗当中的及时性，最关键的就是它的记忆。又让你可以很丝滑的在不同的垂直任务当中去切换，去调用对应的agent去承接，去执行对应的任务。所以就算open call出来了，我甚至去使用这些agent产品的频率更高了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:53:19]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好的，对，科兰特。</p>
-<p class="transcript-line"><span class="time"><strong>[00:53:21]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>首先我暂时不会用open call。第一就是对于我来讲，我自己很明确知道我都有哪些工作流。然后我也知道在不同工作流上，我应该使用不同的AI更适合。而open call它其实更像是一个端到端解决方案，它其实是一个AI帮你干完所有事情，我觉得这个不对应我的需求。第二点就是open call会消耗大量的API。我不信任除了克劳之外其他的模型的表现，而克劳又特别贵，所以我就不想耗那个钱。我会选择用那种我订阅好的。对我所以我觉得一个是出于成本考虑，一个是出于效果考虑，所以我不会去使用open call，所以这也不会降低我使用别的AI的频率。</p>
-<p class="transcript-line"><span class="time"><strong>[00:53:55]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以现在有哪些2026年你已经开始放弃用了的AI但是你之前经常用它。</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:02]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我刚才其实在深度想，但我感觉我放弃使用的是GPT.</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>和我是两个模型是吧？所以你已经完全转向了cloud.</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:10]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我完全使用cloud。举一个简单的例子，就是前两天因为我我们大量使用科拉做coding，我买了200刀的max plan，结果我把科技用完了。当时我是周六用完，所以我要等周日、周一、周二的下午七点钟才能够重新reset。然后我就特别难受，就是我感觉我已经不知道该干什么了。你没有靠code，你开发不了。我可以去用code x我也可以尝试用GMCLI，但是我感觉完全不信任，我觉得那效果太不行了，导致那两天我不知道我该干嘛。</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你现在不用AI，已经又到了一个很难受的程度了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:54:42]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>已经比去年还要更难受至极。是的，然后我觉得还有一个点，就是大家会发现一个趋势。Cloud它其实它的API的不管是token in还是on的费用是一直在提升的。但是我们反观一些，不管是国内产品还是一些别家产品，它都在做各种的促销，做各种的降价，就是提倡那种低价格高收益。但cloud一直都是持续在涨价，但大家还是在为他付钱，我觉得是一个特别反差的事情。其实这是一个很好去检验一个AI产品是不是好，是不是被大家认可的指标。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对我今年也是把ChatGPT给弃了，然后我现在也是用cloud，但是我还不会弃jm乃是因为它的生图功能太好了。我觉得antha o pic最大的bug就是他们出的图实在是太烂了。但是他们排版是好的，就是整个的生图功能还不是很行。</p>
-<p class="transcript-line"><span class="time"><strong>[00:55:31]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，其实跟洪俊姐差不多，很遗憾二三年陪伴我经历第一波AI浪潮的战友ChatGPT，我现在已经完全的退订了。但是我不得不承认，code x目前也是一个非常好的产品的存在。我也经常遇到靠code他挂了，或者说他托他用完了，他需要一个refresh的时间，那我就很难受。因为我自己在做coco的时候是会持续的去写test点MD的，或者我叫progress点MD我会把这个progress MD给到code让他继续去干，所以它更像是一个24小时干活，可能coco去休息一段时间，code再顶上来。当然也会有些时候是针对不同的场景会分配不同的任务。就jack讲的，可能codex如果在后端上面做得更好，那可能会在他这个任务去做。</p>
-<p class="transcript-line"><span class="time"><strong>[00:56:20]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>感觉这个结论跟我印象中不太一样。我开始以为大家今年会弃用很多的agent，没有想到大家最开始弃用的都是ChatGPT。</p>
-<p class="transcript-line"><span class="time"><strong>[00:56:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这还挺有意思的一个点，就是menus刚出来的时候，很多人都在说menus就是一个套壳，它没有任何护城河，没有任何的壁垒。但是快一年了，我觉得到现在我所用过的A醇产品当中，至少在用户体验层面，我觉得没有用过比menus更好的。我觉得现在我用menus最多的两个任务，第一个就是deep research。Deep research不仅仅只是通过简单的search API的搜索，尤其是今天针对一些GUI的任务，要用到操作浏览器的这个能力的时候。我现在已经可以感受到menus就是我认为现在世界上最好的deep research的调研工具。比如说今天我要查一款产品，它在redit和X上面，用户对它的评价是什么？Menus就可以去打开我在本地的浏览器上面的标签页，登录我的账号，帮我浏览对应的我想要获得的信息。并且把这些信息头等汇总之后，成为一个deeper research报告丢给我。我觉得这个过程是目前我并没有看到说其他任何一款A枕产品可以去做到这么好效果的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:57:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>再其次就是design。Menus大概在下半年的时候推出了一个canvas的一个工具。这个canvas工具其实就可以比较自由的实现一些设计的工作。它提供了个比geri去生成图片一个更好的体验。我会更愿意在这个平台上面去使用na banana的能力。反而最先被放弃的是那些我认为很鸡肋的存在。比如说ChatGPT，你要论对话的质量，它可能不如cod或germinal agent的能力，也不如menus。论coding的能力，可能code as可以打，但是ChatGPT APP你可能也不如cco所以它会成为一个在所有任务当中都不那么擅长的一个存在三不管的地带，而最后就很遗憾的就被遗弃了。</p>
-<p class="transcript-line"><span class="time"><strong>[00:58:11]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，CTO我可以直接设一个。</p>
-<p class="transcript-line"><span class="time"><strong>[00:58:12]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我平时我觉得对于现在每个大学生来讲，都是一个很实用的。你该怎么订阅这些AI工具，然后用他们干嘛？如果说我们就拿GPT cloud和german a做例子的话，首先大家都可以去找到他们三个产品的education plan。GPT应该会给你一个plus class，会给你你可以使用salt 4.6或者是open 4.6。然后jama的话应该会给你一个最高版本的，就是有thinking的那个。我会把他们三个放在不同工作流上面。</p>
-<p class="transcript-line"><span class="time"><strong>[00:58:38]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>平时如果你要做脑暴的话，就是你要先想好你怎么给AI第一个prom以及给AI的plan。所以我会先让GPT帮我想。这个时候有一个技巧，就是我会关闭germany和cloud的memory这个功能，然后我一定会打开GPT mei的功能。所以GPT等于说在被我养号，他会越来越懂我越来越懂我。但是GPT我不会用它来做任何的跟实际决策以及实际执行相关的事情。因为它已经被我的记忆给污染了，他也已经活在了一种信息茧房中。待会让他帮我去上网搜索，做更快的一些信息整理。然后把他写好的trump扔给cloud，让cloud开启他的extended thinking mode，然后用他们最新的模型来做execution。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:17]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>中间回到刚才红英姐提到的GM，我觉得他唯一擅长的地方就是做视觉上的东西，不管是nano banana pro还是dynamic view。做完东西之后再把它insert回到cloud的整个工作流里面。这基本上是我怎么使用这三个模型的，但里面花钱最多的还是在靠上面。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:32]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>OK很有意思，你刚刚提到了把另外两个模型的记忆功能关闭，把GPT的记忆功能打开。因为你觉得记忆会污染你的这个模型，我自己也有这个感受，我也是很早就把那个记忆功能关闭了。因为我觉得如果不把它关闭的话，他最后会让你在一个越来越紧的信息茧房里，然后他给你的回答，甚至是他的英语都能变成chinglish的英语。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:56]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>是的。</p>
-<p class="transcript-line"><span class="time"><strong>[00:59:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那克兰to你觉得你在学专业课的时候，AI它是让你的专业基础打得更好了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:03]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>还是更不好了？我这两个层面看，一个层面就是你可以通过考试成绩来看，我花了更少时间拿到了更高的分。因为AI可以当你的个性化老师，随便且及时的给你反馈。第二点就是我自己在学校平时这个专业课的基础上，AI它帮助我探索出来更多我对这个世界的好奇，以及我对这个领域跟AI结合的一些好奇点。</p>
-<p class="transcript-line"><span class="time"><strong>[01:00:26]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>比如说我期末时候就在研究有一个东西叫做依恋类型。很多人有回避型依恋，很多人有焦虑型依恋或者安全型依恋。这个依恋类型会不会影响一个人使用AI的模式呢？以前一类类型更多是人与人之间的，但我当时觉得会不会AI也能够充当一个人的角色？每个人跟其他人的异类的类型，会不会影响这个人跟这个AI的角色之间的关系。对，所以我就期末就写了这么一个论文，也是在AI的辅助下帮我做研究，帮我理解这个关系。对我觉得不管是从考试成绩上来讲，还是从课外去对兴趣进行探索程度上来讲，都是有比较大的提升。</p>
-<p class="transcript-line"><span class="time"><strong>[01:01:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者我可以用设计来举一个例子，因为我们经常会设计这个视频的封面图。其实AI它可以做很漂亮的视频的封面图，但是我们依然会用设计师，而且我们不会管这个设计师他是不是用AI做的。但是我觉得一个好的设计师，他能做出好的图跟他他能用AI做出好的图是成正比的。原因是在于它的设计跟审美都是有技巧的，而且这个是有积累的。我可以去培养一个人，就是我告诉他这个地方要设计成什么样，但是我没有办法去培养一个审美。有的时候你的字体的排版就是区分那么一点点，但是它在整个的审美上的表现是非常大的。当然我这是一个没有标准答案的问题。但是整体上如果一个人他的设计基础打得非常好，他的整个的审美非常好，他传统的那一块儿学出来的东西非常扎实。它不管是自己画还是用AI作图，它都是能交付更高质量的图片的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:01:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>但是如果我一个完全没有学过设计的人我也可以用AI去做图。但这就分两种情况了。比如说我也有很好的审美，我也可以做出那样的图片。有一些人他可能既没有那么好的审美，他也用AI工具，所以他也做不出来那样的图。</p>
-<p class="transcript-line"><span class="time"><strong>[01:02:13]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>因为AI它只是一个工具，它其实是在人的能力上去放大或者缩小的。它可以达到以前你达不到的那些能力。但是我的这个foundation跟基础的意思就是说，如果你的基础打的不足够好的话，那么在你用这个工具的时候，工具出了错你没有办法判断，然后你没有办法把工具引导到一个更高更好的品味上去。所以我在问大家，课程的基础打得更扎实了，还是没有以前好了？我是想知道大家在用这个AI工具的时候，在你们的元认知的能力上对他的影响是多少？然后你觉得你的这个原认知到底它是变强了还是变弱了？</p>
-<p class="transcript-line"><span class="time"><strong>[01:02:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>其实我觉得有了AI之后，可能我会觉得我在很多课程上更加的扎实，或者说更快的让我抓到事物的本质。但如果从编程上来说的话，现在模型特别是到一些比较大的一个代码量的程度来说，其实很多事情他是做不太好的。比如说像用gina做coding的话，他有时候会有忘写括号让你觉得非常匪夷所思的问题，怎么会发生在一个？你能连续工作几个小时、二十几个小时、30个小时，然后你连括号都忘写了，你可能就改了几十行代码。然后又有的时候他可能明明这个地方，他就应该旧版的代码给替换掉，他非得写个新的代码，然后给你加一个分支。有些时候逻辑是非常奇怪的。所以我觉得像红玲姐刚刚表达的非常好一点是对设计师来说，其实我们作为设计师的客户，我们不在乎设计师拿的是AI工具还是说他手画的，我只在乎他的最后产出物是好的。但对于设计师来说，他必须得知道，比如说我拿笔画，还是我拿电脑鼠标画，还是我拿AI画，我都得去纠正他在某一些关键点上他就得这么搞，或者他就得那样搞，才能引导出一个最好的产出。如果对boykin来说，如果一个人他对代码没有那么熟悉，就让AI任由自由发挥。那很多时候这个AI写出来这个东西就特别奇怪。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:10]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Clan to假设就是你刚刚提到了cloud额度用完了以后，你会有一种非常难受的感觉，你会有一种AI上瘾的感觉吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:19]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>这个必须得有，就是疯狂上瘾。当时我就有一天我找jack，我就跟他说，我说我感觉没有靠活不了，非常夸张。你感觉很难去做一些深度的执行类的工作了，或者说更快速执行类的工作。因为我觉得AI对我来讲最大程度上是节省时间，其次就是30%是给我一些灵感。如果你没了，靠那你就是三舍灵感没了，七射之星也没了，那就很难受了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:41]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比短视频会更上瘾。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:43]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我觉得是的，因为我没有任何一天是不用AI的，但我是有一天不看短视频的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Alfred.</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:50]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，如果今天我们一下子抽离了所有的AI我们可能全部都退回到了一个非常原始的状态，可能很多事情都没有办法正常的展开了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:04:58]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>比如说什么事情就是你觉得现在如果脱离了AI，有哪些事情是你之前能做，现在做不了的。比如说写论文，对你会觉得很痛苦。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:08]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，很痛苦。我看到非常多顶尖的程序员，他们都跟我讲说他们已经不再手写代码了。他们甚至会觉得说手写代码会降低生产的效率，这意味着这可能是一个自运行的生产环节了。可能甚至人类在里面所谓的human in the loop，只是我们人类的一厢情愿罢了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:27]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们很多身边的人其实非常的乐观。但我其实大概在24年的时候，当我意识到这一点，同时我读了尤尔赫拉利的一本书，叫做知人之上nexus。我也开始意识到，可能这件事情比我们想象中的要严重很多。只是我们现在都还在享受它所带来的红利。就像是他帮我们完成一些之前不可能完成任务带来这种正向的激发之后，我们没有意识到这些点。如果我们在这个思想实验当中完全抽离了这些工具，完全抽离了这些AI我们还剩下什么？我们还能做什么？</p>
-<p class="transcript-line"><span class="time"><strong>[01:05:57]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我觉得这件事情可能会在未来越发的严峻。因为可能我们现在人类面临最大的一个问题就是就像洪俊杰讲的，我们的大脑带宽有限，它还是个旧石器时代的大脑。现在基础的制度和道德可能是从中世纪演化而来的。但是我们现在却拥有一个跟我们一样聪明，甚至比我们更聪明的技术的存在。所以我还是会感到很担忧。</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我可以总结成现在如果不用这些编程工具了，本来大学我们学了CS应该是会写代码的，反而会觉得自己不会写了，或者说被这种我一下可以写很多的代码，突然的降速感觉很不适应。另外一块儿就是我不知道你在日常生活中会有多大程度上用到ai我。</p>
-<p class="transcript-line"><span class="time"><strong>[01:06:42]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>这一天基本上都会和AI共存在一起。比如说我们今天有这样的一个日程安排，我请open call帮我在google play上面去安排日历。我会去请他帮我读我的gmail，帮我去撰写好要回复的草稿。同时在进行程序开发的时候会使用clo很大程度上就是它已经在你的日常和生活当中成为了一个无法或缺的一个存在了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:07:05]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>所以你会觉得你也有像刚刚克兰to提到的这种AI上瘾的感觉吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:07:09]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>会有的这种的上瘾，我觉得更多来自于说你减少了很多痛苦的思考和左右互搏的过程。同时你还拥有了去创造出原本你无法想象你可以创造的内容或者是产物的快感。一个我很喜欢的作者叫做维纳，他提过一个理论叫做控制论。他写过一本书叫做人有人的用处，这是大概在上世纪中叶就写的，它里面就提到说人拥有极其无法比拟的可塑性、学习能力以及适应性。那他最后提出说这个人的用处和价值是什么呢？就是提出正确的问题，进行价值判断和承担最终责任。从某种程度上来讲，我确实被AI侵蚀掉了部分的能力。但是我需要更注重的是那些更fundamental、更基础、更原认知的能力。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:00]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>假设现在不让你用AI工具去写代码，你觉得你还会写代码吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:05]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得会的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你是什么时候开始学代码的？是在AI工具出来以前还是以后？</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:11]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>出来之前。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:12]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这是不是算是你跟Alfred跟克兰to一个很大的区别。其实你是在AI工具出来以前就开始写代码了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:21]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>克兰托我的答案是如果没AI我是写不了代码的对，因为我上大学的第一天就是在用AI了，所以你现在让我直接去写的话，那肯定非常困难。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:29]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>代码这件事情我是大概高中毕业后，有半年的时间很闲，我就开始去学代码。当时学python，因为最通用，但是就是你只会写拍。所以我会觉得完全抽离之后，真的就很难去开展现在你正在做的事情了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:44]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，但是jack你读大学的时候，GPT应该还没有出来。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:48]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我是20年入学，GPT3.5是22年末。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:52]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你是从什么时候开始学写代码的？</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:54]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>1819年这样子。</p>
-<p class="transcript-line"><span class="time"><strong>[01:08:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我读大学之前就已经接触了，所以我觉得这个区别还是挺明显的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:01]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>是所以如果说没有AI的话，可能很多事情我还是会接着用第二方案。就比如说如果今天突然说现在co co要断24个小时，那我可能明天我就又回到stack overflow那个网站，然后又重新看一些最古早那些静态网站别人怎么写的，我觉得这个还是会的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>就是你是能忍受的。如果AI断了，你不会觉得很难受。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:25]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我会很难受，但是我觉得这没得选。对它断了的话，那我必须得用自由方案了。但是可能这个自由方案是我之前有经历过，我觉得他也没有那么痛苦，与其啥也不做，我还是愿意去做点什么东西。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:39]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，自己写论文也是OK的，就不一定非要AI写论文。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:43]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我觉得这也是必须得有的一个能力，或者说必须得有的一个准备。</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:49]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你觉得你自己会有AI上瘾的感觉吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:09:53]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我觉得我会有的。现在让我最上瘾就是比如说拿AI写代码，我觉得AI他们很多时候把很多事情变得很具象。像clo扣它可以在写代码之前，帮你写到你的真实代码库里面，你可以让他先建几个HTML方案出来，然后让你视觉上先看一下。我觉得这个就从文字变成了GOI，让你视觉上能评判的东西一切都变得非常清晰，画出来之后你豁然开朗。</p>
-<p class="transcript-line"><span class="time"><strong>[01:10:18]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对，我们之前说短视频上瘾，就是说人在工作太累了的时候，觉得无聊的时候不知道要干嘛。我就在那儿刷短视频，然后刷的停不下来。但是我不知道大家怎么去描述大家这种AI上瘾的感觉。我听起来你们都是在用AI去干活的，是有干活上瘾还是说无聊的时候上瘾的感觉？大家可以描述一下吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:10:42]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>纯干活上瘾，因为你每天有很明确是要干，就好比你把电脑给你断网了，那其实也是很难受的。我觉得AI它其实就是某一种下个时代的电脑。我觉得这个对我来讲就是类似于断网，没有办法去干很多生产力。</p>
-<p class="transcript-line"><span class="time"><strong>[01:10:57]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>上的事情了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:10:57]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>OK jack对我来说是的，因为我更视为AI是一种效率工具。其实我个人用娱乐的AI就不管是陪伴还是说AI游戏会比较少。当我看到一件事情，本来要花10个小时完成，现在我半个小时能完成，我就觉得这就很爽了，就帮我省了很多时间。可能剩下的九个半小时我能干自己想干的，就包括去娱乐，可能也是一种变相的快感。</p>
-<p class="transcript-line"><span class="time"><strong>[01:11:21]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>大家在不干活的时候不会想AI也不会想手机跟电脑对吧？就是只有在干活的时候才会有这种感觉。</p>
-<p class="transcript-line"><span class="time"><strong>[01:11:30]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对我来说如果没有一个很明确的东西，我可能不太会打开clo除非我有什么问题啥的，不然我不会想天天跟他去扯家常。我应该不会这样。</p>
-<p class="transcript-line"><span class="time"><strong>[01:11:41]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我的感受有点不太一样，就是我不会把我的工作分那么开，因为我平时用cloud用GPT，很多时候是因为我想要学习。如果没有了AI的话，我的很多问题也没有人给我解答。他可能不是为了工作，他就是为单纯为了某些程度上的自我实现。</p>
-<p class="transcript-line"><span class="time"><strong>[01:11:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>或者我对这个事业的好奇，所以你是学习上瘾。</p>
-<p class="transcript-line"><span class="time"><strong>[01:11:59]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>对我就有点类似于是学习上瘾。所以我特别喜欢问club，我很期待他能给我什么样的答案。因为我会问他特别复杂的问题，而且我一般会采用这个语音输入。就是我直接乱七八糟跟他说一大堆，然后让他直接理解我的东西，然后给我一个我想要答案背后的inside。</p>
-<p class="transcript-line"><span class="time"><strong>[01:12:14]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个既算学习上瘾，也算聊天上瘾。因为你在期待他的回答。</p>
-<p class="transcript-line"><span class="time"><strong>[01:12:19]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>是的，其实我想需要一个实验的应该就是他们去年有个组织叫meter MTER，他们做了一个随机对照实验。他们邀请了16个senior engineer，他们基本上都是有差不多五年以上开发经验，他们给他随机分配了差不多两百多个真实任务，然后一半可以用AI一半不可以用AI他们最后的结果是用AI的人比不用AI人慢了19%。我觉得最有意思不是这个数字，而是开发者他自己觉得自己用AI快了20%。所以感知和现实实际整整差了40%。</p>
-<p class="transcript-line"><span class="time"><strong>[01:12:50]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>所以media他把这个现象叫做生产力安慰剂AI的及时反馈让你产生了正在飞速前进的一种幻觉。但实际上验证调试返工的这种隐性成本的时间，就是你没有计算起来。他们的结论的inside就是减速。最严重的其实就是那些砖家，那些本身就很懂AI的coding的专家。而初学者却得到了显著的生产力提升，所以他们把这个东西命名为资深悖论，就是CI already paradox。因为专家已经建立了大量的高度优化过的一些工作流，所以AI对他们的这种泛化建议其实是一种噪音。</p>
-<p class="transcript-line"><span class="time"><strong>[01:13:22]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>对于新手来说，AI是一个24小时七天的一个老师，所以等于说是在疯狂的帮他们补充，不管是语法还是设计模式上的一些知识空白。我觉得这个东西给我最大的insight，我反而觉得上大学或者是上高中就有AI的学生，应该属于一个黄金时期，他们恰好处在AI能够最大程度上帮到你的一个位置，就是你什么都不会。这件事情在AI时代可能会从劣势变成一种优势。好处可能是你不受经验主义的约束，然后你可以更快速的学习。但可能的坏处是如果我把AI拿掉，你用不了。但我并不觉得这是一个极大的坏处。就好像我拿到电脑之后，你可能也没法coding，我拿掉这个DC excel，你可能也没法直接做一个DCF model，对吧？我觉得时代的演进带来的其实工具的快速迭代。但本质上人的学习能力，知道如何学习还是依旧存在的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:14:09]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>我觉得这个实验太有意思了，你刚刚提到的这个安慰剂的感受，我自己也感受比较深。我自己觉得看似用AI他好像什么都能给出建议，但是我要找他的错误和漏洞，我要去factor check，其实花的时间反而更多了。而且还有一个可能跟现在的生成式AI没有关系的一件事情。我在最开始做记者的时候，我刚来美国有很多的英文采访。我是要自己在英文采访以后，自己听听完以后把英文一个字一个字打下来，然后翻译成中文，再把稿子精简输出成一篇文章的。但是比如说我现在马上用AI或者以前用语音转换的工具，然后再把它自动从英文转换成中文再输出。其实我自己算下来，就是我觉得两者的速度是差不多的。甚至我自己从开始就一个字一个字的听，跟一个字一个。字打字是更快的。因为其实在那一版的过程中，我已经在思考文章的节奏跟我要怎么删了。我觉得这个就完美的切合了克兰头提到的资深悖论的这样的一个实验。</p>
-<p class="transcript-line"><span class="time"><strong>[01:15:12]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对我也觉得我会感觉其实不论技术怎么演进，其它更像是人或者说主体和环境之间的一个关系。包含技术，包含社会文化、国际关系、政治经济，这全都是环境。在这个过程当中抽象出来一个很关键的能力，就是你这个主体这个人去适应这个环境的能力。而这个适应的环境的能力，在当下是更为重要的一个能力的体现。</p>
-<p class="transcript-line"><span class="time"><strong>[01:15:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我们相信所有的感受和结论，其实都是基于过往和现在。但是往未来来看的话，我所看到的1到2年一定会是继续狂奔的未来。这样的情况之下，我们所认知的未来肯定是没办法进行外推的。而这样的环境一定是也是巨变的。就以我为例，我所成长的环境是一个非常稳定的环境。我是一个00后，而到现在这个当下，我会感觉说我的世界观确实是有点在慢慢的解构，因为这个环境变化的实在太快了，不仅仅是技术层面。但当然我觉得现在技术层面，尤其是AI的发展，是一个整个环境变动的一个很大的变量。我有一种预感就是说它这个变化也不是一个可以线性外推，可预知的，而单位是一个混乱的混沌的。</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:19]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>而这个过程当中个人要怎么去适应？这已经不仅仅包括一些比较功利的。比如说你的学习能力，重要的还有包括你内心自我的一种conviction坚定，还有包括甚至你的belief。我觉得这些东西可能会有显的突出。</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>对大家会对今年找工作有什么顾虑吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:37]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>我有点不太适合回答这个问题，因为我更倾向于去创业，但我觉得会很难，因为原本那些职业的门槛会变得更高。你不是被AI替代掉的，你是在被那些比你更会使用AI的人替代掉的。所以就意味着如果说这么多人会使用AI那显然你去招聘的这个门槛也会变得更高。</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:56]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>Jack跟effort.</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:58]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>我现在在做一个大家。</p>
-<p class="transcript-line"><span class="time"><strong>[01:16:59]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>都想创业。</p>
-<p class="transcript-line"><span class="time"><strong>[01:17:00]</strong> </span><span class="speaker"><strong>发言人2: </strong></span>对对对，但我有在投递简历过程当中会感受到大家对如何定义一个会使用AI人才是很模糊的。大家都在说要找一个很会用AI然后所谓的降本增效，但是好像没有什么很好的途径。对大多数申请者来说，包括我觉得现在企业端，他们也没有特别统一或者说特别一致性的感觉。</p>
-<p class="transcript-line"><span class="time"><strong>[01:17:26]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>那Alfred你也是要创业的吗？</p>
-<p class="transcript-line"><span class="time"><strong>[01:17:28]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，因为我是大概两年前我就all in在这个事情上面。所以我在这两年看paper学代码，做项目就全部都做过一遍。所以我在这个当下去求职，我是有非常多的先天积累的优势的。我个人是没有遇到非常大的求职上的困境。但是我会发现身边，尤其是我看法学院的同学确实会发现说，现在找到一份可能跟三年前一样的工作困难了很多。这也导致了很多人也会去思考，现在最蓬勃增长的行业是什么？有增量的行业是什么？就看到了AI所以他们都会尝试去转型。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:02]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>从法学院转AI工作。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:04]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对对对。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:06]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>专业对口的工作不好找了。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:08]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>对，真的是不太好找。比如说律所、法务，还有一大部分人去选择公检法，这也是一个非常稳定，但同时也变得更为竞争的一个工作种类之一。我在美国看到情况更为幽深，我就看到一直存在一种类型的人，他们是计算机背景毕业的。但他们都在做一件事情，找创业公司的工作。因为现在整个北美的大厂，很多的招聘的名额，就是软件开发工程师的名额都是被冻结住了。他们在现在面临着就业的情况，他们很困难。他们唯一看到的一个希望的稻草就是在很多创业公司，他们可能会有这样的一个需求，还是非常的两极分化。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:48]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>你自己的未来的工作方向是偏AI还是偏法律，还是两者之间的结合。</p>
-<p class="transcript-line"><span class="time"><strong>[01:18:53]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>我其实大概在两三年前，我就非常确定，我不会做任何和法律相关的职业工作了。未来我自己有一个大的方向就是immense page，就是解放的意思。因为如果今天大家真的能去被解放出来，而不用去承担工作，也能获得最基础的生活的保障。同时去做真的自己喜欢愉悦的事情，我觉得是一个很棒的事情。当然这个过程当中有很多挑战，包括社会制度、经济结构，也包括现在的技术也完全不成熟。但是我觉得整体上面来讲，会往这个大方向去走。</p>
-<p class="transcript-line"><span class="time"><strong>[01:19:29]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>好的，今天非常精彩，然后我觉得我们聊的东西也非常的丰富。谢谢三位。</p>
-<p class="transcript-line"><span class="time"><strong>[01:19:34]</strong> </span><span class="speaker"><strong>发言人4: </strong></span>非常感谢。</p>
-<p class="transcript-line"><span class="time"><strong>[01:19:35]</strong> </span><span class="speaker"><strong>发言人3: </strong></span>谢谢谢红陈姐的时间，谢谢。</p>
-<p class="transcript-line"><span class="time"><strong>[01:19:40]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这期节目是我在今年2月份录的，因为AI的发展实在是太快了，所以有一些信息我觉得在今天的AI语境下，他在思想上已经稍稍显得有一些落后。那录完之后，我是偶然间去到了一个硅谷高中生的聚会，就在聚会会上提起了这集节目。我就跟他们聊起说最早用AI学编程的那批大学生，他们离开AI反而不会写代码了。我记得现场有一个高中生开始立刻反驳我说为什么要做这个假设呢？我们不会离开AI了。我大致记得他是这么说的这就好比你是手机的原住民，然后你的父母是电视的原住民。但是其实你不会去问，如果没有手机了你怎么办，对不对？因为这个问题对你来说他根本就不成立。</p>
-<p class="transcript-line"><span class="time"><strong>[01:20:33]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>这群高中生比我这集节目中采访的这三位大学生还要再年轻个三四岁。但是他们的想法似乎比我们这一集的访谈还要更超前。他们认为AI会的东西他们不用学，也没有学的必要。99%的作业被解构的评估体系AI比短视频更上瘾。上大学只是为了一张文凭，这听起来是这一代大学生的思考，但是他们也让我意识到另外一件事，在这场关于什么是有用，什么是不可替代的考试里，是新时代向我们每一个人发的考卷，而他们只是最先回答的那几个人。</p>
-<p class="transcript-line"><span class="time"><strong>[01:21:16]</strong> </span><span class="speaker"><strong>发言人1: </strong></span>以上就是我们今天的节目，大家如何看AI时代的教育？欢迎在小宇宙、spotify、哔哩哔哩、youtube和小红书上给我们写评论，写留言。这里是硅谷101，我是红军，感谢大家的收听。</p>]]></content:encoded>
-            <pubDate>Fri, 15 May 2026 00:00:00 GMT</pubDate>
-            <guid>6a0663649ea0a02f5ed5182e</guid>
         </item>
     </channel>
 </rss>
